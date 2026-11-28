@@ -2308,13 +2308,13 @@
     },
     {
       "id": "q175",
-      "question": "Przełącznik „bocznikowanie hamulca awaryjnego”  w pociągu METROPOLIS bocznikuje między innymi(!?)",
+      "question": "Przełącznik „bocznikowanie hamulca awaryjnego”  w pociągu METROPOLIS bocznikuje między innymi",
       "content": [
         "załączony grzybek w kabinie aktywnej i nieaktywnej",
         "załączony grzybek tylko w kabinie aktywnej",
         "załączony  grzybek w kabinie nieaktywnej"
       ],
-      "correct": 1,
+      "correct": 0,
       "category": [
         "metropolis"
       ]
