@@ -3,8 +3,8 @@
 // Numer wersji podbijamy przy KAZDEJ zmianie tego pliku lub tresci pytan —
 // przy aktywacji kasowane sa wszystkie cache spoza listy `keep`, wiec bump
 // wymusza pobranie swiezej bazy zamiast wyswietlania starej z pamieci.
-const SHELL_CACHE = 'metro-quiz-shell-v4';
-const STATIC_CACHE = 'metro-quiz-static-v4';
+const SHELL_CACHE = 'metro-quiz-shell-v5';
+const STATIC_CACHE = 'metro-quiz-static-v5';
 const BASE = self.location.pathname.replace(/\/service-worker\.js$/, '');
 
 const QUESTIONS_URL = `${BASE}/questions.json`;
