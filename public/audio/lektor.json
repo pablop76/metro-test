@@ -12,6 +12,8 @@
  "q253": {
   "p": "Jaki warunek musi być spełniony na M2, żeby SOP-3 zezwolił dojechać do semafora wskazującego sygnał 'S1-stój' za którym znajduje się rozjazd, z prędkością Vk > 0?",
   "o": "droga przebiegu utwierdzona na wprost i dwa odcinki aop za semaforem wolne",
-  "v": "mxaafocw"
+  "mp": "Jaki warunek musi być spełniony na M2, żeby sop 3 zezwolił dojechać do semafora wskazującego sygnał 'S1-stój' za którym znajduje się rozjazd, z prędkością Vk > 0?",
+  "mo": "droga przebiegu utwierdzona na wprost i dwa odcinki aop za semaforem wolne",
+  "v": "mxaamvdc"
  }
 }
