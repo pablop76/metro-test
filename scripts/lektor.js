@@ -12,7 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { lektorTexts, canRecord } from "../src/utils/lektor.js";
 
-const KATEGORIE = ["sygnalizacja"];
+const KATEGORIE = ["sygnalizacja", "instrukcja"]; // kolejność = priorytet nagrywania
 const GLOS = "PAWEŁ focusrite";
 const MODEL = "eleven_v4";
 const KLIP_ODPOWIEDZ = { plik: "prawidlowa-odpowiedz.mp3", tekst: "Prawidłowa odpowiedź:" };
