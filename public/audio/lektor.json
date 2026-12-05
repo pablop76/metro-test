@@ -1,13 +1,482 @@
 {
+ "q030": {
+  "p": "W przypadku gdy pociąg z pasażerami przejedzie wskaźnik Wm4 (miejsce zatrzymania czoła pociągu) i choćby tylko jedne drzwi znalazły się w części technologicznej peronu",
+  "o": "nie otwiera drzwi, a dalsze postepowanie uzgadnia z Dyspozytorem Ruchu",
+  "mp": "W przypadku gdy pociąg z pasażerami przejedzie wskaźnik Wm4 (miejsce zatrzymania czoła pociągu) i choćby tylko jedne drzwi znalazły się w części technologicznej peronu",
+  "mo": "nie otwiera drzwi, a dalsze postepowanie uzgadnia z Dyspozytorem Ruchu",
+  "v": "mxaaskf3"
+ },
+ "q031": {
+  "p": "Po wystąpieniu błędu krytycznego układu ATO (nie dotyczy usterki taborowej wpływającej na działanie urządzeń aop) możliwa jest jazda w trybach",
+  "o": "TR, TN",
+  "mp": "Po wystąpieniu błędu krytycznego układu ATO (nie dotyczy usterki taborowej wpływającej na działanie urządzeń aop) możliwa jest jazda w trybach",
+  "mo": "TR, TN",
+  "v": "mxaasmvq"
+ },
+ "q032": {
+  "p": "Dzwiekowy sygnał 'Ode mnie' to",
+  "o": "jeden długi ton",
+  "mp": "Dzwiekowy sygnał 'Ode mnie' to",
+  "mo": "jeden długi ton",
+  "v": "mxaaqg2h"
+ },
+ "q033": {
+  "p": "Po wystapieniu błedu krytycznego układu ATP jazda z aktywnymi urządzeniami aop",
+  "o": "nie jest możliwa",
+  "mp": "Po wystapieniu błedu krytycznego układu ATP jazda z aktywnymi urządzeniami aop",
+  "mo": "nie jest możliwa",
+  "v": "mxaasou4"
+ },
+ "q037": {
+  "p": "Na sygnalizatorach występujących na STP Kabaty oznaczonych Jm, Km,Lm i Mm istnieje mozliwość wyświetlenia następujących sygnałów świetlnych",
+  "o": "światło białe, pomarańczowe i czerwone",
+  "mp": "Na sygnalizatorach występujących na STP Kabaty oznaczonych Jm, Km,Lm i Mm istnieje mozliwość wyświetlenia następujących sygnałów świetlnych",
+  "mo": "światło białe, pomarańczowe i czerwone",
+  "v": "mxaaqiy6"
+ },
+ "q041": {
+  "p": "Wyjazd pociągu typu METROPOLIS, INSPIRO i VARSOVIA z toru 12 w elektrowozowni",
+  "o": "jest dozwolony w kierunku głowicy wschodniej",
+  "mp": "Wyjazd pociągu typu METROPOLIS, INSPIRO i VARSOVIA z toru 12 w elektrowozowni",
+  "mo": "jest dozwolony w kierunku głowicy wschodniej",
+  "v": "mxaasqtn"
+ },
+ "q061": {
+  "p": "Ruchem pociągów na STP Kabaty kieruje:",
+  "o": "Dyżurny Ruchu STP",
+  "mp": "Ruchem pociągów na STP Kabaty kieruje:",
+  "mo": "Dyżurny Ruchu STP",
+  "v": "mxaasscu"
+ },
+ "q062": {
+  "p": "Podczas wyjazdu składu z torów odstawczych maszynista przestrzega:",
+  "o": "poleceń zawartych w rozkazie „S” przy braku możliwości podania sygnału",
+  "mp": "Podczas wyjazdu składu z torów odstawczych maszynista przestrzega:",
+  "mo": "poleceń zawartych w rozkazie „S” przy braku możliwości podania sygnału",
+  "v": "mxaasud2"
+ },
+ "q063": {
+  "p": "Na jakiej podstawie przy sterowaniu miejscowym, można przejechać obok semafora wskazującego sygnał 'stój'",
+  "o": "rozkazu „S” wydanego przez dyżurnego ruchu danego okręgu nastawczego",
+  "mp": "Na jakiej podstawie przy sterowaniu miejscowym, można przejechać obok semafora wskazującego sygnał 'stój'",
+  "mo": "rozkazu „S” wydanego przez dyżurnego ruchu danego okręgu nastawczego",
+  "v": "mxaaqlaz"
+ },
+ "q064": {
+  "p": "Czy dyspozytor ruchu może przekazać sterowanie ruchem w okręgu nastawczym dyżurnemu ruchu:",
+  "o": "tak na warunkach określonych regulaminem technicznym",
+  "mp": "Czy dyspozytor ruchu może przekazać sterowanie ruchem w okręgu nastawczym dyżurnemu ruchu:",
+  "mo": "tak na warunkach określonych regulaminem technicznym",
+  "v": "mxaaswo0"
+ },
+ "q065": {
+  "p": "Z jaką maksymalną prędkością może jechać pociąg w tunelu podczas przejazdu próbnego, po przerwie w ruchu pasażerskim:",
+  "o": "40 km/h",
+  "mp": "Z jaką maksymalną prędkością może jechać pociąg w tunelu podczas przejazdu próbnego, po przerwie w ruchu pasażerskim:",
+  "mo": "40 km/h",
+  "v": "mxaasyy3"
+ },
+ "q066": {
+  "p": "W przypadku gdy pociąg z pasażerami przejedzie wskaźnik Wm4, i choćby tylko jedne drzwi znalazły się w części  technologicznej peronu:",
+  "o": "nie otwiera drzwi, a dalsze postępowanie uzgadnia z dyspozytorem ruchu",
+  "mp": "W przypadku gdy pociąg z pasażerami przejedzie wskaźnik Wm4, i choćby tylko jedne drzwi znalazły się w części  technologicznej peronu:",
+  "mo": "nie otwiera drzwi, a dalsze postępowanie uzgadnia z dyspozytorem ruchu",
+  "v": "mxaat1vt"
+ },
+ "q067": {
+  "p": "Czy pociąg z pasażerami może być podzielony:",
+  "o": "nie może być podzielony",
+  "mp": "Czy pociąg z pasażerami może być podzielony:",
+  "mo": "nie może być podzielony",
+  "v": "mxaat385"
+ },
+ "q068": {
+  "p": "Dźwiękowy sygnał zatrzymania taboru „stój” podawany przez maszynistę z drugiego pociągu to:",
+  "o": "3 krótkie, szybko następujące po sobie tony , kilkakrotnie powtórzone",
+  "mp": "Dźwiękowy sygnał zatrzymania taboru „stój” podawany przez maszynistę z drugiego pociągu to:",
+  "mo": "3 krótkie, szybko następujące po sobie tony , kilkakrotnie powtórzone",
+  "v": "mxaaqnvt"
+ },
+ "q070": {
+  "p": "Pojedynczy, nie zajęty odcinek izolowany którego obwód torowy wykazuje zajętość, można przejechać na widoczność z prędkością nie przekraczającą:",
+  "o": "20 km/h,",
+  "mp": "Pojedynczy, nie zajęty odcinek izolowany którego obwód torowy wykazuje zajętość, można przejechać na widoczność z prędkością nie przekraczającą:",
+  "mo": "20 km/h,",
+  "v": "mxaat628"
+ },
+ "q071": {
+  "p": "W przypadku zaklinowania się zestawu kołowego należy ograniczyć prędkość pociągu:",
+  "o": "do 15km/h po torze prostym",
+  "mp": "W przypadku zaklinowania się zestawu kołowego należy ograniczyć prędkość pociągu:",
+  "mo": "do 15km/h po torze prostym",
+  "v": "mxaat802"
+ },
+ "q072": {
+  "p": "W przypadku samoczynnego otwierania i zamykania drzwi (rytmiczne błyski lampek sygnalizacji drzwiowej ) należy",
+  "o": "uprzedzić pasażerów i po określeniu która strona drzwi próbuje się otworzyć podjąć stosowne procedury",
+  "mp": "W przypadku samoczynnego otwierania i zamykania drzwi (rytmiczne błyski lampek sygnalizacji drzwiowej ) należy",
+  "mo": "uprzedzić pasażerów i po określeniu która strona drzwi próbuje się otworzyć podjąć stosowne procedury",
+  "v": "mxaataq2"
+ },
+ "q073": {
+  "p": "Na jakiej podstawie i z jaką prędkością odbywa się przejazd pociągu przez stację bez zatrzymania",
+  "o": "na podstawie rozkazu 'O' z prędkością do 60 km/h jeżeli stacja jest zamknięta dla pasażerów i na peronie nie ma pasażerów",
+  "mp": "Na jakiej podstawie i z jaką prędkością odbywa się przejazd pociągu przez stację bez zatrzymania",
+  "mo": "na podstawie rozkazu 'O' z prędkością do 60 km/h jeżeli stacja jest zamknięta dla pasażerów i na peronie nie ma pasażerów",
+  "v": "mxaatdw8"
+ },
+ "q074": {
+  "p": "W przypadku gdy nie gaśnie biała lampka sygnalizacji hamulca pneumatycznego należy",
+  "o": "określić zahamowany wagon, na najbliższej stacji zahamować i odhamować pociąg, sprawdzić staczanie składu",
+  "mp": "W przypadku gdy nie gaśnie biała lampka sygnalizacji hamulca pneumatycznego należy",
+  "mo": "określić zahamowany wagon, na najbliższej stacji zahamować i odhamować pociąg, sprawdzić staczanie składu",
+  "v": "mxaatgkb"
+ },
+ "q075": {
+  "p": "Czy na STP Kabaty jest możliwe podanie sygnału zastępczego tzn. białe światło migające:",
+  "o": "nie ma takiej możliwości",
+  "mp": "Czy na STP Kabaty jest możliwe podanie sygnału zastępczego tzn. białe światło migające:",
+  "mo": "nie ma takiej możliwości",
+  "v": "mxaaqps1"
+ },
  "q076": {
   "p": "Wskaźnik W8 ( zmniejszyć prędkość jazdy) zobowiązuje maszynistę do",
   "o": "zmniejszenia prędkości jazdy na oznaczonym odcinku do 15 km/h,",
   "v": "mxaafhmi"
  },
+ "q077": {
+  "p": "Czy po wezwaniu pociągu pogotowia można ruszyć składem z miejsca ?",
+  "o": "nie można chyba, że uzyskaliśmy od dyspozytora ruchu inne polecenia",
+  "mp": "Czy po wezwaniu pociągu pogotowia można ruszyć składem z miejsca ?",
+  "mo": "nie można chyba, że uzyskaliśmy od dyspozytora ruchu inne polecenia",
+  "v": "mxaatiid"
+ },
+ "q078": {
+  "p": "W przypadku uszkodzenia urządzeń nagłaśniających, które  uniemożliwiają nadawanie ostrzeżeń o zamykaniu drzwi maszynista",
+  "o": "informuje o tym dyspozytora i doprowadza pociąg z pasażerami do stacji końcowej, ogłaszając komunikaty przez mikrofon",
+  "mp": "W przypadku uszkodzenia urządzeń nagłaśniających, które  uniemożliwiają nadawanie ostrzeżeń o zamykaniu drzwi maszynista",
+  "mo": "informuje o tym dyspozytora i doprowadza pociąg z pasażerami do stacji końcowej, ogłaszając komunikaty przez mikrofon",
+  "v": "mxaatln9"
+ },
+ "q079": {
+  "p": "Podaj prawidłową kolejność zdejmowania uziemiacza:",
+  "o": "z szyny prądowej, następnie z szyny jezdnej",
+  "mp": "Podaj prawidłową kolejność zdejmowania uziemiacza:",
+  "mo": "z szyny prądowej, następnie z szyny jezdnej",
+  "v": "mxaatnc9"
+ },
+ "q080": {
+  "p": "Dźwiękowy sygnał 'Do mnie' to:",
+  "o": "dwa długie tony",
+  "mp": "Dźwiękowy sygnał 'Do mnie' to:",
+  "mo": "dwa długie tony",
+  "v": "mxaaqqvv"
+ },
+ "q081": {
+  "p": "Wskaźnik  W17 (słupek biało-czerwony):",
+  "o": "stosowany tylko w terenie otwartym, oznacza miejsce przy zbiegających się torach, do którego wolno jeden z tych torów zająć taborem, aby zachować możliwość jazdy taboru po drugim torze",
+  "mp": "Wskaźnik  W17 (słupek biało-czerwony):",
+  "mo": "stosowany tylko w terenie otwartym, oznacza miejsce przy zbiegających się torach, do którego wolno jeden z tych torów zająć taborem, aby zachować możliwość jazdy taboru po drugim torze",
+  "v": "mxaaqtsy"
+ },
+ "q083": {
+  "p": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  Em, Fm  i Gm  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+  "o": "białe i czerwone",
+  "mp": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  Em, Fm  i Gm  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+  "mo": "białe i czerwone",
+  "v": "mxaaqwag"
+ },
+ "q087": {
+  "p": "Dopuszczalna prędkość jazdy na zalanym odcinku gdy poziom wody sięga stopki szyny nie może być większa niż",
+  "o": "35 km/h",
+  "mp": "Dopuszczalna prędkość jazdy na zalanym odcinku gdy poziom wody sięga stopki szyny nie może być większa niż",
+  "mo": "35 km/h",
+  "v": "mxaatpiv"
+ },
+ "q093": {
+  "p": "Zawracanie pociągu w miejscach, gdzie nie ma możliwości podania sygnałów na semaforach, odbywa się",
+  "o": "na rozkaz szczególny 'S'",
+  "mp": "Zawracanie pociągu w miejscach, gdzie nie ma możliwości podania sygnałów na semaforach, odbywa się",
+  "mo": "na rozkaz szczególny 'S'",
+  "v": "mxaaqy2w"
+ },
+ "q094": {
+  "p": "Czy wskaźnik W24 (wjazd na tor niewłaściwy) występuje  w tunelu",
+  "o": "nie",
+  "mp": "Czy wskaźnik W24 (wjazd na tor niewłaściwy) występuje  w tunelu",
+  "mo": "nie",
+  "v": "mxaaqzpw"
+ },
+ "q095": {
+  "p": "Wjazd pociągu na tor częściowo zajęty jest dopuszczalny na podstawie rozkazu 'S' z zachowaniem  następujących ograniczeń prędkości",
+  "o": "do 20 km/h, a podczas dojazdu do innego stojącego składu do 3 km/h",
+  "mp": "Wjazd pociągu na tor częściowo zajęty jest dopuszczalny na podstawie rozkazu 'S' z zachowaniem  następujących ograniczeń prędkości",
+  "mo": "do 20 km/h, a podczas dojazdu do innego stojącego składu do 3 km/h",
+  "v": "mxaatsvy"
+ },
+ "q096": {
+  "p": "Podkreśl zasadnicze kierunki określone w regulaminie technicznym dla każdego z torów znajdujących się na szlaku granicznym",
+  "o": "tor nr.4  STP – Ky ; Ky – STP ; tor dwukierunkowy.",
+  "mp": "Podkreśl zasadnicze kierunki określone w regulaminie technicznym dla każdego z torów znajdujących się na szlaku granicznym",
+  "mo": "tor nr.4  STP – Ky ; Ky – STP ; tor dwukierunkowy.",
+  "v": "mxaatvu5"
+ },
+ "q098": {
+  "p": "Na jakiej podstawie i z jaką prędkością odbywa się przejazd pociągu przez stację bez zatrzymania, gdy na peronie znajdują się pasażerowie ?",
+  "o": "na podstawie rozkazu 'O' z prędkością do 40 km/h",
+  "mp": "Na jakiej podstawie i z jaką prędkością odbywa się przejazd pociągu przez stację bez zatrzymania, gdy na peronie znajdują się pasażerowie ?",
+  "mo": "na podstawie rozkazu 'O' z prędkością do 40 km/h",
+  "v": "mxaatyql"
+ },
+ "q100": {
+  "p": "Dźwiękowy sygnał 'Ode mnie' to",
+  "o": "jeden długi ton",
+  "mp": "Dźwiękowy sygnał 'Ode mnie' to",
+  "mo": "jeden długi ton",
+  "v": "mxaar0vh"
+ },
+ "q101": {
+  "p": "Podaj prawidłową kolejność zakładania uziemiacza",
+  "o": "szyna jezdna, następnie szyna prądowa",
+  "mp": "Podaj prawidłową kolejność zakładania uziemiacza",
+  "mo": "szyna jezdna, następnie szyna prądowa",
+  "v": "mxaau0ct"
+ },
+ "q103": {
+  "p": "Dopuszczalna prędkość jazdy na zalanym odcinku gdy poziom wody sięga do połowy szyjki szyny nie może być większa niż",
+  "o": "15 km/h",
+  "mp": "Dopuszczalna prędkość jazdy na zalanym odcinku gdy poziom wody sięga do połowy szyjki szyny nie może być większa niż",
+  "mo": "15 km/h",
+  "v": "mxaau2k5"
+ },
+ "q105": {
+  "p": "Wskaźnik  Wm 17 (biało-czerwona belka):",
+  "o": "stosowany tylko w tunelu, wyznacza miejsce przy dwu zbiegających się torach, do którego wolno jeden z nich zająć taborem, aby zachować możliwość przejazdu taboru po drugim torze",
+  "mp": "Wskaźnik  Wm 17 (biało-czerwona belka):",
+  "mo": "stosowany tylko w tunelu, wyznacza miejsce przy dwu zbiegających się torach, do którego wolno jeden z nich zająć taborem, aby zachować możliwość przejazdu taboru po drugim torze",
+  "v": "mxaar3wm"
+ },
+ "q107": {
+  "p": "Jaka prędkość obowiązuje podczas jazdy po torze niewłaściwym",
+  "o": "do 40 km/h",
+  "mp": "Jaka prędkość obowiązuje podczas jazdy po torze niewłaściwym",
+  "mo": "do 40 km/h",
+  "v": "mxaau491"
+ },
+ "q112": {
+  "p": "Sygnał D1 (Stój – tarcza zatrzymania) w tunelu ustawia się",
+  "o": "w osi toru",
+  "mp": "Sygnał D1 (Stój – tarcza zatrzymania) w tunelu ustawia się",
+  "mo": "w osi toru",
+  "v": "mxaar5ji"
+ },
+ "q128": {
+  "p": "Jakim napięciem zasilany jest system wentylacji salonu pasażerskiego",
+  "o": "110 V DC lub 80 V DC w zależności od typu pociągu",
+  "mp": "Jakim napięciem zasilany jest system wentylacji salonu pasażerskiego",
+  "mo": "110 V DC lub 80 V DC w zależności od typu pociągu",
+  "v": "mxaau6k2"
+ },
+ "q130": {
+  "p": "Na zamkniętym torze szlakowym obowiązuje",
+  "o": "nie obowiazuje żaden kierunek",
+  "mp": "Na zamkniętym torze szlakowym obowiązuje",
+  "mo": "nie obowiazuje żaden kierunek",
+  "v": "mxaau827"
+ },
+ "q131": {
+  "p": "Zasadniczym kierunkiem toru nr. 3 znajdującym się na szlaku granicznym jest",
+  "o": "kierunek STP -> A1 Kabaty",
+  "mp": "Zasadniczym kierunkiem toru nr. 3 znajdującym się na szlaku granicznym jest",
+  "mo": "kierunek STP -> A1 Kabaty",
+  "v": "mxaaua2j"
+ },
+ "q138": {
+  "p": "Kto decyduje o prędkości pociągu w przypadku kolejnego przejazdu na torze prób?",
+  "o": "prowadzący pociąg",
+  "mp": "Kto decyduje o prędkości pociągu w przypadku kolejnego przejazdu na torze prób?",
+  "mo": "prowadzący pociąg",
+  "v": "mxaaubth"
+ },
+ "q139": {
+  "p": "Z jaką maksymalną prędkością można jeździć na torze prób?",
+  "o": "Na torze prób pociąg może jeździć z maksymalną prędkością wynikającą z konstrukcji pojazdu, geometrii toru, harmonogramu jazd i ograniczeń wprowadzonych przez Dział Torowy",
+  "mp": "Z jaką maksymalną prędkością można jeździć na torze prób?",
+  "mo": "Na torze prób pociąg może jeździć z maksymalną prędkością wynikającą z konstrukcji pojazdu, geometrii toru, harmonogramu jazd i ograniczeń wprowadzonych przez Dział Torowy",
+  "v": "mxaauejk"
+ },
+ "q140": {
+  "p": "W przypadku zaniku kontroli drzwi podczas jazdy w ruchu pasażerskim prowadzący pociąg",
+  "o": "w miarę możliwości doprowadza pociąg do najbliższej stacji",
+  "mp": "W przypadku zaniku kontroli drzwi podczas jazdy w ruchu pasażerskim prowadzący pociąg",
+  "mo": "w miarę możliwości doprowadza pociąg do najbliższej stacji",
+  "v": "mxaaugn3"
+ },
+ "q141": {
+  "p": "Pominięcie semafora Km na 'stój', (umieszczonego na STP) podczas wjazdu do tunelu, możliwe jest na",
+  "o": "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+  "mp": "Pominięcie semafora Km na 'stój', (umieszczonego na STP) podczas wjazdu do tunelu, możliwe jest na",
+  "mo": "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+  "v": "mxaar84k"
+ },
+ "q142": {
+  "p": "Pominięcie semafora Mm na „stój” umieszczonego na STP w celu wykonania manewrów jest możliwe",
+  "o": "na rozkaz szczególny „S” ,wydany przez dyżurnego ruchu STP",
+  "mp": "Pominięcie semafora Mm na „stój” umieszczonego na STP w celu wykonania manewrów jest możliwe",
+  "mo": "na rozkaz szczególny „S” ,wydany przez dyżurnego ruchu STP",
+  "v": "mxaarai3"
+ },
+ "q147": {
+  "p": "Podczas przejazdu próbnego",
+  "o": "dopuszcza się przewóz pracowników metra (w celu dojazdu do określonych miejsc pracy)",
+  "mp": "Podczas przejazdu próbnego",
+  "mo": "dopuszcza się przewóz pracowników metra (w celu dojazdu do określonych miejsc pracy)",
+  "v": "mxaauic7"
+ },
+ "q150": {
+  "p": "W przypadku zaklinowania się zestawu kołowego należy ograniczyć prędkość pociągu",
+  "o": "do 5km/h na zwrotnicach",
+  "mp": "W przypadku zaklinowania się zestawu kołowego należy ograniczyć prędkość pociągu",
+  "mo": "do 5km/h na zwrotnicach",
+  "v": "mxaauk8v"
+ },
+ "q152": {
+  "p": "Ruch pociągów powinien być wstrzymany jeżeli widoczność sygnalizatorów i wskaźników na odcinku toru nie przekracza",
+  "o": "10 metrów",
+  "mp": "Ruch pociągów powinien być wstrzymany jeżeli widoczność sygnalizatorów i wskaźników na odcinku toru nie przekracza",
+  "mo": "10 metrów",
+  "v": "mxaarcji"
+ },
+ "q153": {
+  "p": "W przypadku awarii urządzeń łączności prowadzący pociąg",
+  "o": "wysadza pasażerów na najbliższe stacji",
+  "mp": "W przypadku awarii urządzeń łączności prowadzący pociąg",
+  "mo": "wysadza pasażerów na najbliższe stacji",
+  "v": "mxaaulsh"
+ },
+ "q154": {
+  "p": "Ile wynosi dopuszczalna odchyłka dla odjazdu pociągu względem rozkładu jazdy w okresie obowiązywania następstwa czasowego równego 15 minut, np :  jazdy nocne",
+  "o": "przyśpieszenie  o 59 sekund , opóźnienie o 2 minuty i 59 sekund",
+  "mp": "Ile wynosi dopuszczalna odchyłka dla odjazdu pociągu względem rozkładu jazdy w okresie obowiązywania następstwa czasowego równego 15 minut, np :  jazdy nocne",
+  "mo": "przyśpieszenie  o 59 sekund , opóźnienie o 2 minuty i 59 sekund",
+  "v": "mxaaup3b"
+ },
+ "q156": {
+  "p": "Czy wskaźnik W24 wjazd na tor niewłaściwy występuje w tunelu",
+  "o": "nie",
+  "mp": "Czy wskaźnik W24 wjazd na tor niewłaściwy występuje w tunelu",
+  "mo": "nie",
+  "v": "mxaare82"
+ },
+ "q157": {
+  "p": "Dźwiękowy sygnał „Zwolnić” to",
+  "o": "kilka przeciągłych tonów,",
+  "mp": "Dźwiękowy sygnał „Zwolnić” to",
+  "mo": "kilka przeciągłych tonów,",
+  "v": "mxaarfhw"
+ },
+ "q159": {
+  "p": "Na rękawicach dielektrycznych (sprzęt ochronny zasadniczy) powinna być umieszczona",
+  "o": "data następnego badania",
+  "mp": "Na rękawicach dielektrycznych (sprzęt ochronny zasadniczy) powinna być umieszczona",
+  "mo": "data następnego badania",
+  "v": "mxaauqwl"
+ },
+ "q161": {
+  "p": "Dopuszczalna prędkość jazdy przy poziomie wody powyżej główki szyny nie może być większa niż",
+  "o": "10 km/h",
+  "mp": "Dopuszczalna prędkość jazdy przy poziomie wody powyżej główki szyny nie może być większa niż",
+  "mo": "10 km/h",
+  "v": "mxaausqy"
+ },
+ "q165": {
+  "p": "Oznaczenie pociągu technicznego w rozkazie szczególnym jest",
+  "o": "d",
+  "mp": "Oznaczenie pociągu technicznego w rozkazie szczególnym jest",
+  "mo": "d",
+  "v": "mxaautxb"
+ },
+ "q166": {
+  "p": "Oznaczenie pociągu doświadczalnego w rozkazie szczególnym",
+  "o": "D",
+  "mp": "Oznaczenie pociągu doświadczalnego w rozkazie szczególnym",
+  "mo": "D",
+  "v": "mxaauv6e"
+ },
+ "q169": {
+  "p": "W tunelach szlakowych umieszczono telefony tunelowe umożliwiające bezpośrednią łączność z CD w odległości",
+  "o": "nie przekraczającej 150m",
+  "mp": "W tunelach szlakowych umieszczono telefony tunelowe umożliwiające bezpośrednią łączność z CD w odległości",
+  "mo": "nie przekraczającej 150m",
+  "v": "mxaauxdv"
+ },
+ "q174": {
+  "p": "W pociągu INSPIRO sygnał zamknięcia drzwi i rozgłoszenie pasażerskie są",
+  "o": "niezależne",
+  "mp": "W pociągu INSPIRO sygnał zamknięcia drzwi i rozgłoszenie pasażerskie są",
+  "mo": "niezależne",
+  "v": "mxaarh12"
+ },
+ "q197": {
+  "p": "Jak należy postąpić w przypadku stwierdzenia braku oznaczenia końca pociągu na linii?",
+  "o": "zgłosić dyspozytorowi ruchu, dokończyć  obieg, następnie pociąg musi  wyjechać awaryjnie na STP",
+  "mp": "Jak należy postąpić w przypadku stwierdzenia braku oznaczenia końca pociągu na linii?",
+  "mo": "zgłosić dyspozytorowi ruchu, dokończyć  obieg, następnie pociąg musi  wyjechać awaryjnie na STP",
+  "v": "mxaauzvn"
+ },
+ "q198": {
+  "p": "Jak należy postąpić w przypadku braku oświetlenia czołowego pociągu na linii?",
+  "o": "zgłosić dyspozytorowi ruchu i przy załączonym oświetleniu tunelowym, kontynuuje jazdę bez pasażerów, następnie pociąg musi wyjechać awaryjnie",
+  "mp": "Jak należy postąpić w przypadku braku oświetlenia czołowego pociągu na linii?",
+  "mo": "zgłosić dyspozytorowi ruchu i przy załączonym oświetleniu tunelowym, kontynuuje jazdę bez pasażerów, następnie pociąg musi wyjechać awaryjnie",
+  "v": "mxaav2qu"
+ },
+ "q199": {
+  "p": "Z jaką prędkością odbywa się jazda na widoczność?",
+  "o": "umożliwiającą zatrzymanie się pojazdu przed przeszkodą",
+  "mp": "Z jaką prędkością odbywa się jazda na widoczność?",
+  "mo": "umożliwiającą zatrzymanie się pojazdu przed przeszkodą",
+  "v": "mxaav4dp"
+ },
+ "q200": {
+  "p": "Jak wygląda unieważniony semafor?",
+  "o": "na sygnalizatorze umieszczony jest krzyż",
+  "mp": "Jak wygląda unieważniony semafor?",
+  "mo": "na sygnalizatorze umieszczony jest krzyż",
+  "v": "mxaarijs"
+ },
+ "q202": {
+  "p": "Co jest podstawą do prowadzenia ruchu w tunelu przy załączonych semaforach?",
+  "o": "wskazania sygnalizatorów przytorowych",
+  "mp": "Co jest podstawą do prowadzenia ruchu w tunelu przy załączonych semaforach?",
+  "mo": "wskazania sygnalizatorów przytorowych",
+  "v": "mxaarkf8"
+ },
+ "q204": {
+  "p": "Co oznacza dźwiękowy sygnał Rp1 - jeden długi ton",
+  "o": "baczność",
+  "mp": "Co oznacza dźwiękowy sygnał Rp1 - jeden długi ton",
+  "mo": "baczność",
+  "v": "mxaarlrx"
+ },
  "q205": {
   "p": "Sygnał S3 – jedno światło pomarańczowe oznacza",
   "o": "Sygnał S3, który zezwala na jazdę pociągu z prędkością nie większą niż 40 km/h, następny semafor może być ciemny",
   "v": "mxaafkha"
+ },
+ "q206": {
+  "p": "Co to jest ruch zorganizowany?",
+  "o": "ruch po torach, obsługiwanych przez urządzenia srp",
+  "mp": "Co to jest ruch zorganizowany?",
+  "mo": "ruch po torach, obsługiwanych przez urządzenia srp",
+  "v": "mxaav5up"
+ },
+ "q250": {
+  "p": "System SOP-2W oddziałuje na pociąg za pomocą sygnałów umożliwiających",
+  "o": "załączenie hamowania awaryjnego",
+  "mp": "System sop 2W oddziałuje na pociąg za pomocą sygnałów umożliwiających",
+  "mo": "załączenie hamowania awaryjnego",
+  "v": "mxaarnk5"
  },
  "q253": {
   "p": "Jaki warunek musi być spełniony na M2, żeby SOP-3 zezwolił dojechać do semafora wskazującego sygnał 'S1-stój' za którym znajduje się rozjazd, z prędkością Vk > 0?",
@@ -15,5 +484,320 @@
   "mp": "Jaki warunek musi być spełniony na M2, żeby sop 3 zezwolił dojechać do semafora wskazującego sygnał 'S1-stój' za którym znajduje się rozjazd, z prędkością Vk > 0?",
   "mo": "droga przebiegu utwierdzona na wprost i dwa odcinki aop za semaforem wolne",
   "v": "mxaamvdc"
+ },
+ "q269": {
+  "p": "Przejazd pociągu przez stacje bez zatrzymania bez roskazu szczególnego 'O' może odbywac się",
+  "o": "po zakończeniu przewozów pasażerskich i zamknięciu stacji",
+  "mp": "Przejazd pociągu przez stacje bez zatrzymania bez roskazu szczególnego 'O' może odbywac się",
+  "mo": "po zakończeniu przewozów pasażerskich i zamknięciu stacji",
+  "v": "mxaav81m"
+ },
+ "q270": {
+  "p": "Podstawowo dla prowadzenia ruchu pociągów pasażerskich stosuje się urzadzenia aop lub app",
+  "o": "przy wyłączonych semaforach na obu liniach metra",
+  "mp": "Podstawowo dla prowadzenia ruchu pociągów pasażerskich stosuje się urzadzenia aop lub app",
+  "mo": "przy wyłączonych semaforach na obu liniach metra",
+  "v": "mxaava3e"
+ },
+ "q271": {
+  "p": "Z jaką predkością odbywa sie 'jazda na widoczność'",
+  "o": "do 20 km/h umożliwiającą zatrzymanie pojazdu przed przeszkodą",
+  "mp": "Z jaką predkością odbywa sie 'jazda na widoczność'",
+  "mo": "do 20 km/h umożliwiającą zatrzymanie pojazdu przed przeszkodą",
+  "v": "mxaavc1y"
+ },
+ "q272": {
+  "p": "Jazda po torze prób dwoma pociągami",
+  "o": "nie jest dozwolona",
+  "mp": "Jazda po torze prób dwoma pociągami",
+  "mo": "nie jest dozwolona",
+  "v": "mxaavd6m"
+ },
+ "q273": {
+  "p": "Maksymalna prędkość z jaką może poruszac się pociąg po torze prób",
+  "o": "prędkość konstrukcyjna taboru",
+  "mp": "Maksymalna prędkość z jaką może poruszac się pociąg po torze prób",
+  "mo": "prędkość konstrukcyjna taboru",
+  "v": "mxaaver5"
+ },
+ "q274": {
+  "p": "W jakiej odległości w tunelach szlakowych umieszczono przewodowe telefony tunelowe umożliwiające bezpośrednią łaczność z Dyspozytorem?",
+  "o": "około 150m",
+  "mp": "W jakiej odległości w tunelach szlakowych umieszczono przewodowe telefony tunelowe umożliwiające bezpośrednią łaczność z Dyspozytorem?",
+  "mo": "około 150m",
+  "v": "mxaavgzh"
+ },
+ "q275": {
+  "p": "Po otrzymaniu przez maszynistę informacji o bagażu pozostawionym w wagonie, bez opieki właściciela maszynista powinien",
+  "o": "informuje Dyspozytora Ruchu o pozostawionym bagażu i po dojechaniu do stacji stosuje się do jego poleceń",
+  "mp": "Po otrzymaniu przez maszynistę informacji o bagażu pozostawionym w wagonie, bez opieki właściciela maszynista powinien",
+  "mo": "informuje Dyspozytora Ruchu o pozostawionym bagażu i po dojechaniu do stacji stosuje się do jego poleceń",
+  "v": "mxaavjop"
+ },
+ "q276": {
+  "p": "Ograniczenie prędkości podczas jazdy doświadczalnej po torze prób obowiązuje",
+  "o": "podczas pierwszego przejazdu w obu kierunkach do 20 km/h",
+  "mp": "Ograniczenie prędkości podczas jazdy doświadczalnej po torze prób obowiązuje",
+  "mo": "podczas pierwszego przejazdu w obu kierunkach do 20 km/h",
+  "v": "mxaavlxy"
+ },
+ "q278": {
+  "p": "Wyjazd z STP na szlak graniczny jest dozwolony",
+  "o": "na podstawie sygnału S3 (pomarańczowe światło na semaforze Jm, Km, Lm, Mm",
+  "mp": "Wyjazd z STP na szlak graniczny jest dozwolony",
+  "mo": "na podstawie sygnału S3 (pomarańczowe światło na semaforze Jm, Km, Lm, Mm",
+  "v": "mxaavof3"
+ },
+ "q279": {
+  "p": "Wjazd pociągu na szlak graniczny odbywa się",
+  "o": "na podstawie sygnału zezwalającego na semaforze, urzadzenia aop w pociągu załączone",
+  "mp": "Wjazd pociągu na szlak graniczny odbywa się",
+  "mo": "na podstawie sygnału zezwalającego na semaforze, urzadzenia aop w pociągu załączone",
+  "v": "mxaavqgn"
+ },
+ "q280": {
+  "p": "Co powinno być między innymi zawarte w rozkazie szczególnym 'S' przy prowadzeniu ruchu dwukierunkowego",
+  "o": "nazwa semafora, lub semaforów wskazujacych sygnał 'STÓJ' w drodze przebiegu i na jakiej podstawie nastapi wyjazd z odcinka o ruchu dwukierunkowym na odcinek o ruchu jednokierunkowym",
+  "mp": "Co powinno być między innymi zawarte w rozkazie szczególnym 'S' przy prowadzeniu ruchu dwukierunkowego",
+  "mo": "nazwa semafora, lub semaforów wskazujacych sygnał 'STÓJ' w drodze przebiegu i na jakiej podstawie nastapi wyjazd z odcinka o ruchu dwukierunkowym na odcinek o ruchu jednokierunkowym",
+  "v": "mxaavu30"
+ },
+ "q281": {
+  "p": "Czy pociąg pasażerski zatrzymany na szlaku może być cofany?",
+  "o": "tak, tylko na polecenie osoby prowadzącej ruch w tym obszrze",
+  "mp": "Czy pociąg pasażerski zatrzymany na szlaku może być cofany?",
+  "mo": "tak, tylko na polecenie osoby prowadzącej ruch w tym obszrze",
+  "v": "mxaavvxo"
+ },
+ "q282": {
+  "p": "Do jakiego okregu nastawczego (której stacji) należą tory miedzy I a II linia metra?",
+  "o": "stacji C-10 Rondo ONZ",
+  "mp": "Do jakiego okregu nastawczego (której stacji) należą tory miedzy I a II linia metra?",
+  "mo": "stacji C-10 Rondo ONZ",
+  "v": "mxaavxy2"
+ },
+ "q283": {
+  "p": "Podczs przejazdu próbnego (pierwszy przejazd po przerwie w ruchu pasażerskim)",
+  "o": "dopuszcza sie przewóz pracowników metra w celu dojazdu do kreślonych miejsc pracy",
+  "mp": "Podczs przejazdu próbnego (pierwszy przejazd po przerwie w ruchu pasażerskim)",
+  "mo": "dopuszcza sie przewóz pracowników metra w celu dojazdu do kreślonych miejsc pracy",
+  "v": "mxaaw05t"
+ },
+ "q284": {
+  "p": "Jaki kierunek zasadniczy obowiązuje na zamkniętym torze szlakowym?",
+  "o": "nie obowiązuje żaden kierunek",
+  "mp": "Jaki kierunek zasadniczy obowiązuje na zamkniętym torze szlakowym?",
+  "mo": "nie obowiązuje żaden kierunek",
+  "v": "mxaaw1rs"
+ },
+ "q285": {
+  "p": "Czy pociągiem pogotowia może być pociąg z pasażerami?",
+  "o": "może być",
+  "mp": "Czy pociągiem pogotowia może być pociąg z pasażerami?",
+  "mo": "może być",
+  "v": "mxaaw38v"
+ },
+ "q286": {
+  "p": "W przypadku zaklinowania się zestawu kołowego, należy zjechać w tory odstawcze z zachowaniem następującej prędkości",
+  "o": "do 5 km/h na zwrotnicach",
+  "mp": "W przypadku zaklinowania się zestawu kołowego, należy zjechać w tory odstawcze z zachowaniem następującej prędkości",
+  "mo": "do 5 km/h na zwrotnicach",
+  "v": "mxaaw5mb"
+ },
+ "q287": {
+  "p": "Wyjazd z toru stacyjnego nieposiadającego semafora mozliwy jest na podstawie",
+  "o": "rozkazu szczególnego 'S'",
+  "mp": "Wyjazd z toru stacyjnego nieposiadającego semafora mozliwy jest na podstawie",
+  "mo": "rozkazu szczególnego 'S'",
+  "v": "mxaarp5r"
+ },
+ "q288": {
+  "p": "W przypadku wystąpienia awarii uniemożliwiającej kontynuowanie jazdy, maszynista zgłasza potrzebę wezwania pociągu pogotowia",
+  "o": "po 10 minutach lub po stwierdzeniu, że awarii nie można usunąc na linii",
+  "mp": "W przypadku wystąpienia awarii uniemożliwiającej kontynuowanie jazdy, maszynista zgłasza potrzebę wezwania pociągu pogotowia",
+  "mo": "po 10 minutach lub po stwierdzeniu, że awarii nie można usunąc na linii",
+  "v": "mxaaw8dm"
+ },
+ "q289": {
+  "p": "W przypadku awarii urządzeń łaczności w pociągu",
+  "o": "pociąg na najbliższej stacji należy wyposażyć w przenośne środki łączności",
+  "mp": "W przypadku awarii urządzeń łaczności w pociągu",
+  "mo": "pociąg na najbliższej stacji należy wyposażyć w przenośne środki łączności",
+  "v": "mxaawa9n"
+ },
+ "q290": {
+  "p": "Po jakim czasie Dyspozytor Ruchu może uruchomić pociąg pogotowia kiedy inny skład zatrzymał się nieplanowo i nie można nawiązać z nim łączniści",
+  "o": "w potrze ruchu pasażerskiego po upływie 5 minut",
+  "mp": "Po jakim czasie Dyspozytor Ruchu może uruchomić pociąg pogotowia kiedy inny skład zatrzymał się nieplanowo i nie można nawiązać z nim łączniści",
+  "mo": "w potrze ruchu pasażerskiego po upływie 5 minut",
+  "v": "mxaawcza"
+ },
+ "q291": {
+  "p": "Z powodu awarii urządzeń aop w pociągu dyspozytor może załączyć semafory dla przejazdu pociągu z wyłączonymi urządzeniami aop, informując o tym prowadzącego pociąg za pomocą",
+  "o": "rozkazu szczególnego 'O'",
+  "mp": "Z powodu awarii urządzeń aop w pociągu dyspozytor może załączyć semafory dla przejazdu pociągu z wyłączonymi urządzeniami aop, informując o tym prowadzącego pociąg za pomocą",
+  "mo": "rozkazu szczególnego 'O'",
+  "v": "mxaarryc"
+ },
+ "q293": {
+  "p": "jaki sygnał lub wskazanie semafora uznajemy za sygnał wątpliwy?",
+  "o": "jeżeli obraz odebranego sygnału lub wskazanie sygnalizatora nie odpowiada ściśle ustalonej formie to taki sygnał lub wskazanie jest ssygnałem wątpliwym",
+  "mp": "jaki sygnał lub wskazanie semafora uznajemy za sygnał wątpliwy?",
+  "mo": "jeżeli obraz odebranego sygnału lub wskazanie sygnalizatora nie odpowiada ściśle ustalonej formie to taki sygnał lub wskazanie jest ssygnałem wątpliwym",
+  "v": "mxaaruu3"
+ },
+ "q294": {
+  "p": "Który z wymienionych sygnałów podawanych na sygnalizatorze przytorowym nie jest sygnałem wątpliwym?",
+  "o": "brak wyświetlanego sygnału na semaforze - semafor ciemny",
+  "mp": "Który z wymienionych sygnałów podawanych na sygnalizatorze przytorowym nie jest sygnałem wątpliwym?",
+  "mo": "brak wyświetlanego sygnału na semaforze - semafor ciemny",
+  "v": "mxaarwyu"
+ },
+ "q295": {
+  "p": "Jaka prędkość obowiązuje podczas jazdy w kierunku niewłaściwym na linii M1?",
+  "o": "do 40 km/h",
+  "mp": "Jaka prędkość obowiązuje podczas jazdy w kierunku niewłaściwym na linii M1?",
+  "mo": "do 40 km/h",
+  "v": "mxaawf05"
+ },
+ "q296": {
+  "p": "Podczas wyjazdu składu z torów odstawczych maszynista przestrzega",
+  "o": "poleceń zawartych w rozkazie 'S' przy braku mozliwości podania sygnału",
+  "mp": "Podczas wyjazdu składu z torów odstawczych maszynista przestrzega",
+  "mo": "poleceń zawartych w rozkazie 'S' przy braku mozliwości podania sygnału",
+  "v": "mxaawgtz"
+ },
+ "q297": {
+  "p": "Pominięcie semafora Gm wskazującego sygnał 'stój' (umieszczonego na stp) podczas przejazdu po głowicy STP, dozwolone jest na podstawie",
+  "o": "rozkazu szczególnego 'S' wydanego przez dyżurnego ruchu STP",
+  "mp": "Pominięcie semafora Gm wskazującego sygnał 'stój' (umieszczonego na stp) podczas przejazdu po głowicy STP, dozwolone jest na podstawie",
+  "mo": "rozkazu szczególnego 'S' wydanego przez dyżurnego ruchu STP",
+  "v": "mxaarzuq"
+ },
+ "q298": {
+  "p": "Za pomoca rozkazu szczególnego 'S' wydaje sie prowadzącemu pojazd",
+  "o": "zezwolenie na wjazd na tor zamknięty",
+  "mp": "Za pomoca rozkazu szczególnego 'S' wydaje sie prowadzącemu pojazd",
+  "mo": "zezwolenie na wjazd na tor zamknięty",
+  "v": "mxaawiff"
+ },
+ "q299": {
+  "p": "jak należy postapić w przypadku braku oświetlenia czołowego pociągu na linii?",
+  "o": "zgłosić Dyspozytorowi Ruchu i przy załączonym oświetleniu tunelowym, kontynuje jazdę bez pasażerów, następnie pociąg musi wyjechać awaryjnie",
+  "mp": "jak należy postapić w przypadku braku oświetlenia czołowego pociągu na linii?",
+  "mo": "zgłosić Dyspozytorowi Ruchu i przy załączonym oświetleniu tunelowym, kontynuje jazdę bez pasażerów, następnie pociąg musi wyjechać awaryjnie",
+  "v": "mxaawl7u"
+ },
+ "q300": {
+  "p": "Postępowanie w przypadku awarii systemu lokazlizacji peronu (SLP)",
+  "o": "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system wyłącznikiem i po dokończeniu obiegu wyjechac na STP",
+  "mp": "Postępowanie w przypadku awarii systemu lokazlizacji peronu (SLP)",
+  "mo": "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system wyłącznikiem i po dokończeniu obiegu wyjechac na STP",
+  "v": "mxaawnmc"
+ },
+ "q303": {
+  "p": "Zasilenie wysokim napieciem motorowego wagonu konieczny jest kontakt z szyną prądową",
+  "o": "co najmniej jednego odbieraka w wagonie",
+  "mp": "Zasilenie wysokim napieciem motorowego wagonu konieczny jest kontakt z szyną prądową",
+  "mo": "co najmniej jednego odbieraka w wagonie",
+  "v": "mxaawpea"
+ },
+ "q309": {
+  "p": "Jakim napięciem zasilany jest system wentylacji salonu pasażerskiego w pociągach metra",
+  "o": "110 V DC lub 80 V DC w zależności od typu pociągu",
+  "mp": "Jakim napięciem zasilany jest system wentylacji salonu pasażerskiego w pociągach metra",
+  "mo": "110 V DC lub 80 V DC w zależności od typu pociągu",
+  "v": "mxaawrux"
+ },
+ "q310": {
+  "p": "Jakie jest prawidłowe postępowanie w przypadku awarii systemu dostępu maszynisty do kabiny maszynisty?",
+  "o": "zgłosić awarię Dyspozytorowi Ruchu, wyłączyc system bezpiecznikiem i kontynuować jazdę do zakończenia ruchu pasażerskiego",
+  "mp": "Jakie jest prawidłowe postępowanie w przypadku awarii systemu dostępu maszynisty do kabiny maszynisty?",
+  "mo": "zgłosić awarię Dyspozytorowi Ruchu, wyłączyc system bezpiecznikiem i kontynuować jazdę do zakończenia ruchu pasażerskiego",
+  "v": "mxaawum1"
+ },
+ "q326": {
+  "p": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  E m, F m  i G m  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+  "o": "białe i czerwone",
+  "mp": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  E m, F m  i G m  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+  "mo": "białe i czerwone",
+  "v": "mxaas2et"
+ },
+ "q327": {
+  "p": "Pominięcie semafora Km na 'stój' ,(umieszczonego na STP) podczas wjazdu do tunelu , możliwe   jest na",
+  "o": "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+  "mp": "Pominięcie semafora Km na 'stój' ,(umieszczonego na STP) podczas wjazdu do tunelu , możliwe   jest na",
+  "mo": "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+  "v": "mxaas4vr"
+ },
+ "q328": {
+  "p": "Co oznacza dźwiękowy sygnał Rp1 -  jeden długi ton",
+  "o": "baczność",
+  "mp": "Co oznacza dźwiękowy sygnał Rp1 -  jeden długi ton",
+  "mo": "baczność",
+  "v": "mxaas6d2"
+ },
+ "q334": {
+  "p": "Pierwszy przejazd po torze prób powinien:",
+  "o": "Odbywać się w obu kierunkach z prędkością do 20km/h",
+  "mp": "Pierwszy przejazd po torze prób powinien:",
+  "mo": "Odbywać się w obu kierunkach z prędkością do 20km/h",
+  "v": "mxaawwdl"
+ },
+ "q335": {
+  "p": "Tory szlaku granicznego pomiedzy linią metra a STP Kabaty należą do okregu nastawczego stacji:",
+  "o": "A1 Kabaty",
+  "mp": "Tory szlaku granicznego pomiedzy linią metra a STP Kabaty należą do okregu nastawczego stacji:",
+  "mo": "A1 Kabaty",
+  "v": "mxaawy4m"
+ },
+ "q336": {
+  "p": "Pociąg pogotowia jest to pociag uruchamiany:",
+  "o": "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągow metra, a dyspozytor ruchu nie może wykorzystać urządzeń app do automatycznego doprowadzenia pociągu do najbliższej stacji",
+  "mp": "Pociąg pogotowia jest to pociag uruchamiany:",
+  "mo": "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągow metra, a dyspozytor ruchu nie może wykorzystać urządzeń app do automatycznego doprowadzenia pociągu do najbliższej stacji",
+  "v": "mxaax1m4"
+ },
+ "q337": {
+  "p": "W przypadku powstania pożaru w jadącym pociągu prowadzący pociąg powinien:",
+  "o": "dojechać do najbliższej stacji, jeśli tylko jest to możliwe, powiadomic o tym dyspozytora ruchu, wykorzystując system rozgłoszeniowych powiadomić pasażerów o zdarzeniu i przygotowaniu się do ewakuacji po dojechaniu na stację, a po dojeździe do peronu otworzyc drzwi i nakazać pasażerom natychmiast opuścić pociag",
+  "mp": "W przypadku powstania pożaru w jadącym pociągu prowadzący pociąg powinien:",
+  "mo": "dojechać do najbliższej stacji, jeśli tylko jest to możliwe, powiadomic o tym dyspozytora ruchu, wykorzystując system rozgłoszeniowych powiadomić pasażerów o zdarzeniu i przygotowaniu się do ewakuacji po dojechaniu na stację, a po dojeździe do peronu otworzyc drzwi i nakazać pasażerom natychmiast opuścić pociag",
+  "v": "mxaax5x3"
+ },
+ "q338": {
+  "p": "W przypadku braku sygnałów końca pociągu:",
+  "o": "pociąg należy wycofać z ruchu pasażerskiego po dojechaniu do stacji końcowej",
+  "mp": "W przypadku braku sygnałów końca pociągu:",
+  "mo": "pociąg należy wycofać z ruchu pasażerskiego po dojechaniu do stacji końcowej",
+  "v": "mxaax7ra"
+ },
+ "q340": {
+  "p": "Rozkaz szczególny 'S' jest wydawany gdy pociag:",
+  "o": "Powienien minać semafor wskazujący sygnał 'STÓJ' lub sygnał wątpliwy",
+  "mp": "Rozkaz szczególny 'S' jest wydawany gdy pociag:",
+  "mo": "Powienien minać semafor wskazujący sygnał 'STÓJ' lub sygnał wątpliwy",
+  "v": "mxaas89o"
+ },
+ "q341": {
+  "p": "Przejazd pociągów bez zatrzymania przy peronie bez konieczności powiadamiania prowadzących pociągi metra rozkazem szczególnym 'O' jest mozliwe:",
+  "o": "po zakończeniu przewozów pasażerskich i zamknięciu stacji",
+  "mp": "Przejazd pociągów bez zatrzymania przy peronie bez konieczności powiadamiania prowadzących pociągi metra rozkazem szczególnym 'O' jest mozliwe:",
+  "mo": "po zakończeniu przewozów pasażerskich i zamknięciu stacji",
+  "v": "mxaaxaeb"
+ },
+ "q342": {
+  "p": "W przypadku pozyskania informacji o próbie wtargnięcia lub wtargnięciu osoby nieuprawnionej do kabiny pociągu, gdy pociag znajduje się w ruchu na szlaku należy:",
+  "o": "powiadomić dyspozytora ruchu o zdarzeniu i kontynuować jazdę do najbliższej stacji. Następnie sprawdzić kabine i uzgodnić z dyspozytorem ruchu dalsze postepowanie",
+  "mp": "W przypadku pozyskania informacji o próbie wtargnięcia lub wtargnięciu osoby nieuprawnionej do kabiny pociągu, gdy pociag znajduje się w ruchu na szlaku należy:",
+  "mo": "powiadomić dyspozytora ruchu o zdarzeniu i kontynuować jazdę do najbliższej stacji. Następnie sprawdzić kabine i uzgodnić z dyspozytorem ruchu dalsze postepowanie",
+  "v": "mxaaxe9x"
+ },
+ "q343": {
+  "p": "Dopuszczalna prędkość jazdy na zalanym odcinku powinna być określona przez prowadzącego pociąg i nie może byc większa niż:",
+  "o": "35 km/h - gdy poziom wody sięga stopki szyny",
+  "mp": "Dopuszczalna prędkość jazdy na zalanym odcinku powinna być określona przez prowadzącego pociąg i nie może byc większa niż:",
+  "mo": "35 km/h - gdy poziom wody sięga stopki szyny",
+  "v": "mxaaxgwv"
  }
 }
