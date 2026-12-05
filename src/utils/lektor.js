@@ -8,12 +8,9 @@ export const lektorTexts = (q) => ({
   o: String(q.content?.[q.correct] ?? "").replace(/^\s*-\s*/, "").trim(),
 });
 
-// Pytania z rysunkiem pomijamy: bez obrazka nie da się na nie odpowiedzieć.
-export const canRecord = (q) => !q.image;
-
 export const hasRecording = (q, manifest) => {
   const m = manifest?.[q.id];
-  if (!m || !canRecord(q)) return false;
+  if (!m) return false;
   const t = lektorTexts(q);
   return m.p === t.p && m.o === t.o;
 };

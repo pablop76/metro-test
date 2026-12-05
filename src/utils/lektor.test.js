@@ -22,9 +22,12 @@ describe("hasRecording", () => {
     expect(hasRecording({ ...Q, question: "Dźwiękowy sygnał 'Do mnie' to" }, MANIFEST)).toBe(false);
   });
 
-  it("pomija pytania bez nagrania i z rysunkiem", () => {
+  it("pomija pytania bez nagrania", () => {
     expect(hasRecording({ ...Q, id: "q999" }, MANIFEST)).toBe(false);
-    expect(hasRecording({ ...Q, image: "./images/a.png" }, MANIFEST)).toBe(false);
     expect(hasRecording(Q, null)).toBe(false);
+  });
+
+  it("czyta też pytania z rysunkiem", () => {
+    expect(hasRecording({ ...Q, image: "./images/a.png" }, MANIFEST)).toBe(true);
   });
 });

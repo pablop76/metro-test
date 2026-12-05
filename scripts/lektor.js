@@ -1,21 +1,24 @@
-// Nagrywa lektora (ElevenLabs, głos Pawła) dla pytań bez rysunku z wybranych kategorii.
+// Nagrywa lektora (ElevenLabs, głos Pawła) dla pytań, domyślnie wszystkich.
 // Nagrywa tylko to, czego brakuje albo co się zmieniło (porównanie z public/audio/lektor.json),
 // więc zwykłe `npm run deploy` kosztuje tyle, ile znaków ma poprawione pytanie lub odpowiedź.
 //
-//   node scripts/lektor.js                  -> kategorie z KATEGORIE
-//   node scripts/lektor.js instrukcja       -> inne kategorie
+//   node scripts/lektor.js                  -> wszystkie pytania
+//   node scripts/lektor.js instrukcja       -> tylko te kategorie
 //   node scripts/lektor.js q076 q205        -> tylko te pytania (próbka)
 //
 // Klucz: zmienna ELEVENLABS_API_KEY albo plik .env.local (w .gitignore, Vite nie wysyła go do przeglądarki).
 // Brak klucza albo kredytów nie zatrzymuje wdrożenia: aplikacja i tak nie odtworzy nieaktualnych nagrań.
 import fs from "node:fs";
 import path from "node:path";
-import { lektorTexts, canRecord } from "../src/utils/lektor.js";
+import { lektorTexts } from "../src/utils/lektor.js";
 
-const KATEGORIE = ["sygnalizacja", "instrukcja"]; // kolejność = priorytet nagrywania
 const GLOS = "PAWEŁ focusrite";
 const MODEL = "eleven_v4";
-const KLIP_ODPOWIEDZ = { plik: "prawidlowa-odpowiedz.mp3", tekst: "Prawidłowa odpowiedź:" };
+// Wspólne klipy, nagrywane raz (nazwy plików używa też src/components/lektor/Lektor.jsx)
+const KLIPY = [
+  { plik: "prawidlowa-odpowiedz.mp3", tekst: "Prawidłowa odpowiedź:" },
+  { plik: "zobacz-zdjecie.mp3", tekst: "Zobacz zdjęcie na ekranie." },
+];
 
 // Wymowa: zmienia tylko tekst wysyłany do lektora (na ekranie zostaje oryginał).
 // Zmiana tu nagrywa od nowa wyłącznie pytania, których dotyczy.
@@ -37,19 +40,19 @@ const key =
 const args = process.argv.slice(2);
 const ids = args.filter((a) => /^q\d+$/.test(a));
 const kategorie = args.filter((a) => !/^q\d+$/.test(a));
-const wybrane = (q) => (ids.length ? ids.includes(q.id) : q.category.some((c) => (kategorie.length ? kategorie : KATEGORIE).includes(String(c))));
+const wybrane = (q) => (ids.length ? ids.includes(q.id) : !kategorie.length || q.category.some((c) => kategorie.includes(String(c))));
 
 const questions = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "questions.json"), "utf8")).questions;
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
 
 const doNagrania = questions
-  .filter((q) => wybrane(q) && canRecord(q))
+  .filter(wybrane)
   .map((q) => ({ q, t: lektorTexts(q), m: manifest[q.id] || {} }))
   .map((x) => ({ ...x, noweP: x.t.p !== x.m.p || mowa(x.t.p) !== (x.m.mp ?? x.m.p), noweO: x.t.o !== x.m.o || mowa(x.t.o) !== (x.m.mo ?? x.m.o) }))
   .filter(({ noweP, noweO }) => noweP || noweO);
-const klipBrak = !fs.existsSync(path.join(AUDIO, KLIP_ODPOWIEDZ.plik));
+const klipy = KLIPY.filter((k) => !fs.existsSync(path.join(AUDIO, k.plik)));
 
-if (!doNagrania.length && !klipBrak) {
+if (!doNagrania.length && !klipy.length) {
   console.log("lektor: nagrania aktualne");
   process.exit(0);
 }
@@ -82,7 +85,7 @@ try {
 
   const przed = await kredyty();
   fs.mkdirSync(AUDIO, { recursive: true });
-  if (klipBrak) await nagraj(KLIP_ODPOWIEDZ.tekst, KLIP_ODPOWIEDZ.plik);
+  for (const k of klipy) await nagraj(k.tekst, k.plik);
 
   for (const { q, t, noweP, noweO } of doNagrania) {
     if (noweP) await nagraj(mowa(t.p), `${q.id}-p.mp3`);

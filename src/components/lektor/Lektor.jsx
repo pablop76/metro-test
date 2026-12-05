@@ -75,6 +75,8 @@ const Lektor = ({ questions, allQuestions }) => {
       setIdx(i);
       try {
         setFaza("pytanie");
+        if (q.image) await graj(assetUrl("audio/zobacz-zdjecie.mp3"));
+        if (!zyje()) return;
         await graj(plik("p"));
         for (let s = pauzaRef.current; s > 0 && zyje(); s--) {
           setFaza("pauza");
@@ -105,7 +107,7 @@ const Lektor = ({ questions, allQuestions }) => {
       <div className="glass-card w-full max-w-2xl p-6 text-center">
         <p className="difficult-hint">
           Lektor czyta pytanie, czeka na Twoją odpowiedź w myślach i czyta prawidłową odpowiedź.
-          {" "}Nagrania ma {lista.length} z {questions.length} pytań w tym zestawie (pytania z rysunkiem są pomijane).
+          {" "}Nagrania ma {lista.length} z {questions.length} pytań w tym zestawie.
         </p>
         <p className="mt-2">
           <strong>Lektor czyta:</strong> {czytaKategorie || "na razie żadnej kategorii"}
@@ -118,6 +120,7 @@ const Lektor = ({ questions, allQuestions }) => {
             <div className="question-card mt-4">
               <p className="kbd-hint">Pytanie {idx + 1} z {lista.length}</p>
               <h2>{q.question}</h2>
+              {q.image && <img src={assetUrl(q.image)} alt="" className="mx-auto rounded-lg my-4" style={{ maxHeight: "200px" }} />}
             </div>
             <div className="answers-container container max-w-lg p-3 mx-auto">
               {faza === "pauza" && <p>Zastanów się… {zostalo} s</p>}
