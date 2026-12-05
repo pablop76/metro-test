@@ -17,6 +17,13 @@ const GLOS = "PAWEŁ focusrite";
 const MODEL = "eleven_v4";
 const KLIP_ODPOWIEDZ = { plik: "prawidlowa-odpowiedz.mp3", tekst: "Prawidłowa odpowiedź:" };
 
+// Wymowa: zmienia tylko tekst wysyłany do lektora (na ekranie zostaje oryginał).
+// Zmiana tu nagrywa od nowa wyłącznie pytania, których dotyczy.
+const WYMOWA = [
+  [/\bSOP\b-?\s*/g, "sop "], // „SOP-3” czytane jako jedno słowo, nie „es o pe”
+];
+const mowa = (tekst) => WYMOWA.reduce((t, [co, na]) => t.replace(co, na), tekst);
+
 const ROOT = path.resolve(import.meta.dirname, "..");
 const AUDIO = path.join(ROOT, "public", "audio");
 const MANIFEST = path.join(AUDIO, "lektor.json");
@@ -38,7 +45,8 @@ const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 
 const doNagrania = questions
   .filter((q) => wybrane(q) && canRecord(q))
   .map((q) => ({ q, t: lektorTexts(q), m: manifest[q.id] || {} }))
-  .filter(({ t, m }) => t.p !== m.p || t.o !== m.o);
+  .map((x) => ({ ...x, noweP: x.t.p !== x.m.p || mowa(x.t.p) !== (x.m.mp ?? x.m.p), noweO: x.t.o !== x.m.o || mowa(x.t.o) !== (x.m.mo ?? x.m.o) }))
+  .filter(({ noweP, noweO }) => noweP || noweO);
 const klipBrak = !fs.existsSync(path.join(AUDIO, KLIP_ODPOWIEDZ.plik));
 
 if (!doNagrania.length && !klipBrak) {
@@ -76,11 +84,11 @@ try {
   fs.mkdirSync(AUDIO, { recursive: true });
   if (klipBrak) await nagraj(KLIP_ODPOWIEDZ.tekst, KLIP_ODPOWIEDZ.plik);
 
-  for (const { q, t, m } of doNagrania) {
-    if (t.p !== m.p) await nagraj(t.p, `${q.id}-p.mp3`);
-    if (t.o !== m.o) await nagraj(t.o, `${q.id}-o.mp3`);
+  for (const { q, t, noweP, noweO } of doNagrania) {
+    if (noweP) await nagraj(mowa(t.p), `${q.id}-p.mp3`);
+    if (noweO) await nagraj(mowa(t.o), `${q.id}-o.mp3`);
     // `v` zmienia adres pliku (?v=), żeby przeglądarka nie podała starego nagrania z pamięci podręcznej
-    manifest[q.id] = { ...t, v: Date.now().toString(36) };
+    manifest[q.id] = { ...t, mp: mowa(t.p), mo: mowa(t.o), v: Date.now().toString(36) };
     fs.writeFileSync(MANIFEST, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 1) + "\n");
     console.log(`lektor: ${q.id} nagrane`);
   }

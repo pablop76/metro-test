@@ -640,7 +640,7 @@ function App() {
 
       {!showHistory && !showMap && !showBriefing && (
         lektorMode ? (
-          <Lektor questions={currentTest} />
+          <Lektor questions={currentTest} allQuestions={allQuestions} />
         ) : showWrongAnswers ? (
           <WrongAnswers wrongAnswers={wrongAnswers} startMistakesReview={startMistakesReview} />
         ) : currentTest.length === 0 ? null : (

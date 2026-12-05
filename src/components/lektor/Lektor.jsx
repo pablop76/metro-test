@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { assetUrl } from "../../utils/assetUrl";
 import { hasRecording, lektorTexts } from "../../utils/lektor";
-import { STORAGE_KEYS } from "../../constants";
+import { CATEGORIES, STORAGE_KEYS } from "../../constants";
 
 const PAUZY = [0, 3, 5, 10];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Lektor czyta pytanie, odlicza czas na zastanowienie i czyta poprawną odpowiedź,
 // potem przechodzi dalej. Czyta tylko pytania z aktualnym nagraniem (patrz utils/lektor.js).
-const Lektor = ({ questions }) => {
+const Lektor = ({ questions, allQuestions }) => {
   const [manifest, setManifest] = useState(null);
   const [pauza, setPauza] = useState(() => Number(localStorage.getItem(STORAGE_KEYS.lektorPause) ?? 5));
   const [idx, setIdx] = useState(0);
@@ -29,6 +29,20 @@ const Lektor = ({ questions }) => {
   useEffect(() => localStorage.setItem(STORAGE_KEYS.lektorPause, String(pauza)), [pauza]);
 
   const lista = useMemo(() => (manifest ? questions.filter((q) => hasRecording(q, manifest)) : []), [questions, manifest]);
+
+  // Kategorie, w których jest choć jedno aktualne nagranie: „Sygnalizacja (35 z 59 pytań)”
+  const czytaKategorie = useMemo(() => {
+    if (!manifest) return "";
+    return Object.entries(CATEGORIES)
+      .filter(([k]) => k !== "all" && k !== "starred")
+      .map(([k, nazwa]) => {
+        const wKategorii = allQuestions.filter((q) => q.category.includes(k));
+        const nagrane = wKategorii.filter((q) => hasRecording(q, manifest)).length;
+        return nagrane ? `${nazwa} (${nagrane} z ${wKategorii.length} pytań)` : null;
+      })
+      .filter(Boolean)
+      .join(", ");
+  }, [allQuestions, manifest]);
 
   const stop = () => {
     run.current++;
@@ -93,9 +107,12 @@ const Lektor = ({ questions }) => {
           Lektor czyta pytanie, czeka na Twoją odpowiedź w myślach i czyta prawidłową odpowiedź.
           {" "}Nagrania ma {lista.length} z {questions.length} pytań w tym zestawie (pytania z rysunkiem są pomijane).
         </p>
+        <p className="mt-2">
+          <strong>Lektor czyta:</strong> {czytaKategorie || "na razie żadnej kategorii"}
+        </p>
 
         {lista.length === 0 ? (
-          <p className="mt-4">W wybranym zestawie nie ma nagranych pytań. Wybierz kategorię, która ma nagrania.</p>
+          <p className="mt-4">W wybranym zestawie nie ma nagranych pytań. Wybierz jedną z kategorii wyżej.</p>
         ) : (
           <>
             <div className="question-card mt-4">
