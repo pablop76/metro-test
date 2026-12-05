@@ -11,6 +11,7 @@ const SoundOnOff = (props) => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
         </svg>
       )}
+      <span className="control-label">Dźwięk</span>
     </button>
   );
 };
