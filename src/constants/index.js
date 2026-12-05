@@ -24,6 +24,7 @@ export const STORAGE_KEYS = {
   questionStats: "question-stats",
   pausedSession: "quiz-paused-session",
   schemaVersion: "quiz-schema-version",
+  lektorPause: "lektor-pause-seconds",
 };
 
 // Wersja schematu danych w localStorage.
