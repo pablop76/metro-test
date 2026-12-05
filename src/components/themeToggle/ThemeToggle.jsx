@@ -39,6 +39,7 @@ const ThemeToggle = ({ theme, toggleTheme }) => {
           />
         </svg>
       )}
+      <span className="control-label">Motyw</span>
     </button>
   );
 };
