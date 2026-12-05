@@ -24,6 +24,8 @@ const KLIPY = [
 // Zmiana tu nagrywa od nowa wyłącznie pytania, których dotyczy.
 const WYMOWA = [
   [/\bSOP\b-?\s*/g, "sop "], // „SOP-3” czytane jako jedno słowo, nie „es o pe”
+  [/ŚKODA/g, "Skoda"], // Paweł: czytać „Skoda”, nie „Śkoda”
+  [/ŚKODY/g, "Skody"],
 ];
 const mowa = (tekst) => WYMOWA.reduce((t, [co, na]) => t.replace(co, na), tekst);
 
