@@ -18,6 +18,7 @@ import SoundOnOff from "./components/soundOnOff/SoundOnOff";
 import StyleToggle from "./components/styleToggle/StyleToggle";
 import ThemeToggle from "./components/themeToggle/ThemeToggle";
 import WrongAnswers from "./components/wrongAnswers/WrongAnswers";
+import Lektor from "./components/lektor/Lektor";
 import SearchBar from "./components/searchBar/SearchBar";
 import { CATEGORIES, VISUAL_STYLES, STORAGE_KEYS, EXAM_TOTAL_COUNT, EXAM_SYGNALIZACJA_COUNT, MIN_QUESTIONS_FOR_STATS, SEARCH_DEBOUNCE_MS } from "./constants";
 import { draw, getStarredIds, toggleStarred, saveSession, getWeakestQuestions, updateQuestionStat, savePausedSession, loadPausedSession, clearPausedSession, getQuestionId, migrateStorageToIds, remapPausedSession } from "./utils/quizUtils";
@@ -48,6 +49,7 @@ function App() {
   const [hasSygnalizacjaError, setHasSygnalizacjaError] = useState(false);
   const [examMode, setExamMode] = useState(false);
   const [learningMode, setLearningMode] = useState(false);
+  const [lektorMode, setLektorMode] = useState(false);
   const [totalAnswered, setTotalAnswered] = useState(0);
   const [starredIds, setStarredIds] = useState(() => getStarredIds());
   const [showHistory, setShowHistory] = useState(false);
@@ -472,7 +474,7 @@ function App() {
   return (
     <div className={`app-shell bg-container visual-${visualStyle} container mx-auto min-h-screen pb-5 flex flex-col content-center justify-center text-blue-50 transition-colors duration-500 ease-in-out ${theme === "light" ? "light-mode" : ""}`}>
       <Header />
-      <div className="top-controls flex justify-center items-center gap-2">
+      <div className="top-controls flex flex-wrap justify-center items-center gap-2">
         <StyleToggle visualStyle={visualStyle} toggleVisualStyle={toggleVisualStyle} />
         <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
         <SoundOnOff handleClickAudio={handleClickAudio} audio={audio} />
@@ -483,6 +485,16 @@ function App() {
         >
           <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </button>
+        <button
+          className={`control-btn ${lektorMode ? "active" : ""}`}
+          onClick={() => setLektorMode((l) => !l)}
+          title={lektorMode ? "Wyłącz lektora" : "Lektor: czyta pytania i prawidłowe odpowiedzi"}
+          aria-pressed={lektorMode}
+        >
+          <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 18v-6a9 9 0 0118 0v6M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z" />
           </svg>
         </button>
         <button
@@ -627,7 +639,9 @@ function App() {
       )}
 
       {!showHistory && !showMap && !showBriefing && (
-        showWrongAnswers ? (
+        lektorMode ? (
+          <Lektor questions={currentTest} />
+        ) : showWrongAnswers ? (
           <WrongAnswers wrongAnswers={wrongAnswers} startMistakesReview={startMistakesReview} />
         ) : currentTest.length === 0 ? null : (
           <>

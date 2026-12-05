@@ -1,0 +1,17 @@
+{
+ "q076": {
+  "p": "Wskaźnik W8 ( zmniejszyć prędkość jazdy) zobowiązuje maszynistę do",
+  "o": "zmniejszenia prędkości jazdy na oznaczonym odcinku do 15 km/h,",
+  "v": "mxaafhmi"
+ },
+ "q205": {
+  "p": "Sygnał S3 – jedno światło pomarańczowe oznacza",
+  "o": "Sygnał S3, który zezwala na jazdę pociągu z prędkością nie większą niż 40 km/h, następny semafor może być ciemny",
+  "v": "mxaafkha"
+ },
+ "q253": {
+  "p": "Jaki warunek musi być spełniony na M2, żeby SOP-3 zezwolił dojechać do semafora wskazującego sygnał 'S1-stój' za którym znajduje się rozjazd, z prędkością Vk > 0?",
+  "o": "droga przebiegu utwierdzona na wprost i dwa odcinki aop za semaforem wolne",
+  "v": "mxaafocw"
+ }
+}

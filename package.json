@@ -16,7 +16,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "predeploy": "npm run build",
+    "predeploy": "node scripts/lektor.js && npm run build",
+    "lektor": "node scripts/lektor.js",
     "deploy": "gh-pages -d build"
   },
   "browserslist": {
