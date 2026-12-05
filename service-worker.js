@@ -3,8 +3,8 @@
 // Numer wersji podbijamy przy KAZDEJ zmianie tego pliku lub tresci pytan —
 // przy aktywacji kasowane sa wszystkie cache spoza listy `keep`, wiec bump
 // wymusza pobranie swiezej bazy zamiast wyswietlania starej z pamieci.
-const SHELL_CACHE = 'metro-quiz-shell-v3';
-const STATIC_CACHE = 'metro-quiz-static-v3';
+const SHELL_CACHE = 'metro-quiz-shell-v4';
+const STATIC_CACHE = 'metro-quiz-static-v4';
 const BASE = self.location.pathname.replace(/\/service-worker\.js$/, '');
 
 const QUESTIONS_URL = `${BASE}/questions.json`;
@@ -52,6 +52,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
 
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  // Lektor: MP3 przychodza zapytaniami Range (206, nie do zapisania w cache), a lektor.json
+  // ma byc zawsze swiezy — oba idą prosto do sieci.
+  if (url.pathname.startsWith(`${BASE}/audio/`)) return;
 
   const isStaticAsset = /\.(js|css|woff2?|ttf|eot)$/.test(url.pathname);
   const isImage = /\.(png|jpe?g|gif|svg|ico|webp)$/.test(url.pathname);
