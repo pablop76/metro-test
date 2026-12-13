@@ -3304,7 +3304,7 @@
       "question": "Wyświetlany piktogram na monitorze HMI pociągu INSPIRO oznacza",
       "content": [
         "urządzenia pokładowe SOP3 są wyłączone",
-        "AOP uszkodzone lub brak komunikacji z AOP",
+        "ATO uszkodzone lub brak komunikacji z ATO",
         "brak transmisji sygnałów aop"
       ],
       "correct": 1,
