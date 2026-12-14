@@ -6,7 +6,7 @@
       "content": [
         "TRYB SIP JAZDY",
         "TRYB SIP SERWISOWY",
-        "TRB SIP TECHNICZNY"
+        "TRYB SIP TECHNICZNY"
       ],
       "correct": 2,
       "category": [
@@ -18,8 +18,8 @@
       "question": "Do czego służy 'Przełącznik trybów pracy PRP' w pociągu INSPIRO I VARSOVIA?",
       "content": [
         "przełącznik ten służy do wyboru określonych trybów pracy systemu SOP,",
-        "jest to przełacznik, który słuzy do wyłaczania terybu awaryjnego,",
-        "jest to przełącznik uruchamiajacy jazdę pociągu do tyłu."
+        "jest to przełącznik, który słuzy do wyłączania trybu awaryjnego,",
+        "jest to przełącznik uruchamiający jazdę pociągu do tyłu."
       ],
       "correct": 0,
       "category": [
@@ -32,8 +32,8 @@
       "id": "q003",
       "question": "W przypadku użycia przycisku awaryjnego powiadomienia maszynisty przez pasażera, maszynista w pociągu ŚKODA musi:",
       "content": [
-        "podnieść słuchawkę telefonu MCT a następnie nacisnąc górny przycisk na panelu,",
-        "podnieść słuchawkę telefonu MCT a następnie nacisnąc dolny przycisk na panelu,",
+        "podnieść słuchawkę telefonu MCT a następnie nacisnąć górny przycisk na panelu,",
+        "podnieść słuchawkę telefonu MCT a następnie nacisnąć dolny przycisk na panelu,",
         "należy tylko podnieść słuchawkę (bez naciskania guzików) i przeprowadzić rozmowę"
       ],
       "correct": 2,
@@ -47,7 +47,7 @@
       "content": [
         "załączy się hamulec służbowy",
         "załączy się hamulec awaryjny",
-        "na wyświetlaczu DDU będzie cały czs tryb TR"
+        "na wyświetlaczu DDU będzie cały czas tryb TR"
       ],
       "correct": 2,
       "category": [
@@ -73,7 +73,7 @@
     },
     {
       "id": "q006",
-      "question": "Ile jest czasu na wymiane karty w pociągu ŚKODA, aby test SOP zachował swoją ważność?",
+      "question": "Ile jest czasu na wymianę karty w pociągu ŚKODA, aby test SOP zachował swoją ważność?",
       "content": [
         "do 20 sekund",
         "do 30 sekund",
@@ -128,7 +128,7 @@
       "id": "q010",
       "question": "W przypadku awarii hamulca postojowego na jednym wagonie w pociągu ŚKODA należy:",
       "content": [
-        "nie podejmowac żadnych czynności a po dokończeniu obiegu zjechać na STP",
+        "nie podejmować żadnych czynności a po dokończeniu obiegu zjechać na STP",
         "na uszkodzonym wagonie spróbować ręcznie wyluzować hamulec postojowy poprzez zawór B12, a jak to nie pomoże odciąć tylko zawór B16",
         "na uszkodzonym wagonie spróbować ręcznie wyluzować hamulec postojowy poprzez zawór B12, a jak to nie pomoże odciąć zawór B16 i z podtorza wyluzować postojówki poprzez cięgła C01 na obu wózkach uszkodzonego wagonu"
       ],
@@ -167,7 +167,7 @@
       "id": "q013",
       "question": "W celu sprawdzenia drzwi i pochylni podczas przyjęcia pociągu w torach odstawczych w pociągu ŚKODA należy:",
       "content": [
-        "załączyć hamulec postojowy (w trybie TN lub TR) a następnie w testach nacisnąć przycisk 'DRZWI PLATWORMY'",
+        "załączyć hamulec postojowy (w trybie TN lub TR) a następnie w testach nacisnąć przycisk 'DRZWI PLATFORMY'",
         "załączyć hamulec postojowy (w trybie TA) a następnie w testach nacisnąć przycisk 'DRZWI PLATFORMY'",
         "zbocznikować system SLP i przeprowadzić test drzwi i platform"
       ],
@@ -232,8 +232,8 @@
       "id": "q018",
       "question": "W razie potrzeby naładowania akumulatorów w pociągu ŚKODA należy:",
       "content": [
-        "nacisnąć zielony guzik S900 na tablicy za plecami maszynisty w sektorze +15 i dłuzej go przytrzymać",
-        "nacisnąc czerwony guzik S910 na tablicy za plecami maszynisty w sektorze +15 i dłużej go przytrzymać",
+        "nacisnąć zielony guzik S900 na tablicy za plecami maszynisty w sektorze +15 i dłużej go przytrzymać",
+        "nacisnąć czerwony guzik S910 na tablicy za plecami maszynisty w sektorze +15 i dłużej go przytrzymać",
         "nacisnąć niebieski guzik na tablicy za plecami maszynisty w sektorze +15"
       ],
       "correct": 2,
@@ -243,7 +243,7 @@
     },
     {
       "id": "q019",
-      "question": "Podczas przyjęcia pociągu ŚKODA w Elektrowozowni (załączone napięcie na 5 wagonie) w sytuacji, gdy wartość ciśnienia w magistarli zasilającej jest mniejsza niż 7,5 bar to:",
+      "question": "Podczas przyjęcia pociągu ŚKODA w Elektrowozowni (załączone napięcie na 5 wagonie) w sytuacji, gdy wartość ciśnienia w magistrali zasilającej jest mniejsza niż 7,5 bar to:",
       "content": [
         "działa sprężarka tylko na wagonie 3",
         "działa sprężarka tylko na wagonie 4",
@@ -312,7 +312,7 @@
       "content": [
         "zanik transmisji na danym odcinku aop",
         "załączone hamowanie awaryjne od SOP 2W",
-        "załączone hamowanie służbowe os SOP 2W"
+        "załączone hamowanie służbowe od SOP 2W"
       ],
       "correct": 2,
       "image": "./images/jazda-sop-2w.png",
@@ -324,7 +324,7 @@
       "id": "q025",
       "question": "Przekaźnik blokowania kabiny na pociągu ŚKODA powoduje:",
       "content": [
-        "zablokowanie w nieaktywnej kabinie urzdzeń sterujących na pulpicie maszynisty za wyjątkiem m.in.: dłoniowego przycisku hamulca awaryjnego",
+        "zablokowanie w nieaktywnej kabinie urządzeń sterujących na pulpicie maszynisty za wyjątkiem m.in.: dłoniowego przycisku hamulca awaryjnego",
         "zablokowanie w nieaktywnej kabinie wszystkich urządzeń sterujących",
         "zablokowanie w nieaktywnej kabinie urządzeń sterujących na pulpicie maszynisty za wyjątkiem m.in.: przycisku hamulca postojowego"
       ],
@@ -361,7 +361,7 @@
     },
     {
       "id": "q028",
-      "question": "W trakcie przyjęcia na elektrowozowni składu typu ŚKODA, przełacznik zasilania na wagonie, na który podane jest WN powinien znajdować się w pozycji:",
+      "question": "W trakcie przyjęcia na elektrowozowni składu typu ŚKODA, przełącznik zasilania na wagonie, na który podane jest WN powinien znajdować się w pozycji:",
       "content": [
         "neutralne",
         "odbierak",
@@ -376,9 +376,9 @@
       "id": "q029",
       "question": "Hamowanie awaryjne załączone przez układ ATP systemu SOP-3 w pociągu typu INSPIRO należy anulować",
       "content": [
-        "przez ustawienie nastawnika jazdy w położenie hamowanie, wciśnięcie przycisku P-20 do mementu, aż ikona hamowania przestanie wskazywać stan hamulca    awaryjnego ATP",
-        "przez ustawnie nastawnika jazdy w położenie hamowania i naciśnięcie przycisku luzowania hamulca awaryjnego",
-        "przez ustawnienie wybieraka w tryb TN, ponownie w tryb TR i przetestowanie SOP"
+        "przez ustawienie nastawnika jazdy w położenie hamowanie, wciśnięcie przycisku P-20 do momentu, aż ikona hamowania przestanie wskazywać stan hamulca    awaryjnego ATP",
+        "przez ustawienie nastawnika jazdy w położenie hamowania i naciśnięcie przycisku luzowania hamulca awaryjnego",
+        "przez ustawienie wybieraka w tryb TN, ponownie w tryb TR i przetestowanie SOP"
       ],
       "correct": 0,
       "category": [
@@ -390,7 +390,7 @@
       "id": "q030",
       "question": "W przypadku gdy pociąg z pasażerami przejedzie wskaźnik Wm4 (miejsce zatrzymania czoła pociągu) i choćby tylko jedne drzwi znalazły się w części technologicznej peronu",
       "content": [
-        "maszynista informuje pasażerów, nie otwira drzwi i kontynuuje jazdę do następnej stacji",
+        "maszynista informuje pasażerów, nie otwiera drzwi i kontynuuje jazdę do następnej stacji",
         "nie otwiera drzwi, a dalsze postępowanie uzgadnia z Dyspozytorem Ruchu",
         "cofa skład, aby skrócić czas postoju pociągu na stacji, a następnie powiadamia dyspozytora ruchu"
       ],
@@ -483,7 +483,7 @@
     },
     {
       "id": "q037",
-      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych Jm, Km,Lm i Mm istnieje mozliwość wyświetlenia następujących sygnałów świetlnych",
+      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych Jm, Km,Lm i Mm istnieje możliwość wyświetlenia następujących sygnałów świetlnych",
       "content": [
         "światło białe i niebieskie",
         "światło białe i czerwone",
@@ -499,7 +499,7 @@
       "id": "q038",
       "question": "Wagon w pociągach typu INSPIRO i VARSOVIA posiada",
       "content": [
-        "3 stopinie zawieszenia",
+        "3 stopnie zawieszenia",
         "1 stopień zawieszenia",
         "2 stopnie zawieszenia"
       ],
@@ -511,7 +511,7 @@
     },
     {
       "id": "q039",
-      "question": "Przestawienie plombowanego przełącznika sterowania odbirakami prądu S570 na pozycję II w pociągu typu VARSOVIA spowoduje",
+      "question": "Przestawienie plombowanego przełącznika sterowania odbierakami prądu S570 na pozycję II w pociągu typu VARSOVIA spowoduje",
       "content": [
         "opuszczenie odbieraków prądu w 1 i 2 wagonie patrząc od kabiny aktywnej",
         "opuszczenie odbieraków prądu w 5 i 6 wagonie patrząc od kabiny aktywnej",
@@ -555,9 +555,9 @@
       "id": "q042",
       "question": "Zdezaktywowanie hamulca awaryjnego od 'AUTOSTOPU' w pociągu typu VARSOVIA odbywa się poprzez",
       "content": [
-        "wcisnięcie zielonego przycisku S900 uruchamiajacego pociąg",
-        "wcisnięcie czerwonego przycisku S910 wyłączającego pociąg",
-        "wcisnięcie żółtego przycisku S530 (test autostopu)"
+        "wciśnięcie zielonego przycisku S900 uruchamiającego pociąg",
+        "wciśnięcie czerwonego przycisku S910 wyłączającego pociąg",
+        "wciśnięcie żółtego przycisku S530 (test autostopu)"
       ],
       "correct": 0,
       "category": [
@@ -634,8 +634,8 @@
       "question": "Przechodząc na jazdę awaryjną w pociągu ŚKODA należy",
       "content": [
         "przełączyć przełącznik za plecami maszynisty S220 (jazda awaryjna) i kontynuować jazdę z nastawnika podstawowego",
-        "przełączyć przełącznik za plecami maszynisty S220 (jazda awaryjna), przełączyć przełącznik PRP do TN, połozyć lewą nogę na czuwak i kontynuować jazdę z nastawnika podstawowego",
-        "przełączyć przełącznik za plecami maszynisty S220 (jazda awaryjna), przełączyć przełącznik PRP na TN, położyć lewą nogę na czuwak i kontynuować jazdę poprzez nacikanie czerwonego podświetlonego przycisku S240 a hamować poprzez czarny przycisk S540 powyżej przycisku jazdy"
+        "przełączyć przełącznik za plecami maszynisty S220 (jazda awaryjna), przełączyć przełącznik PRP do TN, położyć lewą nogę na czuwak i kontynuować jazdę z nastawnika podstawowego",
+        "przełączyć przełącznik za plecami maszynisty S220 (jazda awaryjna), przełączyć przełącznik PRP na TN, położyć lewą nogę na czuwak i kontynuować jazdę poprzez naciskanie czerwonego podświetlonego przycisku S240 a hamować poprzez czarny przycisk S540 powyżej przycisku jazdy"
       ],
       "correct": 2,
       "category": [
@@ -644,11 +644,11 @@
     },
     {
       "id": "q049",
-      "question": "W jaki sposów w jeździe awaryjnej w pociągu ŚKODA otworzyć drzwi?",
+      "question": "W jaki sposób w jeździe awaryjnej w pociągu ŚKODA otworzyć drzwi?",
       "content": [
-        "wystarczy ustawić przełacznik strony drzwi S340 na odpowiednią stronę",
-        "przestawić kierunek jazdy na 0 a następnie przełacznikiem strony drzwi S340 wybrać stronę otwarcia drzwi",
-        "należy przejść z jazdy awaryjnej na jazdę z nastawnika podstawowego a następnie prtzełacznikiem strony drzwi S340 wybrać stronę otwarcia drzwi"
+        "wystarczy ustawić przełącznik strony drzwi S340 na odpowiednią stronę",
+        "przestawić kierunek jazdy na 0 a następnie przełącznikiem strony drzwi S340 wybrać stronę otwarcia drzwi",
+        "należy przejść z jazdy awaryjnej na jazdę z nastawnika podstawowego a następnie przełącznikiem strony drzwi S340 wybrać stronę otwarcia drzwi"
       ],
       "correct": 1,
       "category": [
@@ -696,10 +696,10 @@
     },
     {
       "id": "q053",
-      "question": "Wybierz prawidłową procedure zluzowania hamulca postojowego w pociągu ŚKODA",
+      "question": "Wybierz prawidłową procedurę zluzowania hamulca postojowego w pociągu ŚKODA",
       "content": [
         "w szafie +89 na końcu wagonu odciąć zawór B16",
-        "w szafie +89 na końcu wagonu odciąc zawór B16 a następnie z podtorza na każdym wózku uszkodzonego wagonu wyluzować hamulec poprzez cięgła C01",
+        "w szafie +89 na końcu wagonu odciąć zawór B16 a następnie z podtorza na każdym wózku uszkodzonego wagonu wyluzować hamulec poprzez cięgła C01",
         "w szafie +89 na końcu wagonu odciąć zawór B18 a następnie z podtorza na każdym wózku wyluzować hamulec poprzez cięgła C01"
       ],
       "correct": 1,
@@ -726,7 +726,7 @@
       "content": [
         "wskazanie stanu lub sytuacji eksploatacyjnej",
         "wskazanie, że wystąpiła usterka kategorii A i należy na najbliższej stacji wysadzić pasażerów",
-        "wskazanie, ze jest aktywny komunikat związany z bezpieczeństwem, maszynista powinien podjąć określone czynności w celu zapewnienia bezpieczeństwa pasażerom"
+        "wskazanie, że jest aktywny komunikat związany z bezpieczeństwem, maszynista powinien podjąć określone czynności w celu zapewnienia bezpieczeństwa pasażerom"
       ],
       "correct": 2,
       "image": "./images/ddu-piktogram.png",
@@ -777,10 +777,10 @@
     },
     {
       "id": "q059",
-      "question": "Wyświetlenie na zewnątrz pociągu ŚKODA wskazania w okienku B42 odnosza się do",
+      "question": "Wyświetlenie na zewnątrz pociągu ŚKODA wskazania w okienku B42 odnoszą się do",
       "content": [
         "hamulca postojowego",
-        "hamulca elektropneumatycznego (tj. trzymającego, słuzbowego, awaryjnego)",
+        "hamulca elektropneumatycznego (tj. trzymającego, służbowego, awaryjnego)",
         "hamulca tylko służbowego"
       ],
       "correct": 0,
@@ -793,7 +793,7 @@
       "id": "q060",
       "question": "Bocznikowanie hamulca awaryjnego S520 podczas jazdy z nastawnika podstawowego w pociągu ŚKODA bocznikuje",
       "content": [
-        "hamoanie awaryjne od grzybka",
+        "hamowanie awaryjne od grzybka",
         "hamowanie awaryjne od nastawnika maszynisty",
         "hamowanie awaryjne od zaworu zrywakowego"
       ],
@@ -979,7 +979,7 @@
       "content": [
         "- kontynuować jazdę do końcowej stacji",
         "- określić zahamowany wagon, na najbliższej stacji zahamować i odhamować pociąg, sprawdzić staczanie składu",
-        "- za pomocą przycisku rezerwowego sterownia pracą sprężarki pompować powietrze do całkowitego wyluzowania składu"
+        "- za pomocą przycisku rezerwowego sterowania pracą sprężarki pompować powietrze do całkowitego wyluzowania składu"
       ],
       "correct": 1,
       "category": [
@@ -1158,7 +1158,7 @@
     },
     {
       "id": "q088",
-      "question": "Hamownie cierne w wagonie pociągu typu Metropolis jest zapewnione:",
+      "question": "Hamowanie cierne w wagonie pociągu typu Metropolis jest zapewnione:",
       "content": [
         "- w wózku wagonu M  dzięki 2 tarczom hamulcowym zamocowanym na każdej osi a w wózku wagonu Tc 1 tarczy hamulcowej zamocowanej na każdej osi",
         "- w wózku wagonu M  dzięki 1 tarczy hamulcowej zamocowanej na każdej osi a w wózku wagonu Tc 2 tarczom hamulcowym  zamocowanym na każdej osi",
@@ -1385,7 +1385,7 @@
       "id": "q105",
       "question": "Wskaźnik  Wm 17 (biało-czerwona belka):",
       "content": [
-        "- wyznacza miejsce w terenie otwartym i tunelu do którego wolno zając jeden z torów, aby umożliwić przejazd po drugim torze",
+        "- wyznacza miejsce w terenie otwartym i tunelu do którego wolno zająć jeden z torów, aby umożliwić przejazd po drugim torze",
         "- informuje że w odległości drogi hamowania znajduje się niewidoczny sygnalizator przytorowy",
         "- stosowany tylko w tunelu, wyznacza miejsce przy dwu zbiegających się torach, do którego wolno jeden z nich zająć taborem, aby zachować możliwość przejazdu taboru po drugim torze"
       ],
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "q107",
-      "question": "Jaka prędkość obowiązuje podczas jazdy po torze niewłaściwym",
+      "question": "Jaka prędkość obowiązuje podczas jazdy po torze w kierunku niewłaściwym",
       "content": [
         "- do 35 km/h",
         "- do 40 km/h",
@@ -1662,11 +1662,11 @@
     },
     {
       "id": "q126",
-      "question": "Jeżeli w pociągu INSPIRO jadącym z prędkością 60km/h zostanie użyta dzwignia awaryjnego otwierania drzwi to",
+      "question": "Jeżeli w pociągu INSPIRO jadącym z prędkością 60km/h zostanie użyta dżwignia awaryjnego otwierania drzwi to",
       "content": [
         "drzwi otworzą się automatycznie",
         "w pociągu załączy się hamowanie awaryjne",
-        "pojawi się brak kontroli drzwi, pociąg zwolni do 40km/h i z taka prędkością pozwoli dojechać do stacji"
+        "pojawi się brak kontroli drzwi, pociąg zwolni do 40km/h i z taką prędkością pozwoli dojechać do stacji"
       ],
       "correct": 2,
       "category": [
@@ -1753,7 +1753,7 @@
     },
     {
       "id": "q133",
-      "question": "W stanie błedu krytycznego ATO, nie jest możliwa jazda w trybach",
+      "question": "W stanie błędu krytycznego ATO, nie jest możliwa jazda w trybach",
       "content": [
         "TA, TBN, DJA",
         "TA, TR, TBN",
@@ -1794,7 +1794,7 @@
     },
     {
       "id": "q136",
-      "question": "Po upływie jakiego czasu konieczne jest ponowne przeprowadzenie testu pokładowych urzadzeń SOP3",
+      "question": "Po upływie jakiego czasu konieczne jest ponowne przeprowadzenie testu pokładowych urządzeń SOP3",
       "content": [
         "po upływie 3 min",
         "po 12 godzinach jazdy z aktywnym systemem SOP3",
@@ -2019,9 +2019,9 @@
     },
     {
       "id": "q153",
-      "question": "W przypadku awarii urządzeń łączności prowadzący pociąg",
+      "question": "W przypadku całkowitej awarii urządzeń łączności prowadzący pociąg",
       "content": [
-        "- wysadza pasażerów na najbliższe stacji",
+        "- wysadza pasażerów na najbliższej stacji a ruch zostaje wstrzymany",
         "- telefonicznie informuje o tym dyspozytora ruchu i doprowadza pociąg z pasażerami do stacji końcowej",
         "- jeżeli awaria wystąpiła podczas dwóch ostatnich obiegów pociąg może pozostać na linii w ruchu pasażerskim"
       ],
@@ -2137,7 +2137,7 @@
     },
     {
       "id": "q162",
-      "question": "Hamownie cierne na wagonie tocznym pociągu typu Metropolis jest zapewnione",
+      "question": "Hamowanie cierne na wagonie tocznym pociągu typu Metropolis jest zapewnione",
       "content": [
         "dzięki 2 tarczom hamulcowym zamocowanym na każdej osi",
         "dzięki 1 tarczy hamulcowej zamocowanej na każdej osi",
@@ -2373,7 +2373,7 @@
     },
     {
       "id": "q180",
-      "question": "Jakim napięciem są zasilone wentylatory kontenerów trakcyjnych w pociągach INSPIRO I METROPOLIS",
+      "question": "Jakim napięciem są zasilone wentylatory kontenerów trakcyjnych w pociągach INSPIRO i METROPOLIS",
       "content": [
         "110 V DC",
         "110 V AC",
@@ -2549,7 +2549,7 @@
     },
     {
       "id": "q193",
-      "question": "Jak przebiega wyluzowanie hamulca awaryjnego na tablicy hamulcowej w pociągu MATROPOLIS?",
+      "question": "Jak przebiega wyluzowanie hamulca awaryjnego na tablicy hamulcowej w pociągu METROPOLIS?",
       "content": [
         "przekręcenie zaworu B-22 i odciągnięciu sprężyn linkami w cylindrach hamulcowych",
         "przekręcenie zaworu B-14",
@@ -2590,7 +2590,7 @@
       "id": "q196",
       "question": "Co stanie się, jeżeli po przełączeniu wyłącznika „bocznikowanie SOP” w pociągu METROPOLIS, przycisk „odjazd” zbyt długo będzie wciśnięty, przy sprawnym systemie SOP?",
       "content": [
-        "po przełączeniu przełącznika „bocznikowanie”, a przycisk „odjazd” nie zastanie zwolniony do 6s, załączy się hamulec awaryjny i system przejdzie do błędu krytycznego",
+        "po przełączeniu przełącznika „bocznikowanie”, a przycisk „odjazd” nie zostanie zwolniony do 6s, załączy się hamulec awaryjny i system przejdzie do błędu krytycznego",
         "zbocznikowanie SOP nie wymaga wciśnięcia przycisku „odjazd” przy sprawnych urządzeniach SOP",
         "nie ma znaczenia ile czasu będzie wciśnięty przycisk „odjazd”"
       ],
@@ -2630,9 +2630,9 @@
       "id": "q199",
       "question": "Z jaką prędkością odbywa się jazda na widoczność?",
       "content": [
-        "do 20 km/h",
+        "do 10 km/h",
         "do 40 km/h",
-        "umożliwiającą zatrzymanie się pojazdu przed przeszkodą"
+        "umożliwiającą zatrzymanie się pojazdu przed przeszkodą, nie większą niż 20 km/h"
       ],
       "correct": 2,
       "category": [
@@ -2798,11 +2798,11 @@
     },
     {
       "id": "q212",
-      "question": "Opisz zakresową klasyfikację błedów pociągi Inspiro",
+      "question": "Opisz zakresową klasyfikację błędów pociągi Inspiro",
       "content": [
-        "Pasażerowie muszą opóścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zjechać do STP celem naprawy",
+        "Pasażerowie muszą opuścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zjechać do STP celem naprawy",
         "Awaria typu A. Można dojechać do stacji końcowej, ale w następnej kolejności należy zjechać na STP celem naprawy",
-        "Pasażerowie muszą opóścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zostać zresetowany"
+        "Pasażerowie muszą opuścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zostać zresetowany"
       ],
       "correct": 0,
       "image": "./images/ikony-hmi-ddu/awaria-A.png",
@@ -2812,11 +2812,11 @@
     },
     {
       "id": "q213",
-      "question": "Opisz zakresową klasyfikację błedów pociągi Inspiro",
+      "question": "Opisz zakresową klasyfikację błędów pociągi Inspiro",
       "content": [
-        "Pasażerowie muszą opóścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zjechać do STP celem naprawy",
-        "Występują nieznaczne ograniczebnia w działaniu pojazdu (np. ograniczenie prędkości maksymalnej) i można nim dojechać tylko do stacji końcowej",
-        "Pasażerowie muszą opóścić pociąg na stacji końcowej. Pojazd jest niesprawny i musi niezwłocznie zostać zresetowany"
+        "Pasażerowie muszą opuścić pociąg na następnej stacji. Pojazd jest niesprawny i musi niezwłocznie zjechać do STP celem naprawy",
+        "Występują nieznaczne ograniczenia w działaniu pojazdu (np. ograniczenie prędkości maksymalnej) i można nim dojechać tylko do stacji końcowej",
+        "Pasażerowie muszą opuścić pociąg na stacji końcowej. Pojazd jest niesprawny i musi niezwłocznie zostać zresetowany"
       ],
       "correct": 1,
       "image": "./images/ikony-hmi-ddu/awaria-B.png",
@@ -2826,10 +2826,10 @@
     },
     {
       "id": "q214",
-      "question": "Opisz zakresową klasyfikację błedów pociągi Inspiro",
+      "question": "Opisz zakresową klasyfikację błędów pociągi Inspiro",
       "content": [
         "Usterka typu C, nie ma poważnych konsekwencji w zakresie działania pojazdu, można jeździć do zakończenia dnia roboczego",
-        "Usterka typu C. Pasażerowie muszą opóścić pociąg na stacji końcowej. Skład należy zresetować",
+        "Usterka typu C. Pasażerowie muszą opuścić pociąg na stacji końcowej. Skład należy zresetować",
         "Usterka nie ma poważnych konsekwencji w zakresie działania pojazdu (np. brak funkcji służących komfortowi jazdy, jak komunikat o następnej stacji). Pojazd należy naprawić po zakończeniu zmianu lub na pod koniec dnia roboczego"
       ],
       "correct": 2,
@@ -2840,7 +2840,7 @@
     },
     {
       "id": "q215",
-      "question": "Opisz zakresową klasyfikację błedów pociągi Inspiro",
+      "question": "Opisz zakresową klasyfikację błędów pociągi Inspiro",
       "content": [
         "Pojazd może kontynuować jazdę z pasażerami bez żadnych ograniczeń. Usterka powinna być usunięta podczas najbliższego poziomu utrzymania",
         "Pojazd może kontynuować jazdę z pasażerami bez żadnych ograniczeń. Usterka powinna być usunięta podczas najbliższego zjazdu na STP",
@@ -2857,7 +2857,7 @@
       "question": "Opisz symbole",
       "content": [
         "Zasilanie pomocnicze prądem AC/DC jest sprawne i włączone",
-        "Spężarki powietrza są załączone, brak usterek",
+        "Sprężarki powietrza są załączone, brak usterek",
         "Ruch po pętli torowej jest dozwolony"
       ],
       "correct": 0,
@@ -3026,7 +3026,7 @@
       "content": [
         "Przełącznik warsztatowy jest uszkodzony",
         "Przełącznik warsztatowy w pozycji 'Warsztat'",
-        "Przełącznik warsztatowy jest nie przełaczony"
+        "Przełącznik warsztatowy jest nieprzełączony"
       ],
       "correct": 1,
       "image": "./images/warsztat.png",
@@ -3094,9 +3094,9 @@
       "id": "q233",
       "question": "Nadawany przez sygnalistę sygnał ręczny oznacza",
       "content": [
-        "Nakazuje zmniejszyć predkość taboru menewrującego",
-        "Należy docisnąć manewrujący tabor w celu sprzęgniecia lub rozsprzęgnięcia",
-        "miejsce, do którego należy doojechać manewrującym taborem"
+        "Nakazuje zmniejszyć prędkość taboru menewrującego",
+        "Należy docisnąć manewrujący tabor w celu sprzęgnięcia lub rozsprzęgnięcia",
+        "miejsce, do którego należy dojechać manewrującym taborem"
       ],
       "correct": 1,
       "image": "./images/docisnac.png",
@@ -3109,7 +3109,7 @@
       "question": "Nadawany przez sygnalistę sygnał ręczny oznacza",
       "content": [
         "należy jechać w kierunku od dającego sygnał",
-        "miejsce, do którego należy doojechać manewrującym taborem",
+        "miejsce, do którego należy dojechać manewrującym taborem",
         "nie wolno ruszać taborem dopóki podawany jest ten sygnał"
       ],
       "correct": 0,
@@ -3221,7 +3221,7 @@
       "content": [
         "brak transmisji na danym odcinku",
         "dezaktywacji SOP-2W",
-        "wystąpienia błedu krytycznego"
+        "wystąpienia błędu krytycznego"
       ],
       "correct": 2,
       "image": "./images/sop/blad-krytyczny.png",
@@ -3630,7 +3630,7 @@
         "jest dozwolona tylko dla potrzeb szkolenia z procedury łączenia pociągów",
         "jest dozwolona tylko w sytuacji, gdy pociągi poruszają się  w tym samym kierunku"
       ],
-      "correct": 0,
+      "correct": 1,
       "category": [
         "instrukcja"
       ]
@@ -4469,7 +4469,7 @@
       "content": [
         "W celu realizacji potrzeb poszczególnych pionów eksploatacyjnych",
         "W celu naprawy bieżącej infrastruktury metra",
-        "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągow metra, a dyspozytor ruchu nie może wykorzystać urządzeń aop do automatycznego doprowadzenia pociągu do najbliższej stacji"
+        "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągow metra, a dyspozytor ruchu nie może wykorzystać urządzeń app do automatycznego doprowadzenia pociągu do najbliższej stacji"
       ],
       "correct": 2,
       "category": [
