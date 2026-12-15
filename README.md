@@ -62,11 +62,12 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 | `correct` | 0\|1\|2 | Indeks poprawnej odpowiedzi |
 | `image` | string? | Opcjonalna ścieżka do grafiki |
 | `category` | string[] | Klucze kategorii (pytanie może mieć kilka) |
+| `archived` | true? | Pytanie wycofane: zostaje w pliku, ale quiz i lektor je pomijają |
 
-> **Dodajesz pytanie?** Nie wymyślaj `id` ręcznie — dopisz pytanie bez tego pola
-> i uruchom `node scripts/assign_ids.js`. Skrypt nada kolejny wolny numer i nigdy
-> nie rusza już istniejących. **Nigdy nie zmieniaj ani nie przenumerowuj istniejących
-> `id`** — użytkownicy mają pod nimi zapisany postęp w `localStorage`.
+> **Nowe pytanie:** `id` o jeden większe od najwyższego w pliku (także wśród wycofanych)
+> albo bez `id` — wtedy numer nada wdrożenie (`scripts/assign_ids.js`). **Nigdy nie zmieniaj
+> ani nie przenumerowuj istniejących `id` i nie kasuj pytań** — użytkownicy mają pod nimi
+> zapisany postęp w `localStorage`. Nieaktualne pytanie wycofuje się polem `"archived": true`.
 
 ### Kategorie
 
@@ -114,19 +115,52 @@ npm run build      # build produkcyjny → /build
 npm run preview    # podgląd zbudowanej wersji → http://localhost:4173/metro-test/
 ```
 
-## Deploy na GitHub Pages
+## Wdrożenie
+
+Każdy push na `main` publikuje stronę sam (`.github/workflows/wdrozenie.yml`): sprawdza
+pytania, nadaje `id` nowym, uruchamia testy, buduje i wdraża na GitHub Pages. Wersję cache
+service workera podstawia akcja, więc nie podbija się jej ręcznie. Nie ma już `npm run deploy`
+ani gałęzi `gh-pages` (strona nie jest z niej serwowana).
+
+Przed pushem możesz sprawdzić plik u siebie:
 
 ```bash
-npm run deploy     # buduje i publikuje katalog build/ na branch gh-pages
+node scripts/validate_questions.js   # plik z dysku wobec ostatniego commita
 ```
+
+**Lektor nie nagrywa się przy wdrożeniu** (każde nagranie kosztuje kredyty ElevenLabs).
+Po zmianach treści: `npm run lektor`, commit `public/audio`, push. Do tego czasu zmienione
+pytania są bez lektora — aplikacja nie odtwarza nieaktualnych nagrań.
 
 > **WAŻNE:** ścieżkę bazową ustawia pole `base` w `vite.config.js`. Bez niej
 > odwołania do CSS, JS i grafik nie działają spod `/metro-test/`.
 
-> **Zanim zdeployujesz:** sprawdź, czy na `gh-pages` nie ma poprawek, których nie
-> ma w źródle — deploy nadpisuje ten branch w całości i takie zmiany przepadają.
+## Poprawki pytań
 
-```bash
-git fetch origin
-git diff origin/main:public/questions.json origin/gh-pages:questions.json
-```
+Poprawki pytań i nowe obrazki przychodzą jako pull request z własnej kopii repo (fork).
+Bramka (`.github/workflows/bramka.yml`) sprawdza każdy pull request, wpisuje wynik w komentarzu
+i ustawia zielony albo czerwony status. Poprawki od autorów z listy `AUTOSCALANIE` w tym pliku
+scalają się same i po ok. 2 minutach są na stronie; pozostałe scala właściciel repo.
+
+**Jak wysłać poprawkę**
+
+1. W swojej kopii repo: **Sync fork** (żeby mieć aktualne pytania).
+2. Nowa gałąź, w niej zmiany w `public/questions.json` i ewentualnie nowe obrazki.
+3. Pull request do `pablop76/metro-test`, gałąź `main`.
+4. Czerwony wynik: popraw na tej samej gałęzi, sprawdzenie ruszy samo. Gdy bramka napisze,
+   że gałąź jest nieaktualna, kliknij **Update branch** w pull requeście.
+
+**Zasady** (pilnuje ich `scripts/validate_questions.js`)
+
+- Pull request zmienia tylko `public/questions.json` i dodaje nowe obrazki.
+- Każde pytanie: `question`, dokładnie 3 odpowiedzi w `content`, `correct` równe 0, 1 albo 2,
+  `category` z tabeli kategorii (bez `all`), opcjonalnie `image` i `archived`.
+- Istniejących `id` się nie zmienia, pytań się nie kasuje. Nieaktualne: `"archived": true`
+  (cofnięcie: usunąć to pole).
+- Nowe pytanie: `id` większe od najwyższego na `main` (np. `q344`) albo bez `id`.
+- Obrazki: tylko **nowe** pliki png, jpg albo webp, do 500 KB, w `public/images/` lub jego
+  istniejącym podfolderze; nazwa z liter bez polskich znaków, cyfr i myślników. Istniejących
+  obrazków się nie podmienia ani nie usuwa — inny obrazek = nowy plik pod nową nazwą.
+  W pytaniu: `"image": "./images/nazwa.png"`.
+- Zapis pliku: wcięcie 2 spacje, końce linii LF, nowa linia na końcu
+  (w JS: `JSON.stringify(dane, null, 2) + "\n"`) — wtedy w pull requeście widać tylko zmienione pytania.

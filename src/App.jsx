@@ -387,7 +387,8 @@ function App() {
         const response = await fetch(assetUrl("questions.json"));
         if (!response.ok) return;
         const data = await response.json();
-        const questions = data.questions || [];
+        // Wycofane pytania ("archived": true) zostają w pliku, żeby ich id nie wróciło do obiegu
+        const questions = (data.questions || []).filter((q) => !q.archived);
         if (questions.length === 0) return;
 
         const normalized = questions.map((q) => {

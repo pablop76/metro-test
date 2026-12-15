@@ -44,7 +44,7 @@ const ids = args.filter((a) => /^q\d+$/.test(a));
 const kategorie = args.filter((a) => !/^q\d+$/.test(a));
 const wybrane = (q) => (ids.length ? ids.includes(q.id) : !kategorie.length || q.category.some((c) => kategorie.includes(String(c))));
 
-const questions = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "questions.json"), "utf8")).questions;
+const questions = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "questions.json"), "utf8")).questions.filter((q) => !q.archived);
 const manifest = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, "utf8")) : {};
 
 const doNagrania = questions

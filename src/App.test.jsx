@@ -7,6 +7,8 @@ const QUESTIONS = {
   questions: [
     { id: 'q001', question: 'Pytanie pierwsze', content: ['a', 'b', 'c'], correct: 0, category: ['sop'] },
     { id: 'q002', question: 'Pytanie drugie', content: ['a', 'b', 'c'], correct: 1, category: ['sygnalizacja'] },
+    // Wycofane — nie może wejść do puli
+    { id: 'q003', question: 'Pytanie wycofane', content: ['a', 'b', 'c'], correct: 2, category: ['sop'], archived: true },
   ],
 };
 
@@ -30,7 +32,7 @@ describe('App', () => {
     await waitFor(() => {
       expect(fetch).toHaveBeenCalledWith(expect.stringContaining('questions.json'));
     });
-    // "Pula pytań" dostaje licznik 2 — oba pytania sa poza kategoria 81
+    // "Pula pytań" dostaje licznik 2 — dwa aktywne pytania poza kategoria 81, wycofane pominiete
     await waitFor(() => {
       expect(screen.getByText('Pula pytań').textContent).toContain('2');
     });

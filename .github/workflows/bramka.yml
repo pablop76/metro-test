@@ -1,0 +1,103 @@
+name: Bramka pytań
+
+# Sprawdza pull requesty z poprawkami pytań i scala te od autorów z listy AUTOSCALANIE.
+# pull_request_target: ten plik i walidator zawsze pochodzą z main, więc pull request nie podmieni reguł.
+# Z pull requesta czytamy wyłącznie pliki jako dane (git show / cat-file) — niczego z niego nie uruchamiamy.
+# Zasady dla autorów: README.md, sekcja „Poprawki pytań”.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: write # scalenie
+  pull-requests: write # komentarz i scalenie
+  statuses: write # zielony / czerwony status przy commicie
+  actions: write # uruchomienie wdrożenia po scaleniu
+
+concurrency:
+  group: bramka-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  # Loginy GitHuba (oddzielone spacją), których poprawki scalają się same po zielonym sprawdzeniu.
+  # Pozostałe pull requesty też są sprawdzane, ale scala je Paweł.
+  AUTOSCALANIE: "Bulekoo"
+
+jobs:
+  bramka:
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Pobranie pull requesta (tylko jako dane)
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags origin "refs/pull/$PR/head:refs/remotes/pr/head"
+
+      - name: Sprawdzenie
+        id: sprawdzenie
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          BASE_SHA=$(git rev-parse HEAD)
+          echo "base=$BASE_SHA" >> "$GITHUB_OUTPUT"
+          kod=0
+          node scripts/validate_questions.js --base "$BASE_SHA" --head "$HEAD_SHA" --changes > wynik.md || kod=$?
+          cat wynik.md
+          if [ "$kod" -eq 0 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Status i komentarz w pull requeście
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          OK: ${{ steps.sprawdzenie.outputs.ok }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -s wynik.md ] || echo "- Bramka nie zadziałała, szczegóły w logu: $RUN_URL" > wynik.md
+          if [ "$OK" = true ]; then
+            stan=success; opis="Poprawka spełnia zasady"; naglowek="✅ Bramka: poprawka spełnia zasady."
+          else
+            stan=failure; opis="Poprawka nie spełnia zasad"; naglowek="❌ Bramka: popraw poniższe i wyślij zmiany na tę samą gałąź, sprawdzenie ruszy samo."
+          fi
+          gh api "repos/$REPO/statuses/$HEAD_SHA" -f state="$stan" -f context=bramka -f description="$opis" -f target_url="$RUN_URL" > /dev/null
+          { echo "$naglowek"; echo; cat wynik.md; echo; echo "Zasady: https://github.com/$REPO#poprawki-pytań"; } > komentarz.md
+          gh pr comment "$PR" -R "$REPO" --body-file komentarz.md
+
+      - name: Scalenie i wdrożenie
+        if: steps.sprawdzenie.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          AUTOR: ${{ github.event.pull_request.user.login }}
+          BASE_SHA: ${{ steps.sprawdzenie.outputs.base }}
+        run: |
+          if ! printf '%s\n' $AUTOSCALANIE | grep -qxF "$AUTOR"; then
+            echo "Autor $AUTOR nie jest na liście AUTOSCALANIE — scala Paweł."
+            exit 0
+          fi
+          # Sprawdzenie dotyczyło tego stanu main; jeśli w międzyczasie weszło coś innego, nie scalamy na ślepo
+          teraz=$(gh api "repos/$REPO/git/ref/heads/main" --jq .object.sha)
+          if [ "$teraz" != "$BASE_SHA" ]; then
+            gh pr comment "$PR" -R "$REPO" --body "W trakcie sprawdzania na main weszła inna zmiana. Kliknij „Update branch” w tym pull requeście, sprawdzenie ruszy od nowa."
+            exit 1
+          fi
+          gh pr merge "$PR" -R "$REPO" --squash --match-head-commit "$HEAD_SHA"
+          # Scalenie tokenem akcji nie uruchamia innych akcji samo, więc wdrożenie wołamy jawnie
+          gh workflow run wdrozenie.yml -R "$REPO" --ref main
+
+      - name: Wynik
+        if: steps.sprawdzenie.outputs.ok != 'true'
+        run: exit 1

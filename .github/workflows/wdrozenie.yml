@@ -1,0 +1,71 @@
+name: Wdrożenie
+
+# Każdy push na main (i scalenie przez bramkę) sprawdza pytania, nadaje id nowym, uruchamia testy,
+# buduje aplikację i publikuje ją na GitHub Pages. Lektor (ElevenLabs) NIE nagrywa tutaj —
+# nagrania robi się lokalnie: npm run lektor, commit public/audio, push.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # zapis id nadanych nowym pytaniom
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wdrozenie
+  cancel-in-progress: false
+
+jobs:
+  wdrozenie:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Sprawdzenie pytań
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Przy pushu porównujemy ze stanem sprzed pushu (żadne pytanie nie może zniknąć)
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            node scripts/validate_questions.js --base "$BEFORE" --head HEAD
+          else
+            node scripts/validate_questions.js --head HEAD
+          fi
+
+      - name: Numery id dla nowych pytań
+        run: |
+          node scripts/assign_ids.js
+          if ! git diff --quiet -- public/questions.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: id dla nowych pytań" -- public/questions.json
+            git push origin HEAD:main
+          fi
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      - name: Wersja service workera
+        run: |
+          sed -i -E "s/(metro-quiz-(shell|static))-v[0-9]+/\1-${GITHUB_SHA::7}/" build/service-worker.js
+          grep -q "metro-quiz-shell-${GITHUB_SHA::7}" build/service-worker.js
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+
+      - id: deploy
+        uses: actions/deploy-pages@v5

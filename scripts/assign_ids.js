@@ -12,14 +12,14 @@
  * Użycie:  node scripts/assign_ids.js
  */
 
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
 
-const FILE = path.join(__dirname, "..", "public", "questions.json");
+const FILE = path.join(import.meta.dirname, "..", "public", "questions.json");
 const ID_PATTERN = /^q(\d+)$/;
 
 // Kolejność kluczy w zapisywanym pytaniu — id na początku, reszta jak dotąd
-const KEY_ORDER = ["id", "question", "content", "correct", "image", "category"];
+const KEY_ORDER = ["id", "question", "content", "correct", "image", "category", "archived"];
 
 const raw = fs.readFileSync(FILE, "utf8");
 const data = JSON.parse(raw);
@@ -71,7 +71,8 @@ withIds.forEach((q, i) => {
 });
 
 data.questions = withIds;
-fs.writeFileSync(FILE, JSON.stringify(data, null, 2), "utf8");
+// Format pilnowany przez scripts/validate_questions.js: 2 spacje, LF, nowa linia na końcu
+fs.writeFileSync(FILE, JSON.stringify(data, null, 2) + "\n", "utf8");
 
 console.log(`Pytań w bazie:     ${withIds.length}`);
 console.log(`Nadano nowych id:  ${assigned}`);

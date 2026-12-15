@@ -1,8 +1,8 @@
 /* eslint-disable no-restricted-globals */
 
-// Numer wersji podbijamy przy KAZDEJ zmianie tego pliku lub tresci pytan —
-// przy aktywacji kasowane sa wszystkie cache spoza listy `keep`, wiec bump
-// wymusza pobranie swiezej bazy zamiast wyswietlania starej z pamieci.
+// Wersje podstawia wdrozenie (.github/workflows/wdrozenie.yml) — skrot commita
+// zamiast "v5", wiec kazde wdrozenie ma nowe nazwy cache. Przy aktywacji kasowane
+// sa wszystkie cache spoza listy `keep`, czyli uzytkownik dostaje swieza baze.
 const SHELL_CACHE = 'metro-quiz-shell-v5';
 const STATIC_CACHE = 'metro-quiz-static-v5';
 const BASE = self.location.pathname.replace(/\/service-worker\.js$/, '');
