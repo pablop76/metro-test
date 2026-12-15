@@ -108,19 +108,19 @@ export const clearPausedSession = () => {
 
 /**
  * Podmienia pytania zapisane w pauzie na aktualne obiekty z bazy — dzięki temu
- * wznowiona sesja korzysta z bieżącej treści i ma `id` (sesje zapisane starszą
- * wersją aplikacji go nie miały). Dopasowanie po treści+obrazku, bo ta para
- * jest unikalna. Pytania, których nie ma już w bazie, zostają bez zmian.
+ * wznowiona sesja korzysta z bieżącej treści i poprawnej odpowiedzi. Najpierw po `id`
+ * (treść mogła zostać poprawiona), a dla sesji ze starszej wersji aplikacji, bez `id`,
+ * po treści+obrazku. Pytania, których nie ma już w bazie (np. wycofane), zostają bez zmian.
  */
 export const remapPausedSession = (session, allQuestions) => {
   if (!session || !Array.isArray(session.currentTest)) return session;
+  const byId = new Map(allQuestions.map((q) => [q.id, q]));
   const byKey = new Map(allQuestions.map((q) => [legacyKey(q), q]));
+  const current = (q) => (q?.id && byId.get(q.id)) || byKey.get(legacyKey(q)) || q;
   return {
     ...session,
-    currentTest: session.currentTest.map((q) => byKey.get(legacyKey(q)) || q),
-    wrongAnswers: Array.isArray(session.wrongAnswers)
-      ? session.wrongAnswers.map((q) => byKey.get(legacyKey(q)) || q)
-      : [],
+    currentTest: session.currentTest.map(current),
+    wrongAnswers: Array.isArray(session.wrongAnswers) ? session.wrongAnswers.map(current) : [],
   };
 };
 

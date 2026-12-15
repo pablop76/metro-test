@@ -146,6 +146,13 @@ describe("remapPausedSession", () => {
     expect(remapped.wrongAnswers[0].id).toBe("q001");
   });
 
+  it("po poprawce treści i odpowiedzi wznawia z aktualną wersją pytania", () => {
+    const saved = { currentTest: [{ ...SYMBOL_B, question: "Opisz symbolle", correct: 0 }], wrongAnswers: [] };
+    const remapped = remapPausedSession(saved, BASE);
+    expect(remapped.currentTest[0].question).toBe("Opisz symbole");
+    expect(remapped.currentTest[0].correct).toBe(1);
+  });
+
   it("zostawia pytania, których nie ma już w bazie", () => {
     const legacy = { currentTest: [{ question: "Pytanie usunięte z bazy", content: ["a", "b", "c"], correct: 0 }] };
     const remapped = remapPausedSession(legacy, BASE);
