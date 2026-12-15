@@ -69,6 +69,22 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 > ani nie przenumerowuj istniejących `id` i nie kasuj pytań** — użytkownicy mają pod nimi
 > zapisany postęp w `localStorage`. Nieaktualne pytanie wycofuje się polem `"archived": true`.
 
+**Wyłączenie (wycofanie) pytania:** dopisz na końcu pytania `"archived": true` (z przecinkiem
+po poprzedniej linii), reszty nie zmieniaj.
+Pytanie znika z quizu i z lektora, ale zostaje w pliku. Żeby przywrócić, usuń całą linię
+`"archived": true` (wartość `false` nie przejdzie bramki).
+
+```json
+{
+  "id": "q123",
+  "question": "Treść nieaktualnego pytania",
+  "content": ["Odpowiedź A", "Odpowiedź B", "Odpowiedź C"],
+  "correct": 1,
+  "category": ["instrukcja"],
+  "archived": true
+}
+```
+
 ### Kategorie
 
 | Klucz | Etykieta | Opis |
