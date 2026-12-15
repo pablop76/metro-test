@@ -10,8 +10,7 @@ export default defineConfig({
   base: "/metro-test/",
 
   build: {
-    // gh-pages publikuje katalog "build" — zostawiamy nazwe z czasow CRA,
-    // zeby skrypt deploy dzialal bez zmian
+    // Katalog "build" (nazwa z czasow CRA) publikuje akcja .github/workflows/wdrozenie.yml
     outDir: "build",
     sourcemap: false,
   },

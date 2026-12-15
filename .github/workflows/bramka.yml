@@ -51,8 +51,8 @@ jobs:
           BASE_SHA=$(git rev-parse HEAD)
           echo "base=$BASE_SHA" >> "$GITHUB_OUTPUT"
           kod=0
+          # Wyniku nie wypisujemy do logu: zawiera tekst z pull requesta, który GitHub czytałby jako polecenia (::warning:: itp.)
           node scripts/validate_questions.js --base "$BASE_SHA" --head "$HEAD_SHA" --changes > wynik.md || kod=$?
-          cat wynik.md
           if [ "$kod" -eq 0 ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
 
       - name: Status i komentarz w pull requeście
