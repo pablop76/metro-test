@@ -136,8 +136,8 @@ npm run preview    # podgląd zbudowanej wersji → http://localhost:4173/metro-
 
 Każdy push na `main` publikuje stronę sam (`.github/workflows/wdrozenie.yml`): sprawdza
 pytania, nadaje `id` nowym, uruchamia testy, buduje i wdraża na GitHub Pages. Wersję cache
-service workera podstawia akcja, więc nie podbija się jej ręcznie. Nie ma już `npm run deploy`;
-stara gałąź `gh-pages` została tylko jako archiwum (strona nie jest z niej serwowana).
+service workera podstawia akcja, więc nie podbija się jej ręcznie. Nie ma już `npm run deploy`
+ani gałęzi `gh-pages`.
 
 Przed pushem możesz sprawdzić plik u siebie:
 
