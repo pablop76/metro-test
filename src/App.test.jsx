@@ -9,6 +9,8 @@ const QUESTIONS = {
     { id: 'q002', question: 'Pytanie drugie', content: ['a', 'b', 'c'], correct: 1, category: ['sygnalizacja'] },
     // Wycofane — nie może wejść do puli
     { id: 'q003', question: 'Pytanie wycofane', content: ['a', 'b', 'c'], correct: 2, category: ['sop'], archived: true },
+    // Oddzielna kategoria (jak Seria 81) — liczy się tylko przy swojej kategorii, nie w puli
+    { id: 'q004', question: 'Piktogram', content: ['a', 'b', 'c'], correct: 0, category: ['piktogramy', 'sop'] },
   ],
 };
 
@@ -32,9 +34,11 @@ describe('App', () => {
     await waitFor(() => {
       expect(fetch).toHaveBeenCalledWith(expect.stringContaining('questions.json'));
     });
-    // "Pula pytań" dostaje licznik 2 — dwa aktywne pytania poza kategoria 81, wycofane pominiete
+    // "Pula pytań" dostaje licznik 2 — wycofane i piktogramy pominiete
     await waitFor(() => {
-      expect(screen.getByText('Pula pytań').textContent).toContain('2');
+      expect(screen.getByText('Pula pytań').textContent).toBe('Pula pytań2');
     });
+    expect(screen.getByText('Piktogramy na ekranie HMI/DDU').textContent).toBe('Piktogramy na ekranie HMI/DDU1');
+    expect(screen.getByText('SOP').textContent).toBe('SOP1');
   });
 });

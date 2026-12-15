@@ -34,8 +34,9 @@ export const SCHEMA_VERSION = 2;
 
 export const EXAM_TOTAL_COUNT = 40;
 export const EXAM_SYGNALIZACJA_COUNT = 10;
-// Kategorie, z których tryb egzaminu nie losuje pytań (pytanie z choć jedną z nich odpada)
-export const EXAM_EXCLUDED_CATEGORIES = ["81", "piktogramy"];
+// Oddzielne kategorie: pytanie z choć jedną z nich nie wchodzi do „Puli pytań”, egzaminu,
+// trudnych pytań ani do wyniku „Egzamin” na mapie — pojawia się tylko po wybraniu jego kategorii
+export const SEPARATE_CATEGORIES = ["81", "piktogramy"];
 export const MIN_QUESTIONS_FOR_STATS = 20;
 
 // Ile milisekund czekamy po ostatnim znaku, zanim przefiltrujemy pulę pytań

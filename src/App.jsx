@@ -20,11 +20,13 @@ import ThemeToggle from "./components/themeToggle/ThemeToggle";
 import WrongAnswers from "./components/wrongAnswers/WrongAnswers";
 import Lektor from "./components/lektor/Lektor";
 import SearchBar from "./components/searchBar/SearchBar";
-import { CATEGORIES, VISUAL_STYLES, STORAGE_KEYS, EXAM_TOTAL_COUNT, EXAM_SYGNALIZACJA_COUNT, EXAM_EXCLUDED_CATEGORIES, MIN_QUESTIONS_FOR_STATS, SEARCH_DEBOUNCE_MS } from "./constants";
+import { CATEGORIES, VISUAL_STYLES, STORAGE_KEYS, EXAM_TOTAL_COUNT, EXAM_SYGNALIZACJA_COUNT, SEPARATE_CATEGORIES, MIN_QUESTIONS_FOR_STATS, SEARCH_DEBOUNCE_MS } from "./constants";
 import { draw, getStarredIds, toggleStarred, saveSession, getWeakestQuestions, updateQuestionStat, savePausedSession, loadPausedSession, clearPausedSession, getQuestionId, migrateStorageToIds, remapPausedSession } from "./utils/quizUtils";
 import { assetUrl } from "./utils/assetUrl";
 import oklaski from "./sound/oklaski.mp3";
 import smiech from "./sound/smiech.mp3";
+
+const separateCategoriesOf = (q) => q.category.filter((c) => SEPARATE_CATEGORIES.includes(c));
 
 function App() {
   const [allQuestions, setAllQuestions] = useState([]);
@@ -269,7 +271,7 @@ function App() {
 
   // Tryb egzaminu: 40 pytań (10 z sygnalizacji + 30 pozostałe)
   const startExamMode = () => {
-    const examPool = allQuestions.filter(q => !q.category.some(c => EXAM_EXCLUDED_CATEGORIES.includes(c)));
+    const examPool = allQuestions.filter(q => separateCategoriesOf(q).length === 0);
     const sygnalizacjaPool = examPool.filter(q => q.category.includes("sygnalizacja"));
     const otherPool = examPool.filter(q => !q.category.includes("sygnalizacja"));
     if (sygnalizacjaPool.length < EXAM_SYGNALIZACJA_COUNT || otherPool.length < EXAM_TOTAL_COUNT - EXAM_SYGNALIZACJA_COUNT) return;
@@ -353,7 +355,7 @@ function App() {
   }, [endTest]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const getDifficultPool = () => {
-    const base = allQuestions.filter(q => !q.category.includes("81"));
+    const base = allQuestions.filter(q => separateCategoriesOf(q).length === 0);
     const statWeak = getWeakestQuestions(base);
     const statWeakSet = new Set(statWeak.map(q => getQuestionId(q)));
     const starredPool = base.filter(q => starredIds.has(getQuestionId(q)) && !statWeakSet.has(getQuestionId(q)));
@@ -408,8 +410,9 @@ function App() {
         const limits = { all: 0, starred: 0 };
         normalized.forEach((q) => {
           const cats = q.category;
-          if (cats.includes("81")) {
-            limits["81"] = (limits["81"] || 0) + 1;
+          const separate = separateCategoriesOf(q);
+          if (separate.length) {
+            separate.forEach((cat) => { limits[cat] = (limits[cat] || 0) + 1; });
             return;
           }
           limits.all++;
@@ -433,7 +436,8 @@ function App() {
     const currentStarred = getStarredIds();
     let filtered = allQuestions.filter((q) => {
       const cats = q.category;
-      if (cats.includes("81")) return test.includes("81");
+      const separate = separateCategoriesOf(q);
+      if (separate.length) return separate.some((c) => test.includes(c));
       if (test.includes("starred")) return currentStarred.has(getQuestionId(q));
       if (test.includes("all")) return true;
       return cats.some((c) => test.includes(c));

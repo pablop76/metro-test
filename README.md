@@ -96,8 +96,11 @@ Pytanie znika z quizu i z lektora, ale zostaje w pliku. Żeby przywrócić, usu�
 | `sygnalizacja` | Sygnalizacja | Semafory, wskaźniki, sygnały — błąd dyskwalifikuje egzamin |
 | `instrukcja` | Instrukcja | Przepisy i procedury obsługi |
 | `linia2` | Linia nr 2 | Specyfika linii M2 |
-| `piktogramy` | Piktogramy na ekranie HMI/DDU | Piktogramy wyświetlane na ekranie HMI/DDU w kabinie; nie wchodzi do trybu egzaminu |
-| `81` | Seria 81 | Bonus — oddzielna kategoria, nie wchodzi do puli `all` |
+| `piktogramy` | Piktogramy na ekranie HMI/DDU | Piktogramy wyświetlane na ekranie HMI/DDU w kabinie. Oddzielna kategoria jak Seria 81 || `81` | Seria 81 | Bonus — oddzielna kategoria, nie wchodzi do puli `all` |
+
+Oddzielne kategorie (`SEPARATE_CATEGORIES` w `src/constants/index.js`: `81`, `piktogramy`) nie wchodzą
+do puli `all`, egzaminu, trudnych pytań ani do wyniku „Egzamin” na mapie. Pytanie z taką kategorią
+pojawia się tylko po wybraniu tej kategorii, nawet jeśli ma też inną (np. `["piktogramy", "inspiro"]`).
 
 ---
 
