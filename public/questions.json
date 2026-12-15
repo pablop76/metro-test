@@ -8,7 +8,7 @@
         "TRYB SIP SERWISOWY",
         "TRYB SIP TECHNICZNY"
       ],
-      "correct": 2,
+      "correct": 5,
       "category": [
         "skoda"
       ]
@@ -4568,6 +4568,18 @@
       "correct": 1,
       "category": [
         "instrukcja"
+      ]
+    },
+    {
+      "question": "Próba bramki: zła kategoria",
+      "content": [
+        "a",
+        "b",
+        "c"
+      ],
+      "correct": 0,
+      "category": [
+        "nieznana"
       ]
     }
   ]
