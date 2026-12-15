@@ -8,21 +8,17 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: write # zapis id nadanych nowym pytaniom
-  pages: write
-  id-token: write
-
 concurrency:
   group: wdrozenie
   cancel-in-progress: false
 
 jobs:
-  wdrozenie:
+  # Dwa zadania jak we wzorze GitHuba dla Pages: w jednym zadaniu deploy-pages potrafił
+  # nie zobaczyć paczki wgranej sekundę wcześniej („Found 0 artifact(s)”, 15.12.2026)
+  budowanie:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write # zapis id nadanych nowym pytaniom
     steps:
       - uses: actions/checkout@v7
         with:
@@ -67,5 +63,15 @@ jobs:
         with:
           path: build
 
+  publikacja:
+    needs: budowanie
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v5
