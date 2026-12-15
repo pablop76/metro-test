@@ -260,7 +260,7 @@
       "content": [
         "tylko przez kartę SKD",
         "poprzez kartę SKD oraz bocznikowanie czytnika karty S780",
-        "poprzez kartę SKD , bocznikowanie czytnika karty S780 oraz poprzez przejście na jazdę awaryjną bocznikiem S220"
+        "poprzez kartę SKD, bocznikowanie czytnika karty S780 oraz poprzez przejście na jazdę awaryjną bocznikiem S220"
       ],
       "correct": 2,
       "category": [
@@ -376,7 +376,7 @@
       "id": "q029",
       "question": "Hamowanie awaryjne załączone przez układ ATP systemu SOP-3 w pociągu typu INSPIRO należy anulować",
       "content": [
-        "przez ustawienie nastawnika jazdy w położenie hamowanie, wciśnięcie przycisku P-20 do momentu, aż ikona hamowania przestanie wskazywać stan hamulca    awaryjnego ATP",
+        "przez ustawienie nastawnika jazdy w położenie hamowanie, wciśnięcie przycisku P-20 do momentu, aż ikona hamowania przestanie wskazywać stan hamulca awaryjnego ATP",
         "przez ustawienie nastawnika jazdy w położenie hamowania i naciśnięcie przycisku luzowania hamulca awaryjnego",
         "przez ustawienie wybieraka w tryb TN, ponownie w tryb TR i przetestowanie SOP"
       ],
