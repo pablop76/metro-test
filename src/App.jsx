@@ -20,7 +20,7 @@ import ThemeToggle from "./components/themeToggle/ThemeToggle";
 import WrongAnswers from "./components/wrongAnswers/WrongAnswers";
 import Lektor from "./components/lektor/Lektor";
 import SearchBar from "./components/searchBar/SearchBar";
-import { CATEGORIES, VISUAL_STYLES, STORAGE_KEYS, EXAM_TOTAL_COUNT, EXAM_SYGNALIZACJA_COUNT, MIN_QUESTIONS_FOR_STATS, SEARCH_DEBOUNCE_MS } from "./constants";
+import { CATEGORIES, VISUAL_STYLES, STORAGE_KEYS, EXAM_TOTAL_COUNT, EXAM_SYGNALIZACJA_COUNT, EXAM_EXCLUDED_CATEGORIES, MIN_QUESTIONS_FOR_STATS, SEARCH_DEBOUNCE_MS } from "./constants";
 import { draw, getStarredIds, toggleStarred, saveSession, getWeakestQuestions, updateQuestionStat, savePausedSession, loadPausedSession, clearPausedSession, getQuestionId, migrateStorageToIds, remapPausedSession } from "./utils/quizUtils";
 import { assetUrl } from "./utils/assetUrl";
 import oklaski from "./sound/oklaski.mp3";
@@ -269,12 +269,9 @@ function App() {
 
   // Tryb egzaminu: 40 pytań (10 z sygnalizacji + 30 pozostałe)
   const startExamMode = () => {
-    const sygnalizacjaPool = allQuestions.filter(q =>
-      q.category.includes("sygnalizacja") && !q.category.includes("81")
-    );
-    const otherPool = allQuestions.filter(q =>
-      !q.category.includes("sygnalizacja") && !q.category.includes("81")
-    );
+    const examPool = allQuestions.filter(q => !q.category.some(c => EXAM_EXCLUDED_CATEGORIES.includes(c)));
+    const sygnalizacjaPool = examPool.filter(q => q.category.includes("sygnalizacja"));
+    const otherPool = examPool.filter(q => !q.category.includes("sygnalizacja"));
     if (sygnalizacjaPool.length < EXAM_SYGNALIZACJA_COUNT || otherPool.length < EXAM_TOTAL_COUNT - EXAM_SYGNALIZACJA_COUNT) return;
 
     const examSyg = draw(sygnalizacjaPool, EXAM_SYGNALIZACJA_COUNT);

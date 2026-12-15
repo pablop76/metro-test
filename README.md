@@ -14,7 +14,7 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 | Tryb | Opis |
 |------|------|
 | **Standardowy** | Losowy zestaw pytań z wybranej kategorii (domyślnie 30) |
-| **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe), próg zaliczenia 75% + brak błędów z Sygnalizacji |
+| **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe, bez Serii 81 i Piktogramów), próg zaliczenia 75% + brak błędów z Sygnalizacji |
 | **Trudne pytania** | Automatycznie zbiera pytania na których popełniłeś 2 błędy z rzędu; znikają po 2 poprawnych odpowiedziach z rzędu |
 | **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną; brak popupów |
 
@@ -96,7 +96,7 @@ Pytanie znika z quizu i z lektora, ale zostaje w pliku. Żeby przywrócić, usu�
 | `sygnalizacja` | Sygnalizacja | Semafory, wskaźniki, sygnały — błąd dyskwalifikuje egzamin |
 | `instrukcja` | Instrukcja | Przepisy i procedury obsługi |
 | `linia2` | Linia nr 2 | Specyfika linii M2 |
-| `piktogramy` | Piktogramy na ekranie HMI/DDU | Piktogramy wyświetlane na ekranie HMI/DDU w kabinie |
+| `piktogramy` | Piktogramy na ekranie HMI/DDU | Piktogramy wyświetlane na ekranie HMI/DDU w kabinie; nie wchodzi do trybu egzaminu |
 | `81` | Seria 81 | Bonus — oddzielna kategoria, nie wchodzi do puli `all` |
 
 ---

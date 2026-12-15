@@ -9,7 +9,6 @@ const EXAM_CATS = [
   { key: "instrukcja",   label: "Instrukcja" },
   { key: "metropolis",   label: "Metropolis" },
   { key: "linia2",       label: "Linia nr 2" },
-  { key: "piktogramy",   label: "Piktogramy HMI/DDU" },
 ];
 
 const ScoreBar = ({ score, color }) => (
