@@ -9,6 +9,7 @@ const CATEGORY_LABELS = {
   metropolis: "Metropolis",
   sop: "SOP",
   linia2: "Linia nr 2",
+  piktogramy: "Piktogramy HMI/DDU",
   starred: "Trudne",
   81: "Seria 81",
 };

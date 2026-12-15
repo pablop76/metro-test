@@ -10,9 +10,10 @@ const LINE1 = [
 ];
 
 const LINE2 = [
-  { key: "sop",       label: "SOP",        cx: 490, cy: 230, labelAnchor: "start", labelDx: 30, labelDy: 4 },
-  { key: "instrukcja",label: "Instrukcja", cx: 490, cy: 295, labelAnchor: "start", labelDx: 30, labelDy: 4 },
-  { key: "linia2",    label: "Linia nr 2", cx: 490, cy: 355, labelAnchor: "start", labelDx: 30, labelDy: 4 },
+  { key: "sop",        label: "SOP",                cx: 490, cy: 205, labelAnchor: "start", labelDx: 30, labelDy: 4 },
+  { key: "instrukcja", label: "Instrukcja",         cx: 490, cy: 255, labelAnchor: "start", labelDx: 30, labelDy: 4 },
+  { key: "linia2",     label: "Linia nr 2",         cx: 490, cy: 305, labelAnchor: "start", labelDx: 30, labelDy: 4 },
+  { key: "piktogramy", label: "Piktogramy HMI/DDU", cx: 490, cy: 355, labelAnchor: "start", labelDx: 30, labelDy: 4 },
 ];
 
 const JUNCTION = { key: "_egzamin", label: "Egzamin", cx: 490, cy: 150 };

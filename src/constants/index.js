@@ -8,6 +8,7 @@ export const CATEGORIES = {
   metropolis: "Metropolis",
   sop: "SOP",
   linia2: "Linia nr 2",
+  piktogramy: "Piktogramy na ekranie HMI/DDU",
   starred: "Trudne ⭐",
   81: "Bonus - seria 81",
 };

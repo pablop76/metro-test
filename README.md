@@ -96,6 +96,7 @@ Pytanie znika z quizu i z lektora, ale zostaje w pliku. Żeby przywrócić, usu�
 | `sygnalizacja` | Sygnalizacja | Semafory, wskaźniki, sygnały — błąd dyskwalifikuje egzamin |
 | `instrukcja` | Instrukcja | Przepisy i procedury obsługi |
 | `linia2` | Linia nr 2 | Specyfika linii M2 |
+| `piktogramy` | Piktogramy na ekranie HMI/DDU | Piktogramy wyświetlane na ekranie HMI/DDU w kabinie |
 | `81` | Seria 81 | Bonus — oddzielna kategoria, nie wchodzi do puli `all` |
 
 ---
