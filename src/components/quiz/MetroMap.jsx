@@ -1,5 +1,6 @@
 import { useState, useMemo } from "react";
 import { getCategoryStats } from "../../utils/quizUtils";
+import { EXAM_EXCLUDED_CATEGORIES } from "../../constants";
 
 const LINE1 = [
   { key: "inspiro",      label: "Inspiro",      cx: 75,  cy: 150, labelAnchor: "middle", labelDy: 28 },
@@ -86,9 +87,9 @@ const MetroMap = ({ allQuestions }) => {
 
   const getScore = (key) => {
     if (key === "_egzamin") {
-      // średnia ważona wszystkich kategorii M1+M2
+      // średnia ważona kategorii M1+M2, które wchodzą do egzaminu (bez Serii 81 i Piktogramów)
       let totalCorrect = 0, totalWrong = 0;
-      [...LINE1, ...LINE2].forEach(s => {
+      [...LINE1, ...LINE2].filter(s => !EXAM_EXCLUDED_CATEGORIES.includes(s.key)).forEach(s => {
         const c = catStats[s.key];
         if (c) { totalCorrect += c.correct; totalWrong += c.wrong; }
       });
