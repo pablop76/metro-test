@@ -4569,6 +4569,19 @@
       "category": [
         "instrukcja"
       ]
+    },
+    {
+      "question": "Próba bramki: pytanie z nowym obrazkiem w kategorii piktogramy",
+      "content": [
+        "a",
+        "b",
+        "c"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/proba-bramki.png",
+      "category": [
+        "piktogramy"
+      ]
     }
   ]
 }
