@@ -463,7 +463,7 @@
         "będzie jazda wybiegiem wraz z komunikatem diagnostycznym (zdjęcie), po potwierdzeniu którego będzie możliwe dalsze rozpędzenie pociągu"
       ],
       "correct": 1,
-      "image": "./images/komunikat-diagnostyczny-d.png",
+      "image": "./images/ikony-hmi-ddu/Obraz129.png",
       "category": [
         "skoda"
       ]
@@ -683,7 +683,7 @@
     },
     {
       "id": "q052",
-      "question": "Czy wartość ciśnienia w poduszkach pneumatycznych ( w zależności od obciążenia wagonu) w pociągu ŚKODA ma znaczenie przy hamowaniu elektrodynamicznym i elektropneumatycznym",
+      "question": "Czy wartość ciśnienia w poduszkach pneumatycznych (w zależności od obciążenia wagonu) w pociągu ŚKODA ma znaczenie przy hamowaniu elektrodynamicznym i elektropneumatycznym",
       "content": [
         "nie, nie ma znaczenia",
         "ma znaczenie",
@@ -729,7 +729,7 @@
         "wskazanie, że jest aktywny komunikat związany z bezpieczeństwem, maszynista powinien podjąć określone czynności w celu zapewnienia bezpieczeństwa pasażerom"
       ],
       "correct": 2,
-      "image": "./images/ddu-piktogram.png",
+      "image": "./images/ikony-hmi-ddu/ddu-trjk.png",
       "category": [
         "skoda"
       ]
@@ -898,8 +898,8 @@
       "id": "q068",
       "question": "Dźwiękowy sygnał zatrzymania taboru „stój” podawany przez maszynistę z drugiego pociągu to:",
       "content": [
-        "- 3 krótkie, szybko następujące po sobie tony , kilkakrotnie powtórzone",
-        "- 2 krótkie, szybko następujące po sobie tony , kilkakrotnie powtórzone",
+        "- 3 krótkie, szybko następujące po sobie tony, kilkakrotnie powtórzone",
+        "- 2 krótkie, szybko następujące po sobie tony, kilkakrotnie powtórzone",
         "- 1 długi ton, kilkakrotnie powtórzony"
       ],
       "correct": 0,
@@ -1001,7 +1001,7 @@
     },
     {
       "id": "q076",
-      "question": "Wskaźnik W8 ( zmniejszyć prędkość jazdy) zobowiązuje maszynistę do",
+      "question": "Wskaźnik W8 (zmniejszyć prędkość jazdy) zobowiązuje maszynistę do",
       "content": [
         "- zmniejszenia prędkości na rozjeździe do 5 km/h, stosowany w przypadkach szczególnych",
         "- zmniejszenia prędkości jazdy na oznaczonym odcinku do 15 km/h,",
@@ -1066,7 +1066,7 @@
     },
     {
       "id": "q081",
-      "question": "Wskaźnik  W17 (słupek biało-czerwony):",
+      "question": "Wskaźnik W17 (słupek biało-czerwony):",
       "content": [
         "- wyznacza miejsce w terenie otwartym i tunelu, do którego wolno jeden z torów zająć taborem, aby umożliwić przejazd taboru po drugim torze",
         "- informuje, że na dany tor zabroniony jest wjazd taboru o skrajni PKP",
@@ -1079,7 +1079,7 @@
     },
     {
       "id": "q082",
-      "question": "Wskaźnik Wm18 (pomarańczowa tablica z czarną i białą obwódką ):",
+      "question": "Wskaźnik Wm18 (pomarańczowa tablica z czarną i białą obwódką):",
       "content": [
         "- ustawia się w tunelu, ale dotyczy tylko maszynistów pojazdów pomocniczych",
         "- ustawia się w tunelu, informuje maszynistę, że za wskaźnikiem w odległości drogi hamowania znajduje się sygnalizator przytorowy",
@@ -1093,7 +1093,7 @@
     },
     {
       "id": "q083",
-      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  Em, Fm  i Gm  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych Em, Fm i Gm istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
       "content": [
         "- białe i niebieskie",
         "- białe i czerwone",
@@ -1160,9 +1160,9 @@
       "id": "q088",
       "question": "Hamowanie cierne w wagonie pociągu typu Metropolis jest zapewnione:",
       "content": [
-        "- w wózku wagonu M  dzięki 2 tarczom hamulcowym zamocowanym na każdej osi a w wózku wagonu Tc 1 tarczy hamulcowej zamocowanej na każdej osi",
-        "- w wózku wagonu M  dzięki 1 tarczy hamulcowej zamocowanej na każdej osi a w wózku wagonu Tc 2 tarczom hamulcowym  zamocowanym na każdej osi",
-        "- w wózku wagonu Tc i M  dzięki 1 tarczy hamulcowej zamocowanej na każdej osi"
+        "- w wózku wagonu M dzięki 2 tarczom hamulcowym zamocowanym na każdej osi a w wózku wagonu Tc 1 tarczy hamulcowej zamocowanej na każdej osi",
+        "- w wózku wagonu M dzięki 1 tarczy hamulcowej zamocowanej na każdej osi a w wózku wagonu Tc 2 tarczom hamulcowym zamocowanym na każdej osi",
+        "- w wózku wagonu Tc i M dzięki 1 tarczy hamulcowej zamocowanej na każdej osi"
       ],
       "correct": 1,
       "category": [
@@ -1239,7 +1239,7 @@
     },
     {
       "id": "q094",
-      "question": "Czy wskaźnik W24 (wjazd na tor niewłaściwy) występuje  w tunelu",
+      "question": "Czy wskaźnik W24 (wjazd na tor niewłaściwy) występuje w tunelu",
       "content": [
         "- tak",
         "- nie",
@@ -1327,7 +1327,8 @@
       "correct": 0,
       "category": [
         "sygnalizacja"
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "q101",
@@ -1383,7 +1384,7 @@
     },
     {
       "id": "q105",
-      "question": "Wskaźnik  Wm 17 (biało-czerwona belka):",
+      "question": "Wskaźnik Wm 17 (biało-czerwona belka):",
       "content": [
         "- wyznacza miejsce w terenie otwartym i tunelu do którego wolno zająć jeden z torów, aby umożliwić przejazd po drugim torze",
         "- informuje że w odległości drogi hamowania znajduje się niewidoczny sygnalizator przytorowy",
@@ -1422,7 +1423,7 @@
     },
     {
       "id": "q108",
-      "question": "Przedstawiony poniżej wskaźnik oznacza: ",
+      "question": "Przedstawiony poniżej wskaźnik oznacza:",
       "content": [
         "- strzałka wskaźnikowa",
         "- semafor znajduje się po prawej stronie toru",
@@ -1436,7 +1437,7 @@
     },
     {
       "id": "q109",
-      "question": "W celu lokalizacji wezwania pasażer – maszynista, należy w przełączyć Comet w położenie ",
+      "question": "W celu lokalizacji wezwania pasażer – maszynista, należy w przełączyć Comet w położenie",
       "content": [
         "- 4 ekran",
         "- 3 ekran",
@@ -1532,7 +1533,7 @@
     },
     {
       "id": "q116",
-      "question": "Zawieszenie pierwszego stopnia w wagonach Metropolis realizowane jest ?",
+      "question": "Zawieszenie pierwszego stopnia w wagonach Metropolis realizowane jest?",
       "content": [
         "- za pomocą dwóch 'sprężyn gumowych', zamocowanych na każdej maźnicy",
         "- za pomocą dwóch poduszek pneumatycznych przypadających na jeden wózek",
@@ -1545,7 +1546,7 @@
     },
     {
       "id": "q117",
-      "question": "Silnik trakcyjny pociągu Metropolis zasilany jest ?",
+      "question": "Silnik trakcyjny pociągu Metropolis zasilany jest?",
       "content": [
         "- napięciem sinusoidalnym o stałej wartości i stałej częstotliwości",
         "- napięciem sinusoidalnym o zmiennej wartości i stałej częstotliwości",
@@ -1558,7 +1559,7 @@
     },
     {
       "id": "q118",
-      "question": "Hamowanie cierne na każdym wózku tocznym wagonu Metropolis realizowane jest za pomocą ?",
+      "question": "Hamowanie cierne na każdym wózku tocznym wagonu Metropolis realizowane jest za pomocą?",
       "content": [
         "- tarcz hamulcowych (po jednej tarczy na każdą oś)",
         "- tarcz hamulcowych (po dwie tarcze na każdą oś)",
@@ -1584,7 +1585,7 @@
     },
     {
       "id": "q120",
-      "question": "W celu lokalizacji Komunikaty specjalne, Comet należy w przełączyć w położenie ?",
+      "question": "W celu lokalizacji Komunikaty specjalne, Comet należy w przełączyć w położenie?",
       "content": [
         "- 2 ekran",
         "- 1 ekran",
@@ -1597,7 +1598,7 @@
     },
     {
       "id": "q121",
-      "question": "Do hamowania awaryjnego na pociągu Metropolis wykorzystywane jest ?",
+      "question": "Do hamowania awaryjnego na pociągu Metropolis wykorzystywane jest?",
       "content": [
         "- hamowanie mieszane",
         "- hamowanie elektrodynamiczne",
@@ -1610,11 +1611,11 @@
     },
     {
       "id": "q122",
-      "question": "Na pociągu Metropolis wysokie napięcie zasilające ?",
+      "question": "Na pociągu Metropolis wysokie napięcie zasilające?",
       "content": [
         "- jest przekazywane z wagonu M1 do Tc1 i M4 do Tc4 w celu zasilenia przekształtników trakcyjnych",
         "- jest przekazywane między wagonami M1, M2, M3 i M4",
-        "- jest przekazywane  z wagonu M1 do Tc1 i M4 do Tc4 w celu zasilenia przetwornic statycznych"
+        "- jest przekazywane z wagonu M1 do Tc1 i M4 do Tc4 w celu zasilenia przetwornic statycznych"
       ],
       "correct": 0,
       "category": [
@@ -1623,7 +1624,7 @@
     },
     {
       "id": "q123",
-      "question": "W trakcie przyjęcia na elektrowozowni składu typu Metropolis, przełącznik zasilania na wagonie na który podane jest WN powinien znajdować się w pozycji ?:",
+      "question": "W trakcie przyjęcia na elektrowozowni składu typu Metropolis, przełącznik zasilania na wagonie na który podane jest WN powinien znajdować się w pozycji?:",
       "content": [
         "- neutralne",
         "- odbierak",
@@ -1808,9 +1809,9 @@
     },
     {
       "id": "q137",
-      "question": "Stopień „0n”  (zero  nieprzełamywalne ) jest kodowany",
+      "question": "Stopień „0n” (zero nieprzełamywalne) jest kodowany",
       "content": [
-        "między innymi za semaforem i na końcach torów odstawczych , nie można go przejechać po wciśnięciu P-20",
+        "między innymi za semaforem i na końcach torów odstawczych, nie można go przejechać po wciśnięciu P-20",
         "zawsze tam gdzie występuje zajętość i można go przejechać tylko w trybie TB",
         "za semaforem i wszędzie gdzie występuje zajętość."
       ],
@@ -1863,7 +1864,7 @@
       "question": "Pominięcie semafora Km na 'stój', (umieszczonego na STP) podczas wjazdu do tunelu, możliwe jest na",
       "content": [
         "polecenie dyżurnego ruchu STP",
-        "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+        "rozkaz szczególny „S”, wydany przez dyżurnego ruchu STP",
         "żadna z odpowiedzi nie jest prawidłowa"
       ],
       "correct": 1,
@@ -1877,7 +1878,7 @@
       "question": "Pominięcie semafora Mm na „stój” umieszczonego na STP w celu wykonania manewrów jest możliwe",
       "content": [
         "na polecenie dyżurnego ruchu STP",
-        "na rozkaz szczególny „S” ,wydany przez dyżurnego ruchu STP",
+        "na rozkaz szczególny „S”,wydany przez dyżurnego ruchu STP",
         "na rozkaz „S” i rozkaz „O”, wydany przez dyżurnego ruchu STP"
       ],
       "correct": 1,
@@ -1956,7 +1957,7 @@
       "question": "Przed przedstawionym poniżej wskaźnikiem należy ustawić",
       "content": [
         "- w odległości drogi hamowania wskaźnik W27 (obowiązująca, największa prędkość dozwolona)",
-        "- w odległości drogi hamowania wskaźnik W8 ( zmniejszyć prędkość jazdy)",
+        "- w odległości drogi hamowania wskaźnik W8 (zmniejszyć prędkość jazdy)",
         "- w odległości drogi hamowania sygnał DO"
       ],
       "correct": 1,
@@ -2203,7 +2204,7 @@
     },
     {
       "id": "q167",
-      "question": "Czerwona migająca  kontrolka „jazda” na pulpicie SOP-2W oznacza",
+      "question": "Czerwona migająca kontrolka „jazda” na pulpicie SOP-2W oznacza",
       "content": [
         "załączony hamulec służbowy od ATP",
         "tryb nieaktywny",
@@ -2216,7 +2217,7 @@
     },
     {
       "id": "q168",
-      "question": "Czerwona kontrolka „jazda” na panelu  SOP świecąca światłem ciągłym oznacza",
+      "question": "Czerwona kontrolka „jazda” na panelu SOP świecąca światłem ciągłym oznacza",
       "content": [
         "załączenie hamulca awaryjnego przez system",
         "tryb nieaktywny",
@@ -2308,11 +2309,11 @@
     },
     {
       "id": "q175",
-      "question": "Przełącznik „bocznikowanie hamulca awaryjnego”  w pociągu METROPOLIS bocznikuje między innymi",
+      "question": "Przełącznik „bocznikowanie hamulca awaryjnego” w pociągu METROPOLIS bocznikuje między innymi",
       "content": [
         "załączony grzybek w kabinie aktywnej i nieaktywnej",
         "załączony grzybek tylko w kabinie aktywnej",
-        "załączony  grzybek w kabinie nieaktywnej"
+        "załączony grzybek w kabinie nieaktywnej"
       ],
       "correct": 0,
       "category": [
@@ -2338,7 +2339,7 @@
       "content": [
         "w pociągu INSPIRO po zadziałaniu autostopu w kabinie nieaktywnej, załączy się hamulec awaryjny od ATP",
         "w pociągu INSPIRO po zadziałaniu autostopu w kabinie nieaktywnej, należy po zatrzymaniu zbocznikować przełącznikiem anulacji AUTOSTOP",
-        "w kabinie nieaktywnej w pociągu INSPIRO , autostop nie zadziała"
+        "w kabinie nieaktywnej w pociągu INSPIRO, autostop nie zadziała"
       ],
       "correct": 2,
       "category": [
@@ -2360,7 +2361,7 @@
     },
     {
       "id": "q179",
-      "question": "Jakim napięciem  jest zasilone oświetlenie przestrzeni pasażerskiej w pociągu INSPIRO",
+      "question": "Jakim napięciem jest zasilone oświetlenie przestrzeni pasażerskiej w pociągu INSPIRO",
       "content": [
         "110 V DC",
         "110 V AC",
@@ -2456,10 +2457,10 @@
     },
     {
       "id": "q186",
-      "question": "Załączenie hamowania służbowego od ATP po najechaniu na odcinek ze zmniejszoną prędkością , w momencie , kiedy  nastawnik jest w pozycji jazda, spowoduje",
+      "question": "Załączenie hamowania służbowego od ATP po najechaniu na odcinek ze zmniejszoną prędkością, w momencie, kiedy nastawnik jest w pozycji jazda, spowoduje",
       "content": [
         "wyhamowanie pociągu do zatrzymania",
-        "pod hamowanie  pociągu do ograniczonej prędkości",
+        "pod hamowanie pociągu do ograniczonej prędkości",
         "system załączy hamowanie awaryjne po pięciu sekundach"
       ],
       "correct": 0,
@@ -2510,7 +2511,7 @@
     },
     {
       "id": "q190",
-      "question": "Czy podczas jazdy w trybie TA można przełączyć wybierak w tryb TR ?",
+      "question": "Czy podczas jazdy w trybie TA można przełączyć wybierak w tryb TR?",
       "content": [
         "nie można",
         "można",
@@ -2536,7 +2537,7 @@
     },
     {
       "id": "q192",
-      "question": "Jak wygląda procedura wyluzowania składu po zadziałaniu hamulca awaryjnego od czuwaka w pociągu INSPIRO ?",
+      "question": "Jak wygląda procedura wyluzowania składu po zadziałaniu hamulca awaryjnego od czuwaka w pociągu INSPIRO?",
       "content": [
         "przez naciśnięcie przycisku luzowania hamulca awaryjnego na pulpicie w kabinie maszynisty",
         "przez zbocznikowanie hamulca awaryjnego",
@@ -2685,7 +2686,7 @@
       "content": [
         "na wyświetlaczu WSR",
         "na wyświetlaczu „T”",
-        "na wyświetlaczu  „VR”"
+        "na wyświetlaczu „VR”"
       ],
       "correct": 0,
       "category": [
@@ -2703,7 +2704,8 @@
       "correct": 1,
       "category": [
         "sygnalizacja"
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "q205",
@@ -2737,7 +2739,7 @@
       "content": [
         "gotowość pociągu do odjazdu",
         "nie są spełnione warunki do odjazdu",
-        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy "
+        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy"
       ],
       "correct": 0,
       "category": [
@@ -2746,9 +2748,9 @@
     },
     {
       "id": "q208",
-      "question": "Co oznacza szybko migająca lampka „autostart” w trybie  TA?",
+      "question": "Co oznacza szybko migająca lampka „autostart” w trybie TA?",
       "content": [
-        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy ",
+        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy",
         "maszynista może zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka)",
         "nie są spełnione warunki do odjazdu"
       ],
@@ -2875,7 +2877,7 @@
         "Drzwi są otwarte awaryjnie po prawej stronie"
       ],
       "correct": 0,
-      "image": "./images/drzwi.png",
+      "image": "./images/ikony-hmi-ddu/Obraz87.png",
       "category": [
         "inspiro"
       ]
@@ -2889,7 +2891,7 @@
         "Aktywne polecenie 'Napęd' z ATO"
       ],
       "correct": 2,
-      "image": "./images/naped.png",
+      "image": "./images/ikony-hmi-ddu/Obraz92.png",
       "category": [
         "inspiro"
       ]
@@ -4317,11 +4319,11 @@
     },
     {
       "id": "q325",
-      "question": "Co oznacza wolno migająca lampka  „autostart” w trybie TA?",
+      "question": "Co oznacza wolno migająca lampka „autostart” w trybie TA?",
       "content": [
         "gotowość pociągu do odjazdu",
         "nie są spełnione warunki do odjazdu",
-        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy "
+        "należy zwolnić przycisk „odjazd”(przycisk znajdujący się na dźwigni czuwaka) podczas jazdy"
       ],
       "correct": 0,
       "category": [
@@ -4330,7 +4332,7 @@
     },
     {
       "id": "q326",
-      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych  E m, F m  i G m  istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
+      "question": "Na sygnalizatorach występujących na STP Kabaty oznaczonych E m, F m i G m istnieje możliwość wyświetlenia następujących sygnałów świetlnych:",
       "content": [
         "- białe i niebieskie",
         "- białe i czerwone",
@@ -4343,10 +4345,10 @@
     },
     {
       "id": "q327",
-      "question": "Pominięcie semafora Km na 'stój' ,(umieszczonego na STP) podczas wjazdu do tunelu , możliwe   jest na",
+      "question": "Pominięcie semafora Km na 'stój',(umieszczonego na STP) podczas wjazdu do tunelu, możliwe jest na",
       "content": [
         "polecenie dyżurnego ruchu STP",
-        "rozkaz szczególny „S” , wydany przez dyżurnego ruchu STP",
+        "rozkaz szczególny „S”, wydany przez dyżurnego ruchu STP",
         "żadna z odpowiedzi nie jest prawidłowa"
       ],
       "correct": 1,
