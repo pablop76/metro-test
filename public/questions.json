@@ -949,7 +949,7 @@
     },
     {
       "id": "q072",
-      "question": "W przypadku samoczynnego otwierania i zamykania drzwi (rytmiczne błyski lampek sygnalizacji drzwiowej ) należy",
+      "question": "W przypadku samoczynnego otwierania i zamykania drzwi (rytmiczne błyski lampek sygnalizacji drzwiowej) należy",
       "content": [
         "- trzymać cały czas wciśnięty przycisk rezerwowego zamykania drzwi",
         "- dojechać do najbliższej stacji i otworzyć drzwi",
@@ -957,7 +957,8 @@
       ],
       "correct": 2,
       "category": [
-        "instrukcja"
+        "instrukcja",
+        "81"
       ]
     },
     {
@@ -4610,6 +4611,123 @@
       ],
       "correct": 2,
       "image": "./images/ikony-hmi-ddu/doorgreygline.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Drzwi są otwarte przez ATO po lewej stronie",
+        "Drzwi są otwarte przez ATO po prawej stronie",
+        "Drzwi są otwarte przez ATO/ATP po obu stronach"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-34-55.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Awaria ATO lub przerwanie komunikacji z ATO",
+        "Aktywne polecenie „Wybieg\" z ATO",
+        "Awaria ATP lub przerwanie komunikacji z ATP"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-44-49.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Aktywne polecenie „Hamulec służbowy\" z ATO",
+        "Aktywne polecenie „Wybieg\" z ATO",
+        "Aktywne polecenie „Hamulec awaryjny\" z ATP"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-44-29.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Brak interwencji ze strony ATO",
+        "Aktywne polecenie „Wybieg\" z ATO",
+        "Aktywne polecenie „Napęd\" z ATO"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-44-33.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Brak interwencji ze strony ATO",
+        "Aktywne polecenie „Wybieg\" z ATO",
+        "Aktywne polecenie „Napęd\" z ATO"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-44-58.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Aktywne polecenie „Hamulec służbowy\" z ATO",
+        "Aktywne polecenie „Wybieg\" z ATO",
+        "Aktywne polecenie „Napęd\" z ATO"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-44-38.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Drzwi są otwarte przez ATO po lewej stronie",
+        "Drzwi są otwarte przez ATO po prawej stronie",
+        "Drzwi są otwarte przez ATO/ATP po obu stronach"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-35-04.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Drzwi nie są otwarte przez ATO/ATP",
+        "Drzwi są otwarte przez ATO po prawej stronie",
+        "Drzwi są otwarte przez ATO/ATP po obu stronach"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-35-11.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Drzwi są otwarte przez ATO/ATP po obu stronach",
+        "Drzwi są otwarte przez ATO po lewej stronie",
+        "Drzwi nie są otwarte przez ATO/ATP"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-34-53.png",
       "category": [
         "piktogramy"
       ]
