@@ -4571,6 +4571,45 @@
       "category": [
         "instrukcja"
       ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół drzwi jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z DCU",
+        "Ostrzeżenie. Przynajmniej: jeden zespół drzwi z ostrzeżeniem lub jedne drzwi są odizolowane lub jedne drzwi są otwarte awaryjnie lub wykryto blokadę jednych drzwi",
+        "Normalny stan drzwi"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/doorredgline.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół drzwi jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z DCU",
+        "Ostrzeżenie. Przynajmniej: jeden zespół drzwi z ostrzeżeniem lub jedne drzwi są odizolowane lub jedne drzwi są otwarte awaryjnie lub wykryto blokadę jednych drzwi",
+        "Normalny stan drzwi"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/dooryelgline.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół drzwi jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z DCU",
+        "Ostrzeżenie. Przynajmniej: jeden zespół drzwi z ostrzeżeniem lub jedne drzwi są odizolowane lub jedne drzwi są otwarte awaryjnie lub wykryto blokadę jednych drzwi",
+        "Normalny stan drzwi"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/doorgreygline.png",
+      "category": [
+        "piktogramy"
+      ]
     }
   ]
 }
