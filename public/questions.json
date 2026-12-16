@@ -18,7 +18,7 @@
       "question": "Do czego służy 'Przełącznik trybów pracy PRP' w pociągu INSPIRO I VARSOVIA?",
       "content": [
         "przełącznik ten służy do wyboru określonych trybów pracy systemu SOP,",
-        "jest to przełącznik, który słuzy do wyłączania trybu awaryjnego,",
+        "jest to przełącznik, który służy do wyłączania trybu awaryjnego,",
         "jest to przełącznik uruchamiający jazdę pociągu do tyłu."
       ],
       "correct": 0,
@@ -429,7 +429,7 @@
     },
     {
       "id": "q033",
-      "question": "Po wystąpieniu błedu krytycznego układu ATP jazda z aktywnymi urządzeniami aop",
+      "question": "Po wystąpieniu błędu krytycznego układu ATP jazda z aktywnymi urządzeniami aop",
       "content": [
         "jazda możliwa tylko na linii metra M1",
         "jazda możliwa tylko w trybie TR",
@@ -527,7 +527,7 @@
       "question": "Anulowanie hamulca trzymającego na pociągu typu METROPOLIS nastąpi po",
       "content": [
         "odcięciu kurka B22 na 6 wagonach",
-        "przesunięciu dźwigni nastawnikana 'jazdę'",
+        "przesunięciu dźwigni nastawnika na 'jazdę'",
         "naciśnięciu przycisku 'luzowanie hamulca postojowego'"
       ],
       "correct": 1,
@@ -1663,7 +1663,7 @@
     },
     {
       "id": "q126",
-      "question": "Jeżeli w pociągu INSPIRO jadącym z prędkością 60km/h zostanie użyta dżwignia awaryjnego otwierania drzwi to",
+      "question": "Jeżeli w pociągu INSPIRO jadącym z prędkością 60km/h zostanie użyta dźwignia awaryjnego otwierania drzwi to",
       "content": [
         "drzwi otworzą się automatycznie",
         "w pociągu załączy się hamowanie awaryjne",
@@ -1676,7 +1676,7 @@
     },
     {
       "id": "q127",
-      "question": "W celu sprawdzenia stanu hamulców w pociągu METROPOLIS należy przełaczyc COMET na",
+      "question": "W celu sprawdzenia stanu hamulców w pociągu METROPOLIS należy przełączyć COMET na",
       "content": [
         "ekran 4",
         "ekran 5.2",
@@ -2832,7 +2832,7 @@
       "content": [
         "Usterka typu C, nie ma poważnych konsekwencji w zakresie działania pojazdu, można jeździć do zakończenia dnia roboczego",
         "Usterka typu C. Pasażerowie muszą opuścić pociąg na stacji końcowej. Skład należy zresetować",
-        "Usterka nie ma poważnych konsekwencji w zakresie działania pojazdu (np. brak funkcji służących komfortowi jazdy, jak komunikat o następnej stacji). Pojazd należy naprawić po zakończeniu zmianu lub na pod koniec dnia roboczego"
+        "Usterka nie ma poważnych konsekwencji w zakresie działania pojazdu (np. brak funkcji służących komfortowi jazdy, jak komunikat o następnej stacji). Pojazd należy naprawić po zakończeniu zmiany lub na pod koniec dnia roboczego"
       ],
       "correct": 2,
       "image": "./images/ikony-hmi-ddu/usterka-C.png",
@@ -2846,7 +2846,7 @@
       "content": [
         "Pojazd może kontynuować jazdę z pasażerami bez żadnych ograniczeń. Usterka powinna być usunięta podczas najbliższego poziomu utrzymania",
         "Pojazd może kontynuować jazdę z pasażerami bez żadnych ograniczeń. Usterka powinna być usunięta podczas najbliższego zjazdu na STP",
-        "Usterka nie ma poważnych konsekwencji w zakresie działania pojazdu (np. brak funkcji służących komfortowi jazdy, jak komunikat o następnej stacji). Pojazd należy naprawić po zakończeniu zmianu lub na pod koniec dnia roboczego"
+        "Usterka nie ma poważnych konsekwencji w zakresie działania pojazdu (np. brak funkcji służących komfortowi jazdy, jak komunikat o następnej stacji). Pojazd należy naprawić po zakończeniu zmiany lub na pod koniec dnia roboczego"
       ],
       "correct": 0,
       "image": "./images/ikony-hmi-ddu/info-D.png",
@@ -2984,7 +2984,7 @@
       "id": "q225",
       "question": "Opisz symbole",
       "content": [
-        "Bład transmisji danych pomiędzy torem a pociągiem",
+        "Błąd transmisji danych pomiędzy torem a pociągiem",
         "Całkowity brak transmisji danych pomiędzy torem a pociągiem",
         "Błąd adresowania transmisji danych pomiędzy torem a pociągiem"
       ],
@@ -2998,7 +2998,7 @@
       "id": "q226",
       "question": "Opisz symbole",
       "content": [
-        "Bład transmisji danych pomiędzy torem a pociągiem",
+        "Błąd transmisji danych pomiędzy torem a pociągiem",
         "Całkowity brak transmisji danych pomiędzy torem a pociągiem",
         "Błąd adresowania transmisji danych pomiędzy torem a pociągiem"
       ],
@@ -3012,7 +3012,7 @@
       "id": "q227",
       "question": "Opisz symbole",
       "content": [
-        "Bład transmisji danych pomiędzy torem a pociągiem, ale nie przejechano jeszcze 25m",
+        "Błąd transmisji danych pomiędzy torem a pociągiem, ale nie przejechano jeszcze 25m",
         "Całkowity brak transmisji danych pomiędzy torem a pociągiem",
         "Błąd adresowania transmisji danych pomiędzy torem a pociągiem"
       ],
@@ -3096,7 +3096,7 @@
       "id": "q233",
       "question": "Nadawany przez sygnalistę sygnał ręczny oznacza",
       "content": [
-        "Nakazuje zmniejszyć prędkość taboru menewrującego",
+        "Nakazuje zmniejszyć prędkość taboru manewrującego",
         "Należy docisnąć manewrujący tabor w celu sprzęgnięcia lub rozsprzęgnięcia",
         "miejsce, do którego należy dojechać manewrującym taborem"
       ],
@@ -3125,7 +3125,7 @@
       "question": "Sygnał podawany na sygnalizatorze przedstawionym na rysunku",
       "content": [
         "manewrujący tabor może przejechać poza semafor wskazujące sygnał S1 'stój' którego oznaczenie zawiera mała literę 'm' jeżeli pozwolenie na minięcie sygnału S1 'Stój' zostanie przekazane przez pracownika obsługującego ten semafor za pomocą sygnału Rm1 'Do mnie' lub Rm2 'Ode mnie' albo przez radiotelefon",
-        "sygnał S1 'Stój' można pominąc na ustne polecenie Dyżurnego Ruchu STP tylko przy czynnych urządzebniach aop w pociągu",
+        "sygnał S1 'Stój' można pominąć na ustne polecenie Dyżurnego Ruchu STP tylko przy czynnych urządzeniach aop w pociągu",
         "sygnał S1 'Stój' nie dotyczy przejazdu pociągu z elektrowozowni do tunelu"
       ],
       "correct": 0,
@@ -3138,7 +3138,7 @@
       "id": "q236",
       "question": "Wyświetlony piktogram (pomarańczowy) na monitorze HMI pociągu INSPIRO (wyświetlacz WSR) oznacza",
       "content": [
-        "prędkość kontrolowana przez SOP3 w pętli jest równa 0km/h (tylko przed segmentem czrwonym)",
+        "prędkość kontrolowana przez SOP3 w pętli jest równa 0km/h (tylko przed segmentem czerwonym)",
         "brak akceptacji sygnałów przez część pojazdową SOP3",
         "oznacza, że na danym odcinku aop prędkość kontrolowana przez system wynosi 35km/h"
       ],
@@ -3152,7 +3152,7 @@
       "id": "q237",
       "question": "Wyświetlony piktogram (czerwony) na monitorze HMI pociągu INSPIRO (wyświetlacz WSR) oznacza",
       "content": [
-        "ocinek zajęty przez poprzedząjący pociąg lub osłonięty przez semafor zabraniający jazdy (następne pola napewno również są wyświetlane na czerwono)",
+        "odcinek zajęty przez poprzedzający pociąg lub osłonięty przez semafor zabraniający jazdy (następne pola napewno również są wyświetlane na czerwono)",
         "tylko odcinki za semaforem wskazujący Sygnał S1 'Stój'",
         "całkowity brak transmisji sygnałów aop"
       ],
@@ -3206,7 +3206,7 @@
     },
     {
       "id": "q241",
-      "question": "Czym skutkuje nie nacisnięcie przycisku P-20 w pociągu INSPIRO po przełaczeniu w tryb TB?",
+      "question": "Czym skutkuje nie naciśnięcie przycisku P-20 w pociągu INSPIRO po przełączeniu w tryb TB?",
       "content": [
         "po 10 sekundach załączy się hamowanie awaryjne od ATO",
         "po 5 sekundach załączy się hamowanie awaryjne od ATP",
@@ -3251,7 +3251,7 @@
       "content": [
         "ustawia się w tunelu ale dotyczy tylko maszynistów pojazdów pomocniczych",
         "ustawia się w tunelu w miejscu gdzie została przekroczona skrajnia budowli",
-        "ustawia się w tunelu, informuje maszynistę, że za wskaxnikiem w odległości drogi hamowania znajduje się sygnalizator przytorowy"
+        "ustawia się w tunelu, informuje maszynistę, że za wskaźnikiem w odległości drogi hamowania znajduje się sygnalizator przytorowy"
       ],
       "correct": 2,
       "image": "./images/wm-18.png",
@@ -3278,7 +3278,7 @@
       "question": "Wyświetlony piktogram na monitorze HMI pociągu INSPIRO (wyświetlacz wsr) oznacza",
       "content": [
         "oznacza, że najbliższy w kierunku jazdy sygnalizator przytorowy wskazuje Sygnał S2 'wolna droga'",
-        "prędkośc dozwolona przez SOP-3 w pętli jest większa od 0 km/h",
+        "prędkość dozwolona przez SOP-3 w pętli jest większa od 0 km/h",
         "prędkość dozwolona przez SOP-3 w pętli wynosi 90 km/h"
       ],
       "correct": 1,
@@ -3388,7 +3388,7 @@
       "id": "q254",
       "question": "Po załączeniu hamowania awaryjnego przez układ ATP (SOP-3) w pociągu INSPIRO należy",
       "content": [
-        "przestawić przełacznik PRP w tryb TN, ponownie w tryb TR i wykonać test urządzeń SOP",
+        "przestawić przełącznik PRP w tryb TN, ponownie w tryb TR i wykonać test urządzeń SOP",
         "ustawić nastawnik jazdy w położeniu hamowanie i nacisnąć przycisk 'luzowanie hamulca awaryjnego'",
         "ustawić nastawnik jazdy w położenie hamowanie nacisnąć przycisk P-20 i trzymać aż ikona hamowanie przestanie wskazywać stan hamulca awaryjnego ATP"
       ],
@@ -3485,8 +3485,8 @@
       "question": "Co oznacza wolno migająca na zielono kontrolka 'transmisja' w systemie SOP-2W?",
       "content": [
         "włączenie SOP w torach wyposażonych w pętle transmisyjne",
-        "właczenie SOP w torach niewyposażonych w pętle transmisyjne",
-        "błedy w czasie testu"
+        "włączenie SOP w torach niewyposażonych w pętle transmisyjne",
+        "błędy w czasie testu"
       ],
       "correct": 0,
       "category": [
@@ -3522,11 +3522,11 @@
     },
     {
       "id": "q264",
-      "question": "Czym skutkuje nie naciśnięcie przycisku P-20 w pociągu INSPIRO po przełaczeniu w tryb TB?",
+      "question": "Czym skutkuje nie naciśnięcie przycisku P-20 w pociągu INSPIRO po przełączeniu w tryb TB?",
       "content": [
         "Po upływie 5 sekund system załączy hamulec awaryjny",
         "wyświetlona pozostaje prędkość kontrolowana 0 km/h do momentu wciśnięcia przycisku P-20",
-        "wyświetlona pozostaje aktualna predkość kontrolowana na danym odcinku aop do momentu wciśnięcia przycisku P-20"
+        "wyświetlona pozostaje aktualna prędkość kontrolowana na danym odcinku aop do momentu wciśnięcia przycisku P-20"
       ],
       "correct": 0,
       "category": [
@@ -3576,9 +3576,9 @@
       "id": "q268",
       "question": "Stopień 'On' ('zero nieprzełamywalne') na linii M2 jest kodowany",
       "content": [
-        "między innymi za semaforem wskazującum sygnał 'Stój' i na końcach torów odstawczych",
-        "przed każdym semaforem podajacym sygnał 'Stój'",
-        "zawsze tam gdzie występuje zajetość, można go przejechać w każdym trybie po wcisnięciu P-20"
+        "między innymi za semaforem wskazującym sygnał 'Stój' i na końcach torów odstawczych",
+        "przed każdym semaforem podającym sygnał 'Stój'",
+        "zawsze tam gdzie występuje zajętość, można go przejechać w każdym trybie po wciśnięciu P-20"
       ],
       "correct": 0,
       "category": [
@@ -3613,7 +3613,7 @@
     },
     {
       "id": "q271",
-      "question": "Z jaką predkością odbywa się 'jazda na widoczność'",
+      "question": "Z jaką prędkością odbywa się 'jazda na widoczność'",
       "content": [
         "do 20 km/h umożliwiającą zatrzymanie pojazdu przed przeszkodą",
         "do 60 km/h przy włączonym oświetleniu tunelu",
@@ -3652,7 +3652,7 @@
     },
     {
       "id": "q274",
-      "question": "W jakiej odległości w tunelach szlakowych umieszczono przewodowe telefony tunelowe umożliwiające bezpośrednią łaczność z Dyspozytorem?",
+      "question": "W jakiej odległości w tunelach szlakowych umieszczono przewodowe telefony tunelowe umożliwiające bezpośrednią łączność z Dyspozytorem?",
       "content": [
         "około 150m",
         "około 50m",
@@ -3667,7 +3667,7 @@
       "id": "q275",
       "question": "Po otrzymaniu przez maszynistę informacji o bagażu pozostawionym w wagonie, bez opieki właściciela maszynista powinien",
       "content": [
-        "na najbliższej stacji nakazuje pasażerom opuścić pociąg i po otrzymaniu rozkazu szczególnego zjeżdża bez zatrzymania na stacjach w najbliższe tory odtawcze",
+        "na najbliższej stacji nakazuje pasażerom opuścić pociąg i po otrzymaniu rozkazu szczególnego zjeżdża bez zatrzymania na stacjach w najbliższe tory odstawcze",
         "na stacji zabezpiecza kabinę pociągu i udaje się do wagonu w celu sprawdzenia zawartości bagażu",
         "informuje Dyspozytora Ruchu o pozostawionym bagażu i po dojechaniu do stacji stosuje się do jego poleceń"
       ],
@@ -3682,7 +3682,7 @@
       "content": [
         "podczas pierwszego przejazdu w obu kierunkach do 20 km/h",
         "do 60 km/h w czasie opadów atmosferycznych",
-        "do 40 km/h przy jaddach z wyłączonymi urządzeniami aop"
+        "do 40 km/h przy jazdach z wyłączonymi urządzeniami aop"
       ],
       "correct": 0,
       "category": [
@@ -3694,7 +3694,7 @@
       "question": "W przypadku wystąpienia błędu krytycznego ATO należy",
       "content": [
         "kontynuować jazdę z pasażerami z wyłączonym SOP3 na podstawie wskazań semaforów",
-        "zresetować na najbliższej stacji SOP3 ącznikiem automatycznym w szafie na przedziale pasażerskim",
+        "zresetować na najbliższej stacji SOP3 wyłącznikiem automatycznym w szafie na przedziale pasażerskim",
         "poinformować Dyspozytora Ruchu i kontynuować jazdę w trybie TR"
       ],
       "correct": 2,
@@ -3732,7 +3732,7 @@
       "id": "q280",
       "question": "Co powinno być między innymi zawarte w rozkazie szczególnym 'S' przy prowadzeniu ruchu dwukierunkowego",
       "content": [
-        "nazwa semafora, lub semaforów wskazujacych sygnał 'STÓJ' w drodze przebiegu i na jakiej podstawie nastąpi wyjazd z odcinka o ruchu dwukierunkowym na odcinek o ruchu jednokierunkowym",
+        "nazwa semafora, lub semaforów wskazujących sygnał 'STÓJ' w drodze przebiegu i na jakiej podstawie nastąpi wyjazd z odcinka o ruchu dwukierunkowym na odcinek o ruchu jednokierunkowym",
         "zawarta informacja, że tor jest zamknięty",
         "nie może występować taka organizacja ruchu w Metrze Warszawskim"
       ],
@@ -3745,7 +3745,7 @@
       "id": "q281",
       "question": "Czy pociąg pasażerski zatrzymany na szlaku może być cofany?",
       "content": [
-        "tak, tylko na polecenie osoby prowadzącej ruch w tym obszrze",
+        "tak, tylko na polecenie osoby prowadzącej ruch w tym obszarze",
         "nie może być cofany",
         "tylko w przypadku pożaru"
       ],
@@ -3759,7 +3759,7 @@
       "question": "Do jakiego okręgu nastawczego (której stacji) należą tory między I a II linia metra?",
       "content": [
         "stacji C-10 Rondo ONZ",
-        "stacji C-11 Świetkorzyska",
+        "stacji C-11 Świętokrzyska",
         "stacji A-13 Centrum"
       ],
       "correct": 0,
@@ -3769,10 +3769,10 @@
     },
     {
       "id": "q283",
-      "question": "Podczs przejazdu próbnego (pierwszy przejazd po przerwie w ruchu pasażerskim)",
+      "question": "Podczas przejazdu próbnego (pierwszy przejazd po przerwie w ruchu pasażerskim)",
       "content": [
         "pociągiem nie wolno przewozić pracowników metra",
-        "doszwolony jest przewóz pasażerów po uzyskaniu zgody Dyżurnego Metra",
+        "dozwolony jest przewóz pasażerów po uzyskaniu zgody Dyżurnego Metra",
         "dopuszcza się przewóz pracowników metra w celu dojazdu do kreślonych miejsc pracy"
       ],
       "correct": 2,
@@ -3785,7 +3785,7 @@
       "question": "Jaki kierunek zasadniczy obowiązuje na zamkniętym torze szlakowym?",
       "content": [
         "kierunek ruchu określony w rozkazie szczególnym '0'",
-        "kierunek ruchu własciwy",
+        "kierunek ruchu właściwy",
         "nie obowiązuje żaden kierunek"
       ],
       "correct": 2,
@@ -3821,7 +3821,7 @@
     },
     {
       "id": "q287",
-      "question": "Wyjazd z toru stacyjnego nieposiadającego semafora mozliwy jest na podstawie",
+      "question": "Wyjazd z toru stacyjnego nieposiadającego semafora możliwy jest na podstawie",
       "content": [
         "rozkazu szczególnego 'O'",
         "rozkazu szczególnego 'S'",
@@ -3838,7 +3838,7 @@
       "content": [
         "rano i wieczorem przy czasie następstwa powyżej 8 minut po upływie 20 minut",
         "w godzinach szczytu po upływie 3 minut",
-        "po 10 minutach lub po stwierdzeniu, że awarii nie można usunąc na linii"
+        "po 10 minutach lub po stwierdzeniu, że awarii nie można usunąć na linii"
       ],
       "correct": 2,
       "category": [
@@ -3847,7 +3847,7 @@
     },
     {
       "id": "q289",
-      "question": "W przypadku awarii urządzeń łaczności w pociągu",
+      "question": "W przypadku awarii urządzeń łączności w pociągu",
       "content": [
         "należy zgłosić awarię urządzeń po dojechaniu do stacji końcowej",
         "pociąg na najbliższej stacji należy wyposażyć w przenośne środki łączności",
@@ -3860,7 +3860,7 @@
     },
     {
       "id": "q290",
-      "question": "Po jakim czasie Dyspozytor Ruchu może uruchomić pociąg pogotowia kiedy inny skład zatrzymał się nieplanowo i nie można nawiązać z nim łączniści",
+      "question": "Po jakim czasie Dyspozytor Ruchu może uruchomić pociąg pogotowia kiedy inny skład zatrzymał się nieplanowo i nie można nawiązać z nim łączności",
       "content": [
         "rano i wieczorem przy czasie następstwa powyżej 7 minut, po upływie 10 minut",
         "w godzinach szczytu po upływie 4 minut",
@@ -3902,7 +3902,7 @@
       "id": "q293",
       "question": "jaki sygnał lub wskazanie semafora uznajemy za sygnał wątpliwy?",
       "content": [
-        "jeżeli obraz odebranego sygnału lub wskazanie sygnalizatora nie odpowiada ściśle ustalonej formie to taki sygnał lub wskazanie jest ssygnałem wątpliwym",
+        "jeżeli obraz odebranego sygnału lub wskazanie sygnalizatora nie odpowiada ściśle ustalonej formie to taki sygnał lub wskazanie jest sygnałem wątpliwym",
         "sygnałem wątpliwym jest brak wyświetlanego sygnału na semaforze - semafor ciemny",
         "sygnał S1 - stój podawany na semaforze przy prowadzeniu ruchu pociągów na podstawie wskazań systemu aop"
       ],
@@ -3941,9 +3941,9 @@
       "id": "q296",
       "question": "Podczas wyjazdu składu z torów odstawczych maszynista przestrzega",
       "content": [
-        "tylko wskazań na sygnalizatorz kabinowym przy czynnych urządzeniach aop",
+        "tylko wskazań na sygnalizatorze kabinowym przy czynnych urządzeniach aop",
         "tylko wskazań na sygnalizatorze przytorowym",
-        "poleceń zawartych w rozkazie 'S' przy braku mozliwości podania sygnału"
+        "poleceń zawartych w rozkazie 'S' przy braku możliwości podania sygnału"
       ],
       "correct": 2,
       "category": [
@@ -3991,7 +3991,7 @@
     },
     {
       "id": "q300",
-      "question": "Postępowanie w przypadku awarii systemu lokazlizacji peronu (SLP)",
+      "question": "Postępowanie w przypadku awarii systemu lokalizacji peronu (SLP)",
       "content": [
         "otworzyć drzwi za pomocą dźwigni awaryjnego otwierania i zjechać awaryjnie na STP",
         "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system wyłącznikiem i po dokończeniu obiegu wyjechać na STP",
@@ -4008,7 +4008,7 @@
       "content": [
         "jest zabroniony ze względu na umiejscowienie przełącznika warsztatowego",
         "dozwolony jest tylko w kierunku głowicy wschodniej",
-        "dozwolony jest tylko w kierunku gowicy zachodniej"
+        "dozwolony jest tylko w kierunku głowicy zachodniej"
       ],
       "correct": 2,
       "category": [
@@ -4125,9 +4125,9 @@
       "id": "q310",
       "question": "Jakie jest prawidłowe postępowanie w przypadku awarii systemu dostępu maszynisty do kabiny maszynisty?",
       "content": [
-        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyc system bezpiecznikiem i zjechać awaryjnie bez pasażerów na STP",
-        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyc system bezpiecznikiem i po dokończeniu obiegu wyjechać awaryjnie na STP",
-        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyc system bezpiecznikiem i kontynuować jazdę do zakończenia ruchu pasażerskiego"
+        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system bezpiecznikiem i zjechać awaryjnie bez pasażerów na STP",
+        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system bezpiecznikiem i po dokończeniu obiegu wyjechać awaryjnie na STP",
+        "zgłosić awarię Dyspozytorowi Ruchu, wyłączyć system bezpiecznikiem i kontynuować jazdę do zakończenia ruchu pasażerskiego"
       ],
       "correct": 2,
       "category": [
@@ -4177,9 +4177,9 @@
       "id": "q314",
       "question": "Hamowanie elektropneumatyczne zaworem 2",
       "content": [
-        "nie powoduje spadku ciśnienia w wprzewodzie hamulcowym (głównym)",
+        "nie powoduje spadku ciśnienia w przewodzie hamulcowym (głównym)",
         "powoduje spadek ciśnienia w przewodzie zasilającym",
-        "powoduje spadku ciśnienia w wprzewodzie hamulcowym (głównym)"
+        "powoduje spadku ciśnienia w przewodzie hamulcowym (głównym)"
       ],
       "correct": 0,
       "category": [
@@ -4244,8 +4244,8 @@
       "question": "Przełącznik trybów pracy PRP w pociągu",
       "content": [
         "jest to przełącznik, który służy do włączania trybu awaryjnego",
-        "jest to przełącznik umozliwiający jazdę pociągu do tyłu",
-        "przełacznik ten służy do wyboru określonych trybów pracy części pojadowej SOP3"
+        "jest to przełącznik umożliwiający jazdę pociągu do tyłu",
+        "przełącznik ten służy do wyboru określonych trybów pracy części pojazdowej SOP3"
       ],
       "correct": 2,
       "category": [
@@ -4280,9 +4280,9 @@
     },
     {
       "id": "q322",
-      "question": "Na pociągu iNSPIRO każdy odbierak prądu",
+      "question": "Na pociągu INSPIRO każdy odbierak prądu",
       "content": [
-        "posiada bezpiecznik zabezpiecząjący przed zwarciami występującymi pomiędzy włącznikiem szybkim a adbierakiem",
+        "posiada bezpiecznik zabezpieczający przed zwarciami występującymi pomiędzy włącznikiem szybkim a odbierakiem",
         "posiada wyłącznik samoczynny zabezpieczający przed zwarciami występującymi w obwodzie głównym",
         "posiada ogranicznik napięcia zabezpieczający przed przepięciami"
       ],
@@ -4374,7 +4374,7 @@
       "question": "Sygnał Z1wk oznacza (czarna pozioma linia na tle białej okrągłej tarczy)",
       "content": [
         "Wykolejnica na torze, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone tylko do wykolejnicy.",
-        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica sa dozwolone.",
+        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone.",
         "Wykolejnica na torze, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone tylko do rozjazdu za wykolejnicą."
       ],
       "correct": 0,
@@ -4388,7 +4388,7 @@
       "question": "Sygnał Z2wk oznacza (czarna pionowa linia na tle białej okrągłej tarczy)",
       "content": [
         "Wykolejnica na torze, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone tylko do wykolejnicy.",
-        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica sa dozwolone.",
+        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone.",
         "Wykolejnica na torze, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone tylko do rozjazdu za wykolejnicą."
       ],
       "correct": 1,
@@ -4402,7 +4402,7 @@
       "question": "Sygnał Z1 oznacza (czarna pozioma linia na tle białej okrągłej tarczy)",
       "content": [
         "Stój - koniec toru, stosowany jest wyłącznie na terenie otwartym, poza tunelem i stacjami metra",
-        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica sa dozwolone.",
+        "Wykolejnica zdjęta z toru, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone.",
         "Wykolejnica na torze, oznacza, że jazda i manewry po torze, na którym znajduje się wykolejnica są dozwolone tylko do rozjazdu za wykolejnicą."
       ],
       "correct": 0,
@@ -4413,10 +4413,10 @@
     },
     {
       "id": "q332",
-      "question": "Sygnał nadawany przez sygnalistę (zataczanie okręgów dostepnym przyborem sygnalizacyjnym)",
+      "question": "Sygnał nadawany przez sygnalistę (zataczanie okręgów dostępnym przyborem sygnalizacyjnym)",
       "content": [
         "Sygnał D2 Stój podaje się w przypadku nagłej konieczności zatrzymania pociągu lub jadącego taboru wobec zagrożenia bezpieczeństwa ruchu",
-        "Sygnał Rm3 Zwolnić oznacza, że należy zmiejszyć prędkość jazdy taboru manewrowego",
+        "Sygnał Rm3 Zwolnić oznacza, że należy zmniejszyć prędkość jazdy taboru manewrowego",
         "Sygnał Rm1 Do mnie oznacza, że należy jechać do dającego sygnał"
       ],
       "correct": 0,
@@ -4429,7 +4429,7 @@
       "id": "q333",
       "question": "Wskaźnik Wm5 Miejsce zatrzymania czoła pociągu",
       "content": [
-        "Oznacza miejsce, od którego należy rozpocząć hamowanie pociągo zatrzymującego się w peronie.",
+        "Oznacza miejsce, od którego należy rozpocząć hamowanie pociągu zatrzymującego się w peronie.",
         "Służy do oznaczania miejsca, do którego ma dojechać czoło pociągu zatrzymującego się w peronie.",
         "Służy do oznaczania miejsca, do którego ma dojechać czoło zatrzymującego się pociągu."
       ],
@@ -4443,7 +4443,7 @@
       "id": "q334",
       "question": "Pierwszy przejazd po torze prób powinien:",
       "content": [
-        "Odbywać się z predkością do 10 km/h w jednym kierunku",
+        "Odbywać się z prędkością do 10 km/h w jednym kierunku",
         "Odbywać się w obu kierunkach z prędkością do 20km/h",
         "Odbywać się w obu kierunkach z prędkością do 30km/h"
       ],
@@ -4471,7 +4471,7 @@
       "content": [
         "W celu realizacji potrzeb poszczególnych pionów eksploatacyjnych",
         "W celu naprawy bieżącej infrastruktury metra",
-        "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągow metra, a dyspozytor ruchu nie może wykorzystać urządzeń app do automatycznego doprowadzenia pociągu do najbliższej stacji"
+        "w sytuacji gdy prowadzący pociąg jest niezdatny do dalszej jazdy, a w kabinie nie ma drugiej osoby posiadającej uprawnienia do prowadzenia pociągów metra, a dyspozytor ruchu nie może wykorzystać urządzeń app do automatycznego doprowadzenia pociągu do najbliższej stacji"
       ],
       "correct": 2,
       "category": [
@@ -4495,7 +4495,7 @@
       "id": "q338",
       "question": "W przypadku braku sygnałów końca pociągu:",
       "content": [
-        "należy kontynować jazdę i po zakończeni  dnia roboczegozjechać na stp w celu naprawy",
+        "należy kontynuować jazdę i po zakończeni dnia roboczego zjechać na stp w celu naprawy",
         "pociąg należy wycofać z ruchu pasażerskiego na najbliższej stacji gdy prowadzący się o tym dowiedział/zobaczył",
         "pociąg należy wycofać z ruchu pasażerskiego po dojechaniu do stacji końcowej"
       ],
@@ -4524,8 +4524,8 @@
       "question": "Rozkaz szczególny 'S' jest wydawany gdy pociąg:",
       "content": [
         "Wykonuje pracę pociągu doświadczalnego",
-        "Powienien minać tarczę manewrową wskazującą sygnał 'STÓJ' lub sygnał wątpliwy",
-        "Powienien minać semafor wskazujący sygnał 'STÓJ' lub sygnał wątpliwy"
+        "Powinien minąć tarczę manewrową wskazującą sygnał 'STÓJ' lub sygnał wątpliwy",
+        "Powinien minąć semafor wskazujący sygnał 'STÓJ' lub sygnał wątpliwy"
       ],
       "correct": 2,
       "category": [
@@ -4551,8 +4551,8 @@
       "question": "W przypadku pozyskania informacji o próbie wtargnięcia lub wtargnięciu osoby nieuprawnionej do kabiny pociągu, gdy pociąg znajduje się w ruchu na szlaku należy:",
       "content": [
         "powiadomić dyspozytora ruchu o zdarzeniu i kontynuować jazdę do najbliższej stacji. Następnie sprawdzić kabinę i uzgodnić z dyspozytorem ruchu dalsze postępowanie",
-        "powiadomić maszynistę instruktora o zdarzeniui kontynuować jazdę do najbliższej stacji. Następnie sprawdzić kabinę i uzgodnić z instruktorem dalsze postępowanie",
-        "powiadomić przez rozgłoszenie osobę próbującą wtargnąc do kabiny lub osobę która jest w kabinie o powiadomieniu odpowiednich służb w celu przestraszenia i zniechęcenia przez niego podjetych czynności"
+        "powiadomić maszynistę instruktora o zdarzeniu i kontynuować jazdę do najbliższej stacji. Następnie sprawdzić kabinę i uzgodnić z instruktorem dalsze postępowanie",
+        "powiadomić przez rozgłoszenie osobę próbującą wtargnąć do kabiny lub osobę która jest w kabinie o powiadomieniu odpowiednich służb w celu przestraszenia i zniechęcenia przez niego podjętych czynności"
       ],
       "correct": 0,
       "category": [
