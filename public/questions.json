@@ -4616,6 +4616,7 @@
       ]
     },
     {
+      "id": "q347",
       "question": "Poniższy piktogram oznacza:",
       "content": [
         "Drzwi są otwarte przez ATO po lewej stronie",
@@ -4629,6 +4630,7 @@
       ]
     },
     {
+      "id": "q348",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Awaria ATO lub przerwanie komunikacji z ATO",
@@ -4642,6 +4644,7 @@
       ]
     },
     {
+      "id": "q349",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Aktywne polecenie „Hamulec służbowy\" z ATO",
@@ -4655,6 +4658,7 @@
       ]
     },
     {
+      "id": "q350",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Brak interwencji ze strony ATO",
@@ -4668,6 +4672,7 @@
       ]
     },
     {
+      "id": "q351",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Brak interwencji ze strony ATO",
@@ -4681,6 +4686,7 @@
       ]
     },
     {
+      "id": "q352",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Aktywne polecenie „Hamulec służbowy\" z ATO",
@@ -4694,6 +4700,7 @@
       ]
     },
     {
+      "id": "q353",
       "question": "Poniższy piktogram oznacza:",
       "content": [
         "Drzwi są otwarte przez ATO po lewej stronie",
@@ -4707,6 +4714,7 @@
       ]
     },
     {
+      "id": "q354",
       "question": "Poniższy piktogram oznacza:",
       "content": [
         "Drzwi nie są otwarte przez ATO/ATP",
@@ -4720,6 +4728,7 @@
       ]
     },
     {
+      "id": "q355",
       "question": "Poniższy piktogram oznacza:",
       "content": [
         "Drzwi są otwarte przez ATO/ATP po obu stronach",
