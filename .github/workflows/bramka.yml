@@ -71,7 +71,8 @@ jobs:
             stan=failure; opis="Poprawka nie spełnia zasad"; naglowek="❌ Bramka: popraw poniższe i wyślij zmiany na tę samą gałąź, sprawdzenie ruszy samo."
           fi
           gh api "repos/$REPO/statuses/$HEAD_SHA" -f state="$stan" -f context=bramka -f description="$opis" -f target_url="$RUN_URL" > /dev/null
-          { echo "$naglowek"; echo; cat wynik.md; echo; echo "Zasady: https://github.com/$REPO#poprawki-pytań"; } > komentarz.md
+          # Wzmianka o właścicielu repo, żeby GitHub powiadomił go o każdym sprawdzonym pull requeście
+          { echo "$naglowek"; echo; cat wynik.md; echo; echo "Zasady: https://github.com/$REPO#poprawki-pytań"; echo; echo "Do wiadomości: @${REPO%/*}"; } > komentarz.md
           gh pr comment "$PR" -R "$REPO" --body-file komentarz.md
 
       - name: Scalenie i wdrożenie
