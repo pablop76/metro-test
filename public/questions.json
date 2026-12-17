@@ -4675,7 +4675,7 @@
       "id": "q351",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
-        "Brak interwencji ze strony ATO",
+        "Brak interwencji ze strony ATO/ATP",
         "Aktywne polecenie „Wybieg\" z ATO",
         "Aktywne polecenie „Napęd\" z ATO"
       ],
@@ -4737,6 +4737,214 @@
       ],
       "correct": 0,
       "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-16-o-15-34-53.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Awaria ATP lub przerwanie komunikacji z ATP",
+        "Aktywne polecenie „Odcięcie trakcji\" z ATP",
+        "Awaria ATO lub przerwanie komunikacji z ATO"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-37-59.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Awaria ATP lub przerwanie komunikacji z ATP",
+        "Aktywne polecenie „Hamulec awaryjny\" z ATP",
+        "Aktywne polecenie „Hamulec służbowy\" z ATP"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-38-06.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
+      "content": [
+        "Aktywne polecenie „Odcięcie trakcji\" z ATP",
+        "Aktywne polecenie „Hamulec awaryjny\" z ATP",
+        "Aktywne polecenie „Hamulec służbowy\" z ATP"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-38-18.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
+      "content": [
+        "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
+        "Błąd adresowania transmisji danych pomiędzy torem i pociągiem",
+        "Błąd transmisji danych pomiędzy torem i pociągiem, ale nie przejechano jeszcze 25m."
+      ],
+      "correct": 0,
+      "image": "./images/sop/brak-transmisji.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
+      "content": [
+        "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
+        "Błąd adresowania transmisji danych pomiędzy torem i pociągiem",
+        "Błąd transmisji danych pomiędzy torem i pociągiem, ale nie przejechano jeszcze 25m."
+      ],
+      "correct": 1,
+      "image": "./images/sop/brak-adresowania.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
+      "content": [
+        "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
+        "Błąd adresowania transmisji danych pomiędzy torem i pociągiem",
+        "Błąd transmisji danych pomiędzy torem i pociągiem, ale nie przejechano jeszcze 25m."
+      ],
+      "correct": 2,
+      "image": "./images/sop/blad-transmisji.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z pola WSR oznacza:",
+      "content": [
+        "Ruch po tej pętli torowej jest zabroniony",
+        "Sytuacja, w której dozwolona wartość prędkości uzyskana z przyto-rowej strony systemu SOP jest niższa od wartości prędkości maksymalnej",
+        "Ta pętla torowa została już minięta lub jest ona niepoprawna."
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-48-50.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z pola WSR oznacza:",
+      "content": [
+        "Ruch po tej pętli torowej jest zabroniony",
+        "Sytuacja, w której dozwolona wartość prędkości uzyskana z przyto-rowej strony systemu SOP jest niższa od wartości prędkości maksymalnej",
+        "Ta pętla torowa została już minięta lub jest ona niepoprawna."
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-48-57.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z pola WSR oznacza:",
+      "content": [
+        "Ruch po tej pętli torowej jest zabroniony",
+        "Ruch po tej pętli torowej jest dozwolony",
+        "Ta pętla torowa została już minięta lub jest ona niepoprawna."
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-49-06.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram z pola WSR oznacza:",
+      "content": [
+        "Ruch po tej pętli torowej jest zabroniony",
+        "Ruch po tej pętli torowej jest dozwolony",
+        "Ta pętla torowa została już minięta lub jest ona niepoprawna."
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-49-16.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Awaria zasilania pomocniczego prądem AC/DC",
+        "Zasilanie pomocnicze prądem AC/DC jest wyłączone, z ostrzeżeniem",
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i wyłączone"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-00.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Awaria zasilania pomocniczego prądem AC/DC",
+        "Zasilanie pomocnicze prądem AC/DC jest włączone, z ostrzeżeniem",
+        "Zasilanie pomocnicze prądem AC/DC jest wyłączone, z ostrzeżeniem"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-15.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Awaria zasilania pomocniczego prądem AC/DC",
+        "Zasilanie pomocnicze prądem AC/DC jest włączone, z ostrzeżeniem",
+        "Zasilanie pomocnicze prądem AC/DC jest wyłączone, z ostrzeżeniem"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-21.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i włączone",
+        "Zasilanie pomocnicze prądem AC/DC jest włączone, z ostrzeżeniem",
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i wyłączone"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-27.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i włączone",
+        "Zasilanie pomocnicze prądem AC/DC jest włączone, z ostrzeżeniem",
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i wyłączone"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-33.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Aktywny „auto-test\" zasilania pomocniczego prądem AC/DC",
+        "Awaria zasilania pomocniczego prądem AC/DC",
+        "Zasilanie pomocnicze prądem AC/DC jest sprawne i wyłączone"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-09.png",
       "category": [
         "piktogramy"
       ]
