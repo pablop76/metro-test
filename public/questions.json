@@ -4742,6 +4742,7 @@
       ]
     },
     {
+      "id": "q356",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Awaria ATP lub przerwanie komunikacji z ATP",
@@ -4755,6 +4756,7 @@
       ]
     },
     {
+      "id": "q357",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Awaria ATP lub przerwanie komunikacji z ATP",
@@ -4768,6 +4770,7 @@
       ]
     },
     {
+      "id": "q358",
       "question": "Poniższy piktogram z podsumowania stanu ATO/ATP oznacza:",
       "content": [
         "Aktywne polecenie „Odcięcie trakcji\" z ATP",
@@ -4781,6 +4784,7 @@
       ]
     },
     {
+      "id": "q359",
       "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
       "content": [
         "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
@@ -4794,6 +4798,7 @@
       ]
     },
     {
+      "id": "q360",
       "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
       "content": [
         "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
@@ -4807,6 +4812,7 @@
       ]
     },
     {
+      "id": "q361",
       "question": "Poniższy piktogram z podsumowania stanu komunikacji z pętlą torową oznacza:",
       "content": [
         "Całkowity brak transmisji danych pomiędzy torem i pociągiem",
@@ -4820,6 +4826,7 @@
       ]
     },
     {
+      "id": "q362",
       "question": "Poniższy piktogram z pola WSR oznacza:",
       "content": [
         "Ruch po tej pętli torowej jest zabroniony",
@@ -4833,6 +4840,7 @@
       ]
     },
     {
+      "id": "q363",
       "question": "Poniższy piktogram z pola WSR oznacza:",
       "content": [
         "Ruch po tej pętli torowej jest zabroniony",
@@ -4846,6 +4854,7 @@
       ]
     },
     {
+      "id": "q364",
       "question": "Poniższy piktogram z pola WSR oznacza:",
       "content": [
         "Ruch po tej pętli torowej jest zabroniony",
@@ -4859,6 +4868,7 @@
       ]
     },
     {
+      "id": "q365",
       "question": "Poniższy piktogram z pola WSR oznacza:",
       "content": [
         "Ruch po tej pętli torowej jest zabroniony",
@@ -4872,6 +4882,7 @@
       ]
     },
     {
+      "id": "q366",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Awaria zasilania pomocniczego prądem AC/DC",
@@ -4885,6 +4896,7 @@
       ]
     },
     {
+      "id": "q367",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Awaria zasilania pomocniczego prądem AC/DC",
@@ -4898,6 +4910,7 @@
       ]
     },
     {
+      "id": "q368",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Awaria zasilania pomocniczego prądem AC/DC",
@@ -4911,6 +4924,7 @@
       ]
     },
     {
+      "id": "q369",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Zasilanie pomocnicze prądem AC/DC jest sprawne i włączone",
@@ -4924,6 +4938,7 @@
       ]
     },
     {
+      "id": "q370",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Zasilanie pomocnicze prądem AC/DC jest sprawne i włączone",
@@ -4937,6 +4952,7 @@
       ]
     },
     {
+      "id": "q371",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Aktywny „auto-test\" zasilania pomocniczego prądem AC/DC",
