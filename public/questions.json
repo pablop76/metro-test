@@ -4966,6 +4966,7 @@
       ]
     },
     {
+      "id": "q372",
       "question": "W ramach kontroli stanu technicznego pociągu ŚKODA przeprowadzanej na STP Kabaty maszynista powinien między innymi sprawdzić:",
       "content": [
         "działanie miernika napięcia.",
@@ -4978,6 +4979,7 @@
       ]
     },
     {
+      "id": "q373",
       "question": "Napięcie wytwarzane przez przetwornicę pomocniczą w pociągu ŠKODA to:",
       "content": [
         "3x400V AC i 110V AC.",
@@ -4990,6 +4992,7 @@
       ]
     },
     {
+      "id": "q374",
       "question": "Jakim napięciem zasilany jest układ sterowania wentylacji pasażerskiej w pociągu ŠKODA?",
       "content": [
         "110 V DC",
@@ -5002,6 +5005,7 @@
       ]
     },
     {
+      "id": "q375",
       "question": "Na których wagonach w pociągu ŠKODA znajdują się skrzynie akumulatorowe, przetwornice oraz sprężarki?",
       "content": [
         "na 1 i 6",
@@ -5014,6 +5018,7 @@
       ]
     },
     {
+      "id": "q376",
       "question": "Do zasilenia wysokim napięciem motorowego wagonu ŠKODA konieczny jest kontakt z szyną prądową:",
       "content": [
         "Wszystkich odbieraków wagonu",
@@ -5026,6 +5031,7 @@
       ]
     },
     {
+      "id": "q377",
       "question": "Autostop w pociągu ŠKODA jest aktywny",
       "content": [
         "tylko w wagonie czołowym (z aktywną kabiną),",
@@ -5038,6 +5044,7 @@
       ]
     },
     {
+      "id": "q378",
       "question": "Po przestawieniu kierunku jazdy do tyłu w pociągu ŠKODA światła tylne zapalą się z chwilą:",
       "content": [
         "od razu po przestawienia kierunku do tyłu.",
@@ -5050,6 +5057,7 @@
       ]
     },
     {
+      "id": "q379",
       "question": "W pociągu ŠKODA (podczas jazdy z nastawnika podstawowego), po aktywowaniu bocznika S520 (bocznikowanie hamulca awaryjnego) w szafie +15 za plecami maszynisty:",
       "content": [
         "brak jest hamowania awaryjnego od grzybka – jest tylko hamowanie służbowe.",
@@ -5062,6 +5070,7 @@
       ]
     },
     {
+      "id": "q380",
       "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
       "content": [
         "całkowity brak transmisji danych pomiędzy torem i pociągiem,",
@@ -5075,6 +5084,7 @@
       ]
     },
     {
+      "id": "q381",
       "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
       "content": [
         "klasyfikacja stanu pociągu – występują nieznaczne ograniczenia w działaniu pojazdu, można dojechać do stacji końcowej z pasażerami.",
@@ -5088,6 +5098,7 @@
       ]
     },
     {
+      "id": "q382",
       "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
       "content": [
         "komunikat diagnostyczny, niewpływający na bezpieczeństwo jazdy,",
@@ -5101,6 +5112,7 @@
       ]
     },
     {
+      "id": "q383",
       "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
       "content": [
         "wskazanie osiągnięcia stanu granicznego jednego z monitorowanych systemów, ale pojazd może kontynuować jazdę bez żadnych ograniczeń,",
@@ -5114,6 +5126,7 @@
       ]
     },
     {
+      "id": "q384",
       "question": "Wyświetlone na zewnątrz pociągu ŠKODA wskazania w okienku B42 odnoszą się do:",
       "content": [
         "hamulca postojowego.",
