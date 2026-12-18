@@ -736,14 +736,14 @@
     },
     {
       "id": "q056",
-      "question": "Świecąca się kontrolka po lewej stronie monitora DDU (zdjęcie) w pociągu ŚKODA oznacza",
+      "question": "Świecąca się kontrolka po lewej stronie monitora DDU w pociągu ŚKODA oznacza",
       "content": [
         "poprawną pracę systemu SLP",
         "usterkę SLP lub jego wyłączenie",
         "usterkę czujnika wykrywania peronu"
       ],
       "correct": 1,
-      "image": "./images/brak-slp.png",
+      "image": "./images/Zrzut-ekranu-2026-12-18-o-15-40-59.png",
       "category": [
         "skoda"
       ]
@@ -784,7 +784,7 @@
         "hamulca tylko służbowego"
       ],
       "correct": 0,
-      "image": "./images/hamulec-postojowy-skoda.png",
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-18-o-15-44-39.png",
       "category": [
         "skoda"
       ]
@@ -4963,6 +4963,167 @@
       "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-17-o-18-57-09.png",
       "category": [
         "piktogramy"
+      ]
+    },
+    {
+      "question": "W ramach kontroli stanu technicznego pociągu ŚKODA przeprowadzanej na STP Kabaty maszynista powinien między innymi sprawdzić:",
+      "content": [
+        "działanie miernika napięcia.",
+        "ustawienie trzpieni sterujących mechanizmem otwarcia drzwi z zewnątrz (powinien być ustawiony na „RESETUJ”),",
+        "działanie hamulca postojowego tylko z jednej kabiny"
+      ],
+      "correct": 1,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Napięcie wytwarzane przez przetwornicę pomocniczą w pociągu ŠKODA to:",
+      "content": [
+        "3x400V AC i 110V AC.",
+        "3x400V DC i 110V DC.",
+        "3x400V AC i 110V DC."
+      ],
+      "correct": 2,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Jakim napięciem zasilany jest układ sterowania wentylacji pasażerskiej w pociągu ŠKODA?",
+      "content": [
+        "110 V DC",
+        "750 V DC",
+        "3x400V AC"
+      ],
+      "correct": 0,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Na których wagonach w pociągu ŠKODA znajdują się skrzynie akumulatorowe, przetwornice oraz sprężarki?",
+      "content": [
+        "na 1 i 6",
+        "na 2 i 5",
+        "na 3 i 4"
+      ],
+      "correct": 2,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Do zasilenia wysokim napięciem motorowego wagonu ŠKODA konieczny jest kontakt z szyną prądową:",
+      "content": [
+        "Wszystkich odbieraków wagonu",
+        "co najmniej dwóch odbieraków na jednym wagonie,",
+        "co najmniej jednego odbieraka na jednym wagonie."
+      ],
+      "correct": 2,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Autostop w pociągu ŠKODA jest aktywny",
+      "content": [
+        "tylko w wagonie czołowym (z aktywną kabiną),",
+        "w obu wagonach czołowych,",
+        "tylko w wagonie z nieaktywną kabiną."
+      ],
+      "correct": 1,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Po przestawieniu kierunku jazdy do tyłu w pociągu ŠKODA światła tylne zapalą się z chwilą:",
+      "content": [
+        "od razu po przestawienia kierunku do tyłu.",
+        "po potwierdzeniu czarnego D na czerwonym tle.",
+        "z chwilą ruszenia pociągu."
+      ],
+      "correct": 1,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "W pociągu ŠKODA (podczas jazdy z nastawnika podstawowego), po aktywowaniu bocznika S520 (bocznikowanie hamulca awaryjnego) w szafie +15 za plecami maszynisty:",
+      "content": [
+        "brak jest hamowania awaryjnego od grzybka – jest tylko hamowanie służbowe.",
+        "brak jest hamowania awaryjnego od nastawnika – jest tylko hamowanie służbowe.",
+        "brak jest hamowania awaryjnego od grzybka i nastawnika – jest tylko hamowanie służbowe."
+      ],
+      "correct": 1,
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
+      "content": [
+        "całkowity brak transmisji danych pomiędzy torem i pociągiem,",
+        "błąd transmisji danych, ale nie przejechano jeszcze 25 m,",
+        "brak akceptacji sygnałów przez część pojazdową SOP3."
+      ],
+      "correct": 0,
+      "image": "./images/sop/brak-transmisji.png",
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
+      "content": [
+        "klasyfikacja stanu pociągu – występują nieznaczne ograniczenia w działaniu pojazdu, można dojechać do stacji końcowej z pasażerami.",
+        "klasyfikacja stanu pociągu – występuje ograniczenie w działaniu pojazdu, można dojechać tylko do najbliższej stacji i należy wysadzić pasażerów,",
+        "klasyfikacja stanu pociągu – występuje nieznaczne ograniczenie w działaniu pojazdu i można dojeździć z pasażerami do końca zmiany,"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/awaria-A.png",
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
+      "content": [
+        "komunikat diagnostyczny, niewpływający na bezpieczeństwo jazdy,",
+        "zablokowana jazda pojazdu, ikona sygnalizuje wyświetlenie komunikatu dotyczącego bezpieczeństwa,",
+        "wskazanie stanu lub sytuacji eksploatacyjnej."
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Obraz129.png",
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Wyświetlony na monitorze DDU piktogram w pociągu ŚKODA oznacza",
+      "content": [
+        "wskazanie osiągnięcia stanu granicznego jednego z monitorowanych systemów, ale pojazd może kontynuować jazdę bez żadnych ograniczeń,",
+        "wskazanie osiągnięcia stanu granicznego jednego z monitorowanych systemów i należy podjąć określone czynności w celu zapewnienia bezpieczeństwa pasażerów,",
+        "wskazanie stanu lub sytuacji eksploatacyjnej."
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-18-o-15-39-13.png",
+      "category": [
+        "skoda"
+      ]
+    },
+    {
+      "question": "Wyświetlone na zewnątrz pociągu ŠKODA wskazania w okienku B42 odnoszą się do:",
+      "content": [
+        "hamulca postojowego.",
+        "hamulca elektropneumatycznego (tj. trzymającego, służbowego, awaryjnego).",
+        "hamulca tylko służbowego"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-18-o-15-43-32.png",
+      "category": [
+        "skoda"
       ]
     }
   ]
