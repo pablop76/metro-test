@@ -5138,6 +5138,474 @@
       "category": [
         "skoda"
       ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
+        "Ostrzeżenie Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednego zespołu przetwornicy pomocniczej.",
+        "Normalny stan zasilania pomocniczego"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-29-09.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
+        "Ostrzeżenie Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednego zespołu przetwornicy pomocniczej.",
+        "Normalny stan zasilania pomocniczego"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-29-17.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
+      "content": [
+        "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
+        "Ostrzeżenie Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednego zespołu przetwornicy pomocniczej.",
+        "Normalny stan zasilania pomocniczego"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-29-23.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
+      "content": [
+        "Usterka wyłącznika szybkiego",
+        "Wyłącznik szybki jest włączony",
+        "Wyłącznik szybki jest wyłączony"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-33-08.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
+      "content": [
+        "Usterka wyłącznika szybkiego",
+        "Wyłącznik szybki jest włączony",
+        "Wyłącznik szybki jest wyłączony"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-33-13.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
+      "content": [
+        "Usterka wyłącznika szybkiego",
+        "Wyłącznik szybki jest włączony",
+        "Wyłącznik szybki jest wyłączony"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-33-18.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
+      "content": [
+        "Przełącznik warsztatowy jest uszkodzony",
+        "Przełącznik warsztatowy w pozycji nieznanej (jest to stan chwilowy podczas przełączania)",
+        "Przełącznik warsztatowy w pozycji \"Uziemienie\""
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-38-31.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
+      "content": [
+        "Przełącznik warsztatowy jest uszkodzony",
+        "Przełącznik warsztatowy w pozycji nieznanej (jest to stan chwilowy podczas przełączania)",
+        "Przełącznik warsztatowy w pozycji \"Uziemienie\""
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-38-50.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
+      "content": [
+        "Przełącznik warsztatowy w pozycji \"Warsztat\"",
+        "Przełącznik warsztatowy w pozycji \"Jazda\"",
+        "Przełącznik warsztatowy w pozycji \"Uziemienie\""
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-38-36.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
+      "content": [
+        "Przełącznik warsztatowy w pozycji \"Warsztat\"",
+        "Przełącznik warsztatowy w pozycji \"Jazda\"",
+        "Przełącznik warsztatowy w pozycji \"Uziemienie\""
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-38-46.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
+      "content": [
+        "Przełącznik warsztatowy w pozycji \"Warsztat\"",
+        "Przełącznik warsztatowy w pozycji \"Jazda\"",
+        "Przełącznik warsztatowy w pozycji \"Uziemienie\""
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-38-40.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka trakcji",
+        "Trakcja gotowa do pracy, z ostrzeżeniem",
+        "Trakcja jeszcze nie gotowa do pracy, z ostrzeżeniem"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-44-48.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka trakcji",
+        "Trakcja gotowa do pracy, z ostrzeżeniem",
+        "Trakcja jeszcze nie gotowa do pracy, z ostrzeżeniem"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-44-56.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka trakcji",
+        "Trakcja gotowa do pracy, z ostrzeżeniem",
+        "Trakcja jeszcze nie gotowa do pracy, z ostrzeżeniem"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-45-00.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Aktywny „autotest\" trakcji",
+        "Trakcja gotowa do pracy, brak usterek",
+        "Trakcja jeszcze nie gotowa do pracy, brak usterek"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-44-52.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Aktywny „autotest\" trakcji",
+        "Trakcja gotowa do pracy, brak usterek",
+        "Trakcja jeszcze nie gotowa do pracy, brak usterek"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-45-05.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Aktywny „autotest\" trakcji",
+        "Trakcja gotowa do pracy, brak usterek",
+        "Trakcja jeszcze nie gotowa do pracy, brak usterek"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-45-09.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
+        "Ostrzeżenie. Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednej trakcji.",
+        "Normalny stan trakcji"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-50-31.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
+        "Ostrzeżenie. Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednej trakcji.",
+        "Normalny stan trakcji"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-50-36.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
+      "content": [
+        "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
+        "Ostrzeżenie. Sygnalizowane jest ostrzeżenie dotyczące przynajmniej jednej trakcji.",
+        "Normalny stan trakcji"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-03-50-40.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Odcięcie hamulca EP lub hamulca postojowego",
+        "Usterka hamulca EP",
+        "Aktywny „autotest\" hamulca EP"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-38.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Odcięcie hamulca EP lub hamulca postojowego",
+        "Usterka hamulca EP",
+        "Aktywny „autotest\" hamulca EP"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-44.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Odcięcie hamulca EP lub hamulca postojowego",
+        "Usterka hamulca EP",
+        "Aktywny „autotest\" hamulca EP"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-47.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Hamulec postojowy jest załączony",
+        "Hamulec EP jest załączony, z ostrzeżeniem",
+        "Hamulec służbowy EP jest załączony"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-40.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Hamulec postojowy jest załączony",
+        "Hamulec EP jest załączony, z ostrzeżeniem",
+        "Hamulec służbowy EP jest załączony"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-57.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Hamulec EP jest zluzowany, z ostrzeżeniem",
+        "Hamulec EP jest załączony, z ostrzeżeniem",
+        "Hamulec służbowy EP jest załączony"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-51.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Hamulec EP jest zluzowany, z ostrzeżeniem",
+        "Hamulec EP jest załączony, z ostrzeżeniem",
+        "Hamulec służbowy EP jest zluzowany"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-01-54.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
+      "content": [
+        "Hamulec EP jest zluzowany, z ostrzeżeniem",
+        "Hamulec EP jest załączony, z ostrzeżeniem",
+        "Hamulec służbowy EP jest zluzowany"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-02-00.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
+      "content": [
+        "Usterka sprężarki powietrza",
+        "Sprężarka powietrza jest załączona, z ostrzeżeniem",
+        "Sprężarka powietrza jest wyłączona, z ostrzeżeniem"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-10-22.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
+      "content": [
+        "Usterka sprężarki powietrza",
+        "Sprężarka powietrza jest załączona, z ostrzeżeniem",
+        "Sprężarka powietrza jest wyłączona, z ostrzeżeniem"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-10-26.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
+      "content": [
+        "Usterka sprężarki powietrza",
+        "Sprężarka powietrza jest załączona, z ostrzeżeniem",
+        "Sprężarka powietrza jest wyłączona, z ostrzeżeniem"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-10-30.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
+      "content": [
+        "Usterka sprężarki powietrza",
+        "Sprężarka powietrza jest załączona, brak usterek",
+        "Sprężarka powietrza jest wyłączona, brak usterek"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-10-33.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
+      "content": [
+        "Usterka sprężarki powietrza",
+        "Sprężarka powietrza jest załączona, brak usterek",
+        "Sprężarka powietrza jest wyłączona, brak usterek"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-10-38.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
+      "content": [
+        "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
+        "Ostrzeżenie Przynajmniej jeden hamulec EP z ostrzeżeniem lub • jeden hamulec EP jest odcięty lub jeden hamulec postojowy jest odcięty lub jedna sprężarka z ostrzeżeniem lub • jedna sprężarka jest zablokowana przez kurek odcinający",
+        "Normalny stan hamulca"
+      ],
+      "correct": 0,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-15-11.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
+      "content": [
+        "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
+        "Ostrzeżenie Przynajmniej jeden hamulec EP z ostrzeżeniem lub • jeden hamulec EP jest odcięty lub jeden hamulec postojowy jest odcięty lub jedna sprężarka z ostrzeżeniem lub • jedna sprężarka jest zablokowana przez kurek odcinający",
+        "Normalny stan hamulca"
+      ],
+      "correct": 1,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-15-15.png",
+      "category": [
+        "piktogramy"
+      ]
+    },
+    {
+      "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
+      "content": [
+        "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
+        "Ostrzeżenie Przynajmniej jeden hamulec EP z ostrzeżeniem lub • jeden hamulec EP jest odcięty lub jeden hamulec postojowy jest odcięty lub jedna sprężarka z ostrzeżeniem lub • jedna sprężarka jest zablokowana przez kurek odcinający",
+        "Normalny stan hamulca"
+      ],
+      "correct": 2,
+      "image": "./images/ikony-hmi-ddu/Zrzut-ekranu-2026-12-21-o-04-15-20.png",
+      "category": [
+        "piktogramy"
+      ]
     }
   ]
 }
