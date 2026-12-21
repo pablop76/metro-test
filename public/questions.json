@@ -5140,6 +5140,7 @@
       ]
     },
     {
+      "id": "q385",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
@@ -5153,6 +5154,7 @@
       ]
     },
     {
+      "id": "q386",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
@@ -5166,6 +5168,7 @@
       ]
     },
     {
+      "id": "q387",
       "question": "Poniższy piktogram pokazujący stan systemu zasilania pomocniczego oznacza:",
       "content": [
         "Usterka Przynajmniej jeden zespół zasilania pomocniczego jest wadliwy lub nastapiło przerwanie komunikacji MVB CCU z przetwornicą pomocniczą.",
@@ -5179,6 +5182,7 @@
       ]
     },
     {
+      "id": "q388",
       "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
       "content": [
         "Usterka wyłącznika szybkiego",
@@ -5192,6 +5196,7 @@
       ]
     },
     {
+      "id": "q389",
       "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
       "content": [
         "Usterka wyłącznika szybkiego",
@@ -5205,6 +5210,7 @@
       ]
     },
     {
+      "id": "q390",
       "question": "Poniższy piktogram pokazujący stan wyłącznika szybkiego oznacza:",
       "content": [
         "Usterka wyłącznika szybkiego",
@@ -5218,6 +5224,7 @@
       ]
     },
     {
+      "id": "q391",
       "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
       "content": [
         "Przełącznik warsztatowy jest uszkodzony",
@@ -5231,6 +5238,7 @@
       ]
     },
     {
+      "id": "q392",
       "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
       "content": [
         "Przełącznik warsztatowy jest uszkodzony",
@@ -5244,6 +5252,7 @@
       ]
     },
     {
+      "id": "q393",
       "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
       "content": [
         "Przełącznik warsztatowy w pozycji \"Warsztat\"",
@@ -5257,6 +5266,7 @@
       ]
     },
     {
+      "id": "q394",
       "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
       "content": [
         "Przełącznik warsztatowy w pozycji \"Warsztat\"",
@@ -5270,6 +5280,7 @@
       ]
     },
     {
+      "id": "q395",
       "question": "Poniższy piktogram pokazujący stan przełącznika warsztatowego oznacza:",
       "content": [
         "Przełącznik warsztatowy w pozycji \"Warsztat\"",
@@ -5283,6 +5294,7 @@
       ]
     },
     {
+      "id": "q396",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka trakcji",
@@ -5296,6 +5308,7 @@
       ]
     },
     {
+      "id": "q397",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka trakcji",
@@ -5309,6 +5322,7 @@
       ]
     },
     {
+      "id": "q398",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka trakcji",
@@ -5322,6 +5336,7 @@
       ]
     },
     {
+      "id": "q399",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Aktywny „autotest\" trakcji",
@@ -5335,6 +5350,7 @@
       ]
     },
     {
+      "id": "q400",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Aktywny „autotest\" trakcji",
@@ -5348,6 +5364,7 @@
       ]
     },
     {
+      "id": "q401",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Aktywny „autotest\" trakcji",
@@ -5361,6 +5378,7 @@
       ]
     },
     {
+      "id": "q402",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
@@ -5374,6 +5392,7 @@
       ]
     },
     {
+      "id": "q403",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
@@ -5387,6 +5406,7 @@
       ]
     },
     {
+      "id": "q404",
       "question": "Poniższy piktogram pokazujący stan trakcji oznacza:",
       "content": [
         "Usterka. Przynajmniej jeden zespół trakcyjny jest wadliwy lub  jeden WS jest wadliwy lub nastąpiło przerwanie komunikacji MVB CCU z TCU",
@@ -5400,6 +5420,7 @@
       ]
     },
     {
+      "id": "q405",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Odcięcie hamulca EP lub hamulca postojowego",
@@ -5413,6 +5434,7 @@
       ]
     },
     {
+      "id": "q406",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Odcięcie hamulca EP lub hamulca postojowego",
@@ -5426,6 +5448,7 @@
       ]
     },
     {
+      "id": "q407",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Odcięcie hamulca EP lub hamulca postojowego",
@@ -5439,6 +5462,7 @@
       ]
     },
     {
+      "id": "q408",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Hamulec postojowy jest załączony",
@@ -5452,6 +5476,7 @@
       ]
     },
     {
+      "id": "q409",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Hamulec postojowy jest załączony",
@@ -5465,6 +5490,7 @@
       ]
     },
     {
+      "id": "q410",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Hamulec EP jest zluzowany, z ostrzeżeniem",
@@ -5478,6 +5504,7 @@
       ]
     },
     {
+      "id": "q411",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Hamulec EP jest zluzowany, z ostrzeżeniem",
@@ -5491,6 +5518,7 @@
       ]
     },
     {
+      "id": "q412",
       "question": "Poniższy piktogram pokazujący stan hamulca EP oznacza:",
       "content": [
         "Hamulec EP jest zluzowany, z ostrzeżeniem",
@@ -5504,6 +5532,7 @@
       ]
     },
     {
+      "id": "q413",
       "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
       "content": [
         "Usterka sprężarki powietrza",
@@ -5517,6 +5546,7 @@
       ]
     },
     {
+      "id": "q414",
       "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
       "content": [
         "Usterka sprężarki powietrza",
@@ -5530,6 +5560,7 @@
       ]
     },
     {
+      "id": "q415",
       "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
       "content": [
         "Usterka sprężarki powietrza",
@@ -5543,6 +5574,7 @@
       ]
     },
     {
+      "id": "q416",
       "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
       "content": [
         "Usterka sprężarki powietrza",
@@ -5556,6 +5588,7 @@
       ]
     },
     {
+      "id": "q417",
       "question": "Poniższy piktogram pokazujący stan sprężarki oznacza:",
       "content": [
         "Usterka sprężarki powietrza",
@@ -5569,6 +5602,7 @@
       ]
     },
     {
+      "id": "q418",
       "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
       "content": [
         "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
@@ -5582,6 +5616,7 @@
       ]
     },
     {
+      "id": "q419",
       "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
       "content": [
         "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
@@ -5595,6 +5630,7 @@
       ]
     },
     {
+      "id": "q420",
       "question": "Poniższy piktogram pokazujący podsumowanie stanu hamulca oznacza:",
       "content": [
         "Usterka. Przynajmniej • jeden hamulec EP jest uszkodzony lub jedna sprężarka powietrza jest uszkodzona lub nastąpiło przerwanie komunikacji MVB CCU z BCU",
