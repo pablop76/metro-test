@@ -13,7 +13,17 @@ export const CATEGORIES = {
   81: "Bonus - seria 81",
 };
 
-export const VISUAL_STYLES = ["default", "industrial", "retro"];
+// Krótsze etykiety na mapę, listy i wykresy
+export const SHORT_LABELS = {
+  ...CATEGORIES,
+  skoda: "Śkoda",
+  piktogramy: "Piktogramy HMI/DDU",
+  starred: "Trudne",
+  81: "Seria 81",
+};
+
+// Kategorie, z których liczona jest gotowość do egzaminu (bez SEPARATE_CATEGORIES)
+export const EXAM_CATEGORIES = ["sygnalizacja", "inspiro", "skoda", "metropolis", "sop", "instrukcja", "linia2"];
 
 export const PASS_THRESHOLD = 75;
 
@@ -23,7 +33,9 @@ export const STORAGE_KEYS = {
   starredQuestions: "starred-questions",
   sessionHistory: "session-history",
   questionStats: "question-stats",
-  pausedSession: "quiz-paused-session",
+  session: "quiz-session",
+  pausedSession: "quiz-paused-session", // format sprzed 12.2026, tylko odczyt
+  audio: "app-audio",
   schemaVersion: "quiz-schema-version",
   lektorPause: "lektor-pause-seconds",
 };
@@ -38,6 +50,3 @@ export const EXAM_SYGNALIZACJA_COUNT = 10;
 // trudnych pytań ani do wyniku „Egzamin” na mapie — pojawia się tylko po wybraniu jego kategorii
 export const SEPARATE_CATEGORIES = ["81", "piktogramy"];
 export const MIN_QUESTIONS_FOR_STATS = 20;
-
-// Ile milisekund czekamy po ostatnim znaku, zanim przefiltrujemy pulę pytań
-export const SEARCH_DEBOUNCE_MS = 250;

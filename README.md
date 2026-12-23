@@ -14,16 +14,18 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 | Tryb | Opis |
 |------|------|
 | **Standardowy** | Losowy zestaw pytań z wybranej kategorii (domyślnie 30) |
-| **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe, bez Serii 81 i Piktogramów), próg zaliczenia 75% + brak błędów z Sygnalizacji |
+| **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe, bez Serii 81 i Piktogramów), próg zaliczenia 75% + brak błędów z Sygnalizacji. Wynik dopiero na końcu; do tego czasu można wracać do pytań, zmieniać odpowiedzi i oznaczać je „do sprawdzenia” |
 | **Trudne pytania** | Automatycznie zbiera pytania na których popełniłeś 2 błędy z rzędu; znikają po 2 poprawnych odpowiedziach z rzędu |
-| **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną; brak popupów |
+| **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną |
+| **Lektor** | Czyta pytania i prawidłowe odpowiedzi z wybranego zakresu |
 
 ### Statystyki i postęp
 | Funkcja | Opis |
 |---------|------|
-| **Historia sesji** | Ostatnie 15 zakończonych testów z wykresem trendu (ikona zegara) |
-| **Mapa metra** | Wizualizacja opanowania kategorii jako stacje na mapie metra M1/M2 (ikona mapy) |
-| **Przed egzaminem** | Analiza gotowości: wskaźnik %, słabe kategorie, najtrudniejsze pytania, alert Sygnalizacji, trend |
+| **Historia sesji** | Ostatnie 15 zakończonych testów z wykresem trendu (zakładka Historia) |
+| **Mapa metra** | Wizualizacja opanowania kategorii jako stacje na mapie metra M1/M2 (zakładka Mapa) |
+| **Statystyki** | Gotowość do egzaminu, alert Sygnalizacji, trend i wynik każdej kategorii z przyciskiem „Ćwicz” |
+| **Powtórki** | Lista trudnych pytań (serie błędów + gwiazdki) i start powtórki |
 | **Reset statystyk** | Przycisk w historii sesji — kasuje historię i statystyki pytań (gwiazdki zostają) |
 
 ### Oznaczanie pytań
@@ -33,11 +35,11 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 
 ### UX
 - **Skróty klawiszowe**: `1` / `2` / `3` → wybór odpowiedzi, `Enter` → następne pytanie
-- **Animacja slide-in** między pytaniami
-- **Pauza i wznowienie** — postęp zapisywany automatycznie po każdym pytaniu
+- **Pauza i wznowienie** — postęp zapisywany automatycznie po każdej odpowiedzi
 - **Wyszukiwarka pytań** — filtrowanie puli po treści pytania
 - **Dźwięki** — opcjonalne efekty przy poprawnej/błędnej odpowiedzi
-- **Motywy** — dark/light + style wizualne (default / industrial / retro)
+- **Ustawienia** (przycisk w nagłówku) — motyw jasny/ciemny, styl (domyślny / industrial / retro), dźwięk, odświeżenie bazy
+- **Układ mobile-first** — dolny pasek nawigacji na telefonie, ekran pytania bez ustawień; kolory i odstępy to zmienne na początku `src/App.css`
 
 ---
 
@@ -116,7 +118,7 @@ Sesja trafia do historii tylko gdy:
 
 ## Stack
 
-React 18 + Vite 6, Tailwind 3, testy na Vitest.
+React 19 + Vite 6, Tailwind 3, testy na Vitest.
 
 ## Uruchomienie lokalne
 

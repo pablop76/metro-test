@@ -2,8 +2,12 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { assetUrl } from "../../utils/assetUrl";
 import { hasRecording, lektorTexts } from "../../utils/lektor";
 import { CATEGORIES, STORAGE_KEYS } from "../../constants";
+import Icon from "../icon/Icon";
+import QuestionImage from "../quiz/QuestionImage";
+import QuestionText from "../quiz/QuestionText";
+import Segmented from "../settings/Segmented";
 
-const PAUZY = [0, 3, 5, 10];
+const PAUZY = { 0: "0 s", 3: "3 s", 5: "5 s", 10: "10 s" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Lektor czyta pytanie, odlicza czas na zastanowienie i czyta poprawną odpowiedź,
@@ -97,61 +101,44 @@ const Lektor = ({ questions, allQuestions }) => {
     if (zyje()) setFaza(null);
   };
 
-  if (!manifest) return null;
+  if (!manifest) return <div className="card"><p>Wczytuję nagrania…</p></div>;
 
   const q = lista[idx];
   const gra = faza !== null;
 
   return (
-    <div className="flex justify-center px-4 pb-4">
-      <div className="glass-card w-full max-w-2xl p-6 text-center">
-        <p className="difficult-hint">
-          Lektor czyta pytanie, czeka na Twoją odpowiedź w myślach i czyta prawidłową odpowiedź.
-          {" "}Nagrania ma {lista.length} z {questions.length} pytań w tym zestawie.
-        </p>
-        <p className="mt-2">
-          <strong>Lektor czyta:</strong> {czytaKategorie || "na razie żadnej kategorii"}
-        </p>
+    <div className="card lektor">
+      <h2>Lektor</h2>
+      <p>Lektor czyta pytanie, czeka na Twoją odpowiedź w myślach i czyta prawidłową odpowiedź.</p>
+      <p className="hint">Nagrania ma {lista.length} z {questions.length} pytań w tym zestawie. Lektor czyta: {czytaKategorie || "na razie żadnej kategorii"}.</p>
 
-        {lista.length === 0 ? (
-          <p className="mt-4">W wybranym zestawie nie ma nagranych pytań. Wybierz jedną z kategorii wyżej.</p>
-        ) : (
-          <>
-            <div className="question-card mt-4">
-              <p className="kbd-hint">Pytanie {idx + 1} z {lista.length}</p>
-              <h2>{q.question}</h2>
-              {q.image && <img src={assetUrl(q.image)} alt="" className="mx-auto rounded-lg my-4" style={{ maxHeight: "200px" }} />}
-            </div>
-            <div className="answers-container container max-w-lg p-3 mx-auto">
-              {faza === "pauza" && <p>Zastanów się… {zostalo} s</p>}
-              {faza === "odpowiedz" && (
-                <div className="answer-btn learning-correct">
-                  <div className="answer-text">{lektorTexts(q).o}</div>
-                </div>
-              )}
-            </div>
-
-            <div className="mt-2 flex justify-center gap-2 flex-wrap">
-              <button className="briefing-mode-btn" style={{ width: "auto" }} onClick={gra ? stop : () => start(idx)}>
-                {gra ? "⏸ Zatrzymaj" : "▶ Czytaj"}
-              </button>
-              <button className="briefing-mode-btn" style={{ width: "auto" }} onClick={() => start(Math.min(idx + 1, lista.length - 1))} disabled={idx >= lista.length - 1}>
-                Następne ⏭
-              </button>
-            </div>
-          </>
-        )}
-
-        <div className="mt-4 flex justify-center items-center gap-2 flex-wrap">
-          <span>Czas na zastanowienie:</span>
-          {PAUZY.map((s) => (
-            <button key={s} className={`control-btn ${pauza === s ? "active" : ""}`} onClick={() => setPauza(s)} aria-pressed={pauza === s}>
-              {s} s
+      {lista.length === 0 ? (
+        <p className="empty">W wybranym zestawie nie ma nagranych pytań. Wróć na start i wybierz inną kategorię.</p>
+      ) : (
+        <>
+          <div className="question">
+            <p className="hint">Pytanie {idx + 1} z {lista.length}</p>
+            <h2><QuestionText text={q.question} /></h2>
+            {q.image && <QuestionImage key={q.id} src={q.image} />}
+          </div>
+          <div className="lektor-answer" aria-live="polite">
+            {faza === "pauza" && <p>Zastanów się… {zostalo} s</p>}
+            {faza === "odpowiedz" && <p className="answer is-correct"><span className="answer-number"><Icon name="check" size={20} /></span><span>{lektorTexts(q).o}</span></p>}
+          </div>
+          <div className="lektor-actions">
+            <button type="button" className="btn btn--primary" onClick={gra ? stop : () => start(idx)}>
+              <Icon name={gra ? "close" : "play"} size={18} filled={!gra} />{gra ? "Zatrzymaj" : "Czytaj"}
             </button>
-          ))}
-        </div>
-        <p className="difficult-hint mt-4">Głos lektora wygenerowany przez AI (ElevenLabs) na podstawie głosu autora.</p>
-      </div>
+            <button type="button" className="btn" onClick={() => start(Math.min(idx + 1, lista.length - 1))} disabled={idx >= lista.length - 1}>
+              Następne<Icon name="right" size={18} />
+            </button>
+          </div>
+        </>
+      )}
+
+      <p className="setting-name">Czas na zastanowienie</p>
+      <Segmented label="Czas na zastanowienie" name="lektorPause" options={PAUZY} value={String(pauza)} onChange={(s) => setPauza(Number(s))} />
+      <p className="hint">Głos lektora wygenerowany przez AI (ElevenLabs) na podstawie głosu autora.</p>
     </div>
   );
 };

@@ -1,4 +1,4 @@
-import { STORAGE_KEYS, SCHEMA_VERSION } from "../constants";
+import { EXAM_CATEGORIES, PASS_THRESHOLD, STORAGE_KEYS, SCHEMA_VERSION } from "../constants";
 
 /**
  * Losuje `counter` pytań z tablicy bez powtórzeń (Fisher-Yates shuffle variant)
@@ -90,19 +90,23 @@ export const saveSession = (session) => {
 
 export const savePausedSession = (data) => {
   try {
-    localStorage.setItem(STORAGE_KEYS.pausedSession, JSON.stringify(data));
+    localStorage.setItem(STORAGE_KEYS.session, JSON.stringify(data));
+    localStorage.removeItem(STORAGE_KEYS.pausedSession);
   } catch {}
 };
 
 export const loadPausedSession = () => {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEYS.pausedSession) || "null");
+    return JSON.parse(
+      localStorage.getItem(STORAGE_KEYS.session) || localStorage.getItem(STORAGE_KEYS.pausedSession) || "null"
+    );
   } catch {
     return null;
   }
 };
 
 export const clearPausedSession = () => {
+  localStorage.removeItem(STORAGE_KEYS.session);
   localStorage.removeItem(STORAGE_KEYS.pausedSession);
 };
 
@@ -182,6 +186,32 @@ export const getWeakestQuestions = (allQuestions) => {
       const rateB = sb.correct / (sb.correct + sb.wrong);
       return rateA - rateB;
     });
+};
+
+/**
+ * Gotowość do egzaminu: skuteczność w kategoriach egzaminacyjnych, ważona liczbą odpowiedzi.
+ * `score` i `readiness` są null, gdy nie ma jeszcze żadnej odpowiedzi.
+ */
+export const getExamReadiness = (allQuestions) => {
+  const stats = getCategoryStats(allQuestions);
+  const rate = (correct, wrong) => (correct + wrong > 0 ? getScorePercentage(correct, correct + wrong) : null);
+  const categories = EXAM_CATEGORIES.map((key) => {
+    const { correct = 0, wrong = 0, total = 0 } = stats[key] || {};
+    return { key, correct, wrong, total, score: rate(correct, wrong) };
+  });
+  const sum = (field) => categories.reduce((s, c) => s + c[field], 0);
+  return {
+    categories,
+    attempts: sum("correct") + sum("wrong"),
+    readiness: rate(sum("correct"), sum("wrong")),
+    weakest: categories.filter((c) => c.score !== null && c.score < PASS_THRESHOLD).sort((a, b) => a.score - b.score)[0] || null,
+  };
+};
+
+export const scoreColor = (score) => {
+  if (score === null) return "var(--score-none)";
+  if (score >= PASS_THRESHOLD) return "var(--score-ok)";
+  return score >= 50 ? "var(--score-warn)" : "var(--score-bad)";
 };
 
 // ===== MIGRACJA DO IDENTYFIKATORÓW =====

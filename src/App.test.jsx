@@ -1,6 +1,9 @@
-import { render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
+
+// jsdom nie ma canvas
+vi.mock('react-confetti', () => ({ default: () => null }));
 
 // Minimalna baza — App pobiera questions.json przy montowaniu
 const QUESTIONS = {
@@ -15,6 +18,7 @@ const QUESTIONS = {
 };
 
 beforeEach(() => {
+  window.location.hash = '';
   vi.stubGlobal(
     'fetch',
     vi.fn(() => Promise.resolve({ ok: true, json: () => Promise.resolve(QUESTIONS) }))
@@ -24,7 +28,7 @@ beforeEach(() => {
 describe('App', () => {
   it('renderuje nagłówek', async () => {
     render(<App />);
-    expect(screen.getByText(/Test okresowy dla maszynistów metra/i)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Test okresowy dla maszynistów metra/i })).toBeInTheDocument();
     // Odczekanie na asynchroniczne wczytanie bazy, żeby stan nie zmieniał się po teście
     await waitFor(() => expect(fetch).toHaveBeenCalled());
   });
@@ -40,5 +44,80 @@ describe('App', () => {
     });
     expect(screen.getByText('Piktogramy na ekranie HMI/DDU').textContent).toBe('Piktogramy na ekranie HMI/DDU1');
     expect(screen.getByText('SOP').textContent).toBe('SOP1');
+  });
+
+  it('pokazuje komunikat, gdy bazy nie da się wczytać', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    fetch.mockResolvedValue({ ok: false, status: 500 });
+    render(<App />);
+    expect(await screen.findByRole('alert')).toHaveTextContent('Nie udało się wczytać pytań');
+  });
+
+  it('ustawienia są schowane pod przyciskiem', async () => {
+    render(<App />);
+    await screen.findByText('SOP');
+    expect(screen.queryByText('Motyw')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Ustawienia' }));
+    fireEvent.click(screen.getByRole('radio', { name: 'Jasny' }));
+    expect(localStorage.getItem('app-theme')).toBe('light');
+  });
+
+  it('test: od razu pokazuje wynik odpowiedzi, a na końcu podsumowanie', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Rozpocznij test/ }));
+    // Zła odpowiedź na pierwsze pytanie, dobra na drugie
+    const answer = (good) => {
+      const correct = screen.queryByText('Pytanie pierwsze') ? 'a' : 'b';
+      fireEvent.click(screen.getByText(good ? correct : 'c'));
+    };
+    answer(false);
+    expect(screen.getByRole('status')).toHaveTextContent('Błędna odpowiedź');
+    fireEvent.click(screen.getByRole('button', { name: 'Następne' }));
+    answer(true);
+    expect(screen.getByRole('status')).toHaveTextContent('Prawidłowa odpowiedź');
+    fireEvent.click(screen.getByRole('button', { name: 'Zobacz wynik' }));
+    expect(screen.getByRole('heading', { name: 'Niezaliczone' })).toBeInTheDocument();
+    expect(screen.getByText(/1 z 2 poprawnych/)).toBeInTheDocument();
+    expect(localStorage.getItem('quiz-session')).toBeNull();
+  });
+
+  it('przerwany test można wznowić od następnego pytania', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Rozpocznij test/ }));
+    fireEvent.click(screen.getByText('c'));
+    fireEvent.click(screen.getByRole('button', { name: /Przerwij/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Wznów test: pytanie 2\/2/ }));
+    expect(screen.getByText('Pytanie 2 z 2')).toBeInTheDocument();
+    expect(screen.queryByRole('status')).toBeNull();
+  });
+});
+
+describe('egzamin', () => {
+  const EXAM = Array.from({ length: 40 }, (_, i) => ({
+    id: `e${i}`, question: `Egzamin ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: [i < 10 ? 'sygnalizacja' : 'sop'],
+  }));
+
+  it('nie zdradza odpowiedzi, pozwala je zmienić i liczy statystyki dopiero na końcu', async () => {
+    fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions: EXAM }) });
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Tryb egzaminu/ }));
+
+    fireEvent.click(screen.getByText('zła'));
+    expect(document.querySelector('.is-correct, .is-wrong')).toBeNull();
+    expect(localStorage.getItem('question-stats')).toBe('{}');
+    fireEvent.click(screen.getByText('dobra'));
+
+    for (let i = 1; i < 40; i++) {
+      fireEvent.click(screen.getByRole('button', { name: 'Następne' }));
+      fireEvent.click(screen.getByText('dobra'));
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'Sprawdź i zakończ' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Zakończ egzamin' }));
+
+    expect(screen.getByRole('heading', { name: 'Zaliczone' })).toBeInTheDocument();
+    const stats = Object.values(JSON.parse(localStorage.getItem('question-stats')));
+    expect(stats).toHaveLength(40);
+    expect(stats.every((s) => s.correct === 1 && s.wrong === 0)).toBe(true);
+    expect(JSON.parse(localStorage.getItem('session-history'))).toMatchObject([{ correct: 40, total: 40, passed: true, examMode: true }]);
   });
 });
