@@ -121,6 +121,9 @@
 }
 
 /* ===== TŁO ===== */
+/* Ciemne tło strony ustawia index.html */
+html:has(.light-mode) { background: #edf2fb; }
+
 .app::before {
   content: "";
   position: fixed;
