@@ -28,7 +28,7 @@ export const EXAM_CATEGORIES = ["sygnalizacja", "inspiro", "skoda", "metropolis"
 export const PASS_THRESHOLD = 75;
 
 export const STORAGE_KEYS = {
-  theme: "app-theme",
+  theme: "quiz-theme", // nowy klucz od 12.2026: po zmianie wyglądu wszyscy zaczynają od ciemnego
   visualStyle: "app-visual-style",
   starredQuestions: "starred-questions",
   sessionHistory: "session-history",

@@ -72,6 +72,7 @@ const PreExamBriefing = ({ allQuestions, onStartExam, onPractice }) => {
 
       <div className="card">
         <h2>Kategorie egzaminacyjne</h2>
+        <p className="hint">Pasek to Twoje dobre odpowiedzi, a pionowa kreska to próg zaliczenia: {PASS_THRESHOLD}%. „—” oznacza brak odpowiedzi.</p>
         {sorted.map(row)}
       </div>
 

@@ -53,13 +53,20 @@ describe('App', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Nie udało się wczytać pytań');
   });
 
+  it('zaczyna od ciemnego motywu mimo jasnego zapisanego w starej wersji', async () => {
+    localStorage.setItem('app-theme', 'light');
+    render(<App />);
+    await screen.findByText('SOP');
+    expect(document.querySelector('.light-mode')).toBeNull();
+  });
+
   it('ustawienia są schowane pod przyciskiem', async () => {
     render(<App />);
     await screen.findByText('SOP');
     expect(screen.queryByText('Motyw')).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Ustawienia' }));
     fireEvent.click(screen.getByRole('radio', { name: 'Jasny' }));
-    expect(localStorage.getItem('app-theme')).toBe('light');
+    expect(localStorage.getItem('quiz-theme')).toBe('light');
   });
 
   it('test: od razu pokazuje wynik odpowiedzi, a na końcu podsumowanie', async () => {

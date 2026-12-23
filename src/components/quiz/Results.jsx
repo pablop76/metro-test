@@ -66,6 +66,7 @@ const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTes
       {!isLearning && rows.length > 1 && (
         <div className="card">
           <h3>Wynik według kategorii</h3>
+          <p className="hint">Pionowa kreska to próg {PASS_THRESHOLD}%.</p>
           {rows.map((c) => <CategoryBar key={c.key} label={SHORT_LABELS[c.key] || c.key} score={c.score} detail={`${c.correct} z ${c.total}`} />)}
         </div>
       )}
