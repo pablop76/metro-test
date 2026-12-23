@@ -416,11 +416,15 @@ main {
 }
 .search-field:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
 /* 16px, bo przy mniejszym foncie iOS przybliża stronę po wejściu w pole */
-.search-field input { flex: 1; min-width: 0; background: none; color: var(--text); font-size: 1rem; outline: none; }
+.search-field input { flex: 1; width: 0; min-width: 0; background: none; color: var(--text); font-size: 1rem; outline: none; }
 .search-field input::placeholder { color: var(--text-soft); opacity: 1; }
 .search-field input::-webkit-search-cancel-button { display: none; }
 
 /* Na telefonie przycisk startu jest zawsze w zasięgu kciuka */
+.found { display: grid; gap: 16px; min-width: 0; text-align: left; }
+.found .answers { max-width: none; }
+.found .answer { font-size: 1rem; }
+
 .start-cta {
   position: sticky;
   bottom: calc(var(--nav-h) + var(--safe-bottom));

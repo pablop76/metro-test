@@ -103,6 +103,23 @@ describe('App', () => {
     expect(screen.queryByRole('status')).toBeNull();
   });
 
+  it('wyszukiwarka: na znalezione pytanie można odpowiedzieć od razu, a przerwany test zostaje', async () => {
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Rozpocznij test/ }));
+    fireEvent.click(screen.getByText('c'));
+    fireEvent.click(screen.getByRole('button', { name: /Przerwij/ }));
+    localStorage.setItem('question-stats', '{}');
+
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'DRUGIE' } });
+    expect(screen.getByText('Pytanie drugie')).toBeInTheDocument();
+    expect(screen.queryByText('Pytanie pierwsze')).toBeNull();
+    fireEvent.click(screen.getByText('a'));
+    expect(screen.getByText('Błędna odpowiedź. Prawidłowa: nr 2')).toBeInTheDocument();
+    fireEvent.click(screen.getByText('b')); // druga próba już się nie liczy
+    expect(JSON.parse(localStorage.getItem('question-stats'))).toMatchObject({ q002: { correct: 0, wrong: 1 } });
+    expect(screen.getByRole('button', { name: /Wznów test/ })).toBeInTheDocument();
+  });
+
   it('nauka: zła odpowiedź blokuje tylko swój przycisk, dobra sama prowadzi dalej, bez wpisu w historii', async () => {
     // 20 pytań, bo tyle wystarcza, żeby zwykły test trafił do historii
     const questions = Array.from({ length: 20 }, (_, i) => ({ id: `n${i}`, question: `Nauka ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: ['sop'] }));

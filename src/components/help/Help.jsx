@@ -13,6 +13,8 @@ const Help = ({ onClose }) => (
       <dd>Czyta pytanie, czeka chwilę i czyta prawidłową odpowiedź.</dd>
       <dt>Tryb egzaminu</dt>
       <dd>{EXAM_TOTAL_COUNT} pytań, w tym {EXAM_SYGNALIZACJA_COUNT} z sygnalizacji. Wynik poznasz na końcu, a do zakończenia możesz wracać do pytań i zmieniać odpowiedzi. Zaliczenie: co najmniej {PASS_THRESHOLD}% i żadnego błędu z sygnalizacji.</dd>
+      <dt>Szukanie</dt>
+      <dd>Wpisz fragment pytania lub odpowiedzi. Na znalezione pytania możesz odpowiedzieć od razu na liście albo zrobić z nich test. Szuka w wybranym zakresie pytań.</dd>
       <dt>Trudne pytania</dt>
       <dd>Pytanie trafia tu po 2 błędach z rzędu i znika po 2 poprawnych odpowiedziach z rzędu. Możesz też dodać je gwiazdką.</dd>
       <dt>Klawiatura</dt>

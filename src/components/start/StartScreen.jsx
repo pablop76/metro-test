@@ -21,7 +21,7 @@ const StartScreen = ({
   mode, onMode, limit, onLimit, poolSize, count,
   test, onTest, categoryLimits, search, onSearch,
   paused, onResume, onDiscard,
-  readiness, difficultCount, onStart, onExam, onReadiness, onDifficult,
+  readiness, difficultCount, onStart, onExam, onReadiness, onDifficult, children,
 }) => {
   const position = paused && Math.min(resumeIndex(paused) + 1, paused.questions.length);
 
@@ -63,6 +63,8 @@ const StartScreen = ({
       {mode === "test" && count > 0 && count < MIN_QUESTIONS_FOR_STATS && (
         <p className="hint">Wynik testu poniżej {MIN_QUESTIONS_FOR_STATS} pytań nie trafia do historii.</p>
       )}
+
+      {children}
 
       <div className="start-exam">
         <button type="button" className="btn btn--gold btn--block" onClick={onReadiness}>

@@ -36,7 +36,7 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 ### UX
 - **Skróty klawiszowe**: `1` / `2` / `3` → wybór odpowiedzi, `Enter` → następne pytanie
 - **Pauza i wznowienie** — postęp zapisywany automatycznie po każdej odpowiedzi
-- **Wyszukiwarka pytań** — filtrowanie puli po treści pytania
+- **Wyszukiwarka pytań** — szuka w treści i odpowiedziach wybranego zakresu; na znalezione pytania można odpowiedzieć od razu na liście (liczy się do statystyk) albo zrobić z nich test
 - **Dźwięki** — opcjonalne efekty przy poprawnej/błędnej odpowiedzi
 - **Ustawienia** (przycisk w nagłówku) — motyw jasny/ciemny, styl (domyślny / industrial / retro), dźwięk, odświeżenie bazy
 - **Układ mobile-first** — dolny pasek nawigacji na telefonie, ekran pytania bez ustawień; kolory i odstępy to zmienne na początku `src/App.css`

@@ -11,6 +11,7 @@ import Quiz from "./components/quiz/Quiz";
 import Results from "./components/quiz/Results";
 import SessionHistory from "./components/quiz/SessionHistory";
 import Review from "./components/review/Review";
+import FoundQuestions from "./components/searchBar/FoundQuestions";
 import Settings from "./components/settings/Settings";
 import StartScreen from "./components/start/StartScreen";
 import { STORAGE_KEYS } from "./constants";
@@ -191,6 +192,18 @@ function App() {
     else finish(current);
   };
 
+  const playResult = (isCorrect) => {
+    if (audio !== "on" || !sound.current) return;
+    const clip = isCorrect ? sound.current.good : sound.current.bad;
+    clip.currentTime = 0;
+    clip.play();
+  };
+
+  const handleFoundAnswer = (question, isCorrect) => {
+    updateQuestionStat(question, isCorrect);
+    playResult(isCorrect);
+  };
+
   const handleAnswer = (choice) => {
     const { questions, index, answers, hideAnswers } = session;
     const next = { ...session, answers: { ...answers, [index]: choice } };
@@ -205,11 +218,7 @@ function App() {
     // Nauka: blokujemy tylko kliknięty zły przycisk, użytkownik szuka poprawnej
     if (session.mode === "learning" && !isCorrect) return setWrongClicks((prev) => [...prev, choice]);
 
-    if (audio === "on" && sound.current) {
-      const clip = isCorrect ? sound.current.good : sound.current.bad;
-      clip.currentTime = 0;
-      clip.play();
-    }
+    playResult(isCorrect);
     commit(next);
     if (session.mode === "learning") nextTimer.current = setTimeout(() => goTo(next, index + 1), LEARNING_NEXT_DELAY_MS);
   };
@@ -320,7 +329,9 @@ function App() {
         readiness={getExamReadiness(allQuestions)}
         difficultCount={Math.min(getDifficultPool(allQuestions, starredIds).length, MAX_DIFFICULT)}
         onStart={handleStart} onExam={startExam} onReadiness={() => go("statystyki")} onDifficult={startDifficult}
-      />
+      >
+        {search.trim() && <FoundQuestions questions={pool} starredIds={starredIds} onToggleStar={handleToggleStar} onAnswer={handleFoundAnswer} />}
+      </StartScreen>
     );
   };
 
