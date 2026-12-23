@@ -642,7 +642,7 @@ main {
 .map-detail .btn { margin-top: 8px; }
 .map-legend { display: grid; gap: 6px; font-size: 0.875rem; color: var(--text-soft); }
 .map-legend li { display: flex; align-items: center; gap: 8px; }
-.map-legend i { width: 12px; height: 12px; border-radius: 50%; }
+.map-legend i { flex: none; width: 12px; height: 12px; border-radius: 50%; }
 
 /* ===== LEKTOR ===== */
 .lektor .question { background: var(--surface-2); }

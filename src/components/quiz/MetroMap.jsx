@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import Icon from "../icon/Icon";
-import { PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
-import { getCategoryStats, getExamReadiness, getScorePercentage, scoreColor } from "../../utils/quizUtils";
+import { EXAM_TOTAL_COUNT, MIN_ANSWERS_FOR_SCORE, PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
+import { getCategoryStats, getExamReadiness, scoreColor } from "../../utils/quizUtils";
 
 // Układ pionowy: mieści się na telefonie bez przewijania w bok i bez zmniejszania liter
 const EXAM = "_egzamin";
@@ -27,7 +27,7 @@ const Station = ({ station, score, isSelected, onSelect }) => {
   const { key, x, y } = station;
   const isExam = key === EXAM;
   const color = scoreColor(score);
-  const result = score === null ? "brak danych" : `${score}%`;
+  const result = score === null ? "brak wyniku" : `${score}%`;
 
   return (
     <g
@@ -55,11 +55,7 @@ const MetroMap = ({ allQuestions, onPractice }) => {
 
   const overall = useMemo(() => getExamReadiness(allQuestions).readiness, [allQuestions]);
 
-  const getScore = (key) => {
-    if (key === EXAM) return overall;
-    const { correct = 0, wrong = 0 } = catStats[key] || {};
-    return correct + wrong > 0 ? getScorePercentage(correct, correct + wrong) : null;
-  };
+  const getScore = (key) => (key === EXAM ? overall : catStats[key]?.score ?? null);
   const isMastered = (s) => getScore(s.key) >= PASS_THRESHOLD;
 
   const mastered = CATEGORY_STATIONS.filter(isMastered).length;
@@ -102,9 +98,9 @@ const MetroMap = ({ allQuestions, onPractice }) => {
           <div className="map-detail" aria-live="polite">
             <p className="field-label">{selected ? "Wybrana stacja" : "Tu jesteś"}</p>
             <h3>{labelOf(shown)}</h3>
-            <p style={{ color: scoreColor(shownScore) }}><strong>{shownScore === null ? "Brak danych" : `${shownScore}%`}</strong></p>
+            <p style={{ color: scoreColor(shownScore) }}><strong>{shownScore === null ? "Brak wyniku" : `${shownScore}%`}</strong></p>
             {shown === EXAM ? (
-              <p className="hint">{shownScore === null ? "Odpowiedz na kilka pytań." : shownScore >= PASS_THRESHOLD ? "Średnia powyżej progu." : "Średnia poniżej progu. Ćwicz dalej."}</p>
+              <p className="hint">{shownScore === null ? `Wynik pokaże się po ${EXAM_TOTAL_COUNT} odpowiedziach w testach lub egzaminach.` : shownScore >= PASS_THRESHOLD ? "Średnia powyżej progu." : "Średnia poniżej progu. Ćwicz dalej."}</p>
             ) : (
               <>
                 {shownStats && <p className="hint">Poprawne: {shownStats.correct} · błędne: {shownStats.wrong} · pytania w kategorii: {shownStats.total}</p>}
@@ -116,7 +112,7 @@ const MetroMap = ({ allQuestions, onPractice }) => {
             <li><i style={{ background: "var(--score-ok)" }} />Opanowane, od 75%</li>
             <li><i style={{ background: "var(--score-warn)" }} />W trakcie, 50–74%</li>
             <li><i style={{ background: "var(--score-bad)" }} />Wymaga pracy, poniżej 50%</li>
-            <li><i style={{ background: "var(--score-none)" }} />Brak danych</li>
+            <li><i style={{ background: "var(--score-none)" }} />Brak wyniku, poniżej {MIN_ANSWERS_FOR_SCORE} odpowiedzi</li>
           </ul>
         </div>
       </div>

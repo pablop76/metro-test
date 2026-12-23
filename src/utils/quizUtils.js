@@ -1,4 +1,4 @@
-import { EXAM_CATEGORIES, PASS_THRESHOLD, STORAGE_KEYS, SCHEMA_VERSION } from "../constants";
+import { EXAM_CATEGORIES, EXAM_TOTAL_COUNT, MIN_ANSWERS_FOR_SCORE, PASS_THRESHOLD, SCHEMA_VERSION, SEPARATE_CATEGORIES, STORAGE_KEYS } from "../constants";
 
 /**
  * Losuje `counter` pytań z tablicy bez powtórzeń (Fisher-Yates shuffle variant)
@@ -158,6 +158,10 @@ export const updateQuestionStat = (question, isCorrect) => {
   localStorage.setItem(STORAGE_KEYS.questionStats, JSON.stringify(stats));
 };
 
+// Null przy zbyt małej liczbie odpowiedzi: 3 dobre z 3 to jeszcze nie „100%, gotowy na egzamin”
+const scoreFrom = (correct, wrong, minAnswers) =>
+  correct + wrong >= minAnswers ? getScorePercentage(correct, correct + wrong) : null;
+
 export const getCategoryStats = (allQuestions) => {
   const stats = getQuestionStats();
   const result = {};
@@ -172,6 +176,7 @@ export const getCategoryStats = (allQuestions) => {
       }
     });
   });
+  Object.values(result).forEach((c) => { c.score = scoreFrom(c.correct, c.wrong, MIN_ANSWERS_FOR_SCORE); });
   return result;
 };
 
@@ -189,21 +194,21 @@ export const getWeakestQuestions = (allQuestions) => {
 };
 
 /**
- * Gotowość do egzaminu: skuteczność w kategoriach egzaminacyjnych, ważona liczbą odpowiedzi.
- * `score` i `readiness` są null, gdy nie ma jeszcze żadnej odpowiedzi.
+ * Gotowość do egzaminu: skuteczność we wszystkich pytaniach egzaminacyjnych, każde liczone raz,
+ * nawet gdy należy do kilku kategorii. `score` i `readiness` są null, gdy odpowiedzi jest za mało.
  */
 export const getExamReadiness = (allQuestions) => {
-  const stats = getCategoryStats(allQuestions);
-  const rate = (correct, wrong) => (correct + wrong > 0 ? getScorePercentage(correct, correct + wrong) : null);
-  const categories = EXAM_CATEGORIES.map((key) => {
-    const { correct = 0, wrong = 0, total = 0 } = stats[key] || {};
-    return { key, correct, wrong, total, score: rate(correct, wrong) };
-  });
-  const sum = (field) => categories.reduce((s, c) => s + c[field], 0);
+  const byCategory = getCategoryStats(allQuestions);
+  const categories = EXAM_CATEGORIES.map((key) => ({ key, total: 0, score: null, ...byCategory[key] }));
+  const stats = getQuestionStats();
+  const examQuestions = allQuestions.filter((q) => !q.category.some((c) => SEPARATE_CATEGORIES.includes(c)));
+  const sum = (field) => examQuestions.reduce((s, q) => s + (stats[getQuestionId(q)]?.[field] || 0), 0);
+  const correct = sum("correct");
+  const wrong = sum("wrong");
   return {
     categories,
-    attempts: sum("correct") + sum("wrong"),
-    readiness: rate(sum("correct"), sum("wrong")),
+    attempts: correct + wrong,
+    readiness: scoreFrom(correct, wrong, EXAM_TOTAL_COUNT),
     weakest: categories.filter((c) => c.score !== null && c.score < PASS_THRESHOLD).sort((a, b) => a.score - b.score)[0] || null,
   };
 };

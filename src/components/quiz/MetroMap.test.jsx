@@ -8,9 +8,9 @@ it("wynik Egzaminu na mapie pomija Serię 81 i Piktogramy", () => {
   localStorage.setItem(
     STORAGE_KEYS.questionStats,
     JSON.stringify({
-      q001: { correct: 2, wrong: 0 },
-      q002: { correct: 0, wrong: 2 },
-      q003: { correct: 0, wrong: 2 },
+      q001: { correct: 40, wrong: 0 },
+      q002: { correct: 0, wrong: 40 },
+      q003: { correct: 0, wrong: 40 },
     })
   );
   render(<MetroMap allQuestions={[Q("q001", ["inspiro"]), Q("q002", ["81"]), Q("q003", ["piktogramy"])]} />);

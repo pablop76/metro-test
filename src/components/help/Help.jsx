@@ -8,7 +8,7 @@ const Help = ({ onClose }) => (
       <dt>Test</dt>
       <dd>Po każdej odpowiedzi od razu widzisz, czy była dobra. Wynik trafia do historii, gdy test ma co najmniej {MIN_QUESTIONS_FOR_STATS} pytań.</dd>
       <dt>Nauka</dt>
-      <dd>Prawidłowa odpowiedź jest zaznaczona. Wynik nie trafia do historii.</dd>
+      <dd>Prawidłowa odpowiedź jest zaznaczona. Odpowiedzi nie trafiają do historii ani statystyk.</dd>
       <dt>Lektor</dt>
       <dd>Czyta pytanie, czeka chwilę i czyta prawidłową odpowiedź.</dd>
       <dt>Tryb egzaminu</dt>

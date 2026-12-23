@@ -6,6 +6,7 @@ import {
   getQuestionStats,
   getWeakestQuestions,
   getCategoryStats,
+  getExamReadiness,
   migrateStorageToIds,
   remapPausedSession,
 } from "./quizUtils";
@@ -88,6 +89,20 @@ describe("statystyki pytań", () => {
     const stats = getCategoryStats(BASE);
     expect(stats.sygnalizacja.total).toBe(3);
     expect(stats.sygnalizacja.correct).toBe(1);
+  });
+
+  it("wynik pokazuje się dopiero od 10 odpowiedzi w kategorii i 40 do egzaminu", () => {
+    const base = [{ ...UNIQUE, category: ["linia2", "sop"] }];
+    const after = (correct) => {
+      localStorage.setItem(STORAGE_KEYS.questionStats, JSON.stringify({ q001: { correct, wrong: 0 } }));
+      return getExamReadiness(base);
+    };
+    const sop = (r) => r.categories.find((c) => c.key === "sop").score;
+    expect(sop(after(9))).toBeNull();
+    expect(sop(after(10))).toBe(100);
+    // Pytanie z dwóch kategorii liczy się raz
+    expect(after(39)).toMatchObject({ attempts: 39, readiness: null });
+    expect(after(40)).toMatchObject({ attempts: 40, readiness: 100 });
   });
 });
 

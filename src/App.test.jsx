@@ -125,6 +125,7 @@ describe('App', () => {
     }
     expect(screen.getByRole('heading', { name: 'Koniec nauki' })).toBeInTheDocument();
     expect(localStorage.getItem('session-history')).toBeNull();
+    expect(localStorage.getItem('question-stats')).toBe('{}');
   });
 });
 

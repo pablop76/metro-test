@@ -199,7 +199,8 @@ function App() {
 
     const question = questions[index];
     const isCorrect = choice === question.correct;
-    updateQuestionStat(question, isCorrect);
+    // Nauka podświetla dobrą odpowiedź, więc jej kliknięcie nie świadczy o wiedzy i nie wchodzi do statystyk
+    if (session.mode !== "learning") updateQuestionStat(question, isCorrect);
 
     // Nauka: blokujemy tylko kliknięty zły przycisk, użytkownik szuka poprawnej
     if (session.mode === "learning" && !isCorrect) return setWrongClicks((prev) => [...prev, choice]);

@@ -50,3 +50,5 @@ export const EXAM_SYGNALIZACJA_COUNT = 10;
 // trudnych pytań ani do wyniku „Egzamin” na mapie — pojawia się tylko po wybraniu jego kategorii
 export const SEPARATE_CATEGORIES = ["81", "piktogramy"];
 export const MIN_QUESTIONS_FOR_STATS = 20;
+// Wynik kategorii pokazujemy od tylu odpowiedzi, gotowość do egzaminu od EXAM_TOTAL_COUNT
+export const MIN_ANSWERS_FOR_SCORE = 10;

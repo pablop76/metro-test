@@ -16,7 +16,7 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 | **Standardowy** | Losowy zestaw pytań z wybranej kategorii (domyślnie 30) |
 | **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe, bez Serii 81 i Piktogramów), próg zaliczenia 75% + brak błędów z Sygnalizacji. Wynik dopiero na końcu; do tego czasu można wracać do pytań, zmieniać odpowiedzi i oznaczać je „do sprawdzenia” |
 | **Trudne pytania** | Automatycznie zbiera pytania na których popełniłeś 2 błędy z rzędu; znikają po 2 poprawnych odpowiedziach z rzędu |
-| **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną |
+| **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną. Odpowiedzi nie wchodzą do historii ani statystyk |
 | **Lektor** | Czyta pytania i prawidłowe odpowiedzi z wybranego zakresu |
 
 ### Statystyki i postęp
@@ -24,7 +24,7 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 |---------|------|
 | **Historia sesji** | Ostatnie 15 zakończonych testów z wykresem trendu (zakładka Historia) |
 | **Mapa metra** | Wizualizacja opanowania kategorii jako stacje na mapie metra M1/M2 (zakładka Mapa) |
-| **Statystyki** | Gotowość do egzaminu, alert Sygnalizacji, trend i wynik każdej kategorii z przyciskiem „Ćwicz” |
+| **Statystyki** | Gotowość do egzaminu, alert Sygnalizacji, trend i wynik każdej kategorii z przyciskiem „Ćwicz”. Gotowość pokazuje się od 40 odpowiedzi, wynik kategorii od 10 |
 | **Powtórki** | Lista trudnych pytań (serie błędów + gwiazdki) i start powtórki |
 | **Reset statystyk** | Przycisk w historii sesji — kasuje historię i statystyki pytań (gwiazdki zostają) |
 
