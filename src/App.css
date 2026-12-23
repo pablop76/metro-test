@@ -421,7 +421,19 @@ main {
 .search-field input::-webkit-search-cancel-button { display: none; }
 
 /* Na telefonie przycisk startu jest zawsze w zasięgu kciuka */
-.found { display: grid; gap: 16px; min-width: 0; text-align: left; }
+/* Znalezione pytania przewijają się w swoim oknie, żeby nie wydłużać strony */
+.found {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  max-height: max(60vh, 280px);
+  padding: 0 12px 12px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  text-align: left;
+}
+.found li:first-child { border-top: 0; }
 .found .answers { max-width: none; }
 .found .answer { font-size: 1rem; }
 

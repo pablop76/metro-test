@@ -330,7 +330,7 @@ function App() {
         difficultCount={Math.min(getDifficultPool(allQuestions, starredIds).length, MAX_DIFFICULT)}
         onStart={handleStart} onExam={startExam} onReadiness={() => go("statystyki")} onDifficult={startDifficult}
       >
-        {search.trim() && <FoundQuestions questions={pool} starredIds={starredIds} onToggleStar={handleToggleStar} onAnswer={handleFoundAnswer} />}
+        {search.trim() && <FoundQuestions key={search} questions={pool} starredIds={starredIds} onToggleStar={handleToggleStar} onAnswer={handleFoundAnswer} />}
       </StartScreen>
     );
   };
