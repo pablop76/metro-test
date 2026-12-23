@@ -24,7 +24,6 @@
   --text-soft: #b3bfdc;
 
   --accent: #1467f5;
-  --accent-deep: #0a4fd6;
   --focus: #7db4ff;
   --gold: #ffcb2e;
   --number-bg: #f2a900;
@@ -69,7 +68,7 @@
   --bg: #060d15;       --glow: #0b3a4d;
   --surface: #0d1723;  --surface-2: #142433;
   --line: #3c6f88;     --line-soft: #21394a;  --track: #21394a;
-  --accent: #0e7490;   --accent-deep: #0b5d74; --focus: #67d5ee;
+  --accent: #0e7490; --focus: #67d5ee;
   --gold: #facc15;     --number-bg: #2cc0de;  --number-text: #04161c;
   --line-1: #22a7c9;   --map-station-core: #060d15;
   --logo-window: #0d3442;
@@ -81,7 +80,7 @@
   --surface: #29160f;  --surface-2: #3a2118;
   --line: #8a5e43;     --line-soft: #52301f;  --track: #52301f;
   --text: #fff9eb;     --text-soft: #dcc6ae;
-  --accent: #c2410c;   --accent-deep: #9f350a; --focus: #ffc48a;
+  --accent: #c2410c; --focus: #ffc48a;
   --gold: #fdba74;     --number-bg: #e8a33a;  --number-text: #231003;
   --line-1: #e08a3c;   --map-station-core: #1a0d08;
   --logo-window: #4a2110;
@@ -96,7 +95,7 @@
   --surface: #ffffff;  --surface-2: #f1f5fc;
   --line: #8594b5;     --line-soft: #d5ddec;  --track: #d5ddec;
   --text: #0f1a33;     --text-soft: #3a4765;
-  --accent: #0f57d9;   --accent-deep: #0b47b5; --focus: #0f57d9;
+  --accent: #0f57d9; --focus: #0f57d9;
   --gold: #855600;     --map-station-core: #ffffff;
   --logo-body: #10275a; --logo-window: #ffffff;
 
@@ -113,13 +112,13 @@
 }
 
 .light-mode.visual-industrial {
-  --bg: #d9e8ee; --glow: #6fb3c9; --accent: #0e7490; --accent-deep: #0b5d74; --focus: #0e7490;
+  --bg: #d9e8ee; --glow: #6fb3c9; --accent: #0e7490; --focus: #0e7490;
   --line: #6f95a5; --line-soft: #cddde4; --track: #cddde4; --logo-body: #0d3442;
 }
 
 .light-mode.visual-retro {
   --bg: #f5e4cd; --glow: #e8a765; --surface: #fffaf2; --surface-2: #f9efe1;
-  --accent: #b53a0a; --accent-deep: #932e07; --focus: #b53a0a; --text: #2c170c; --text-soft: #5f4331;
+  --accent: #b53a0a; --focus: #b53a0a; --text: #2c170c; --text-soft: #5f4331;
   --line: #a9856a; --line-soft: #e6d2ba; --track: #e6d2ba; --gold: #8a4a0c; --logo-body: #4a2110;
 }
 

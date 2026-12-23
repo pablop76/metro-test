@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import Icon from "../icon/Icon";
-import { PASS_THRESHOLD, SEPARATE_CATEGORIES, SHORT_LABELS } from "../../constants";
-import { getCategoryStats, scoreColor } from "../../utils/quizUtils";
+import { PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
+import { getCategoryStats, getExamReadiness, getScorePercentage, scoreColor } from "../../utils/quizUtils";
 
 // Układ pionowy: mieści się na telefonie bez przewijania w bok i bez zmniejszania liter
 const EXAM = "_egzamin";
@@ -53,18 +53,15 @@ const MetroMap = ({ allQuestions, onPractice }) => {
   const [selected, setSelected] = useState(null);
   const catStats = useMemo(() => getCategoryStats(allQuestions), [allQuestions]);
 
+  const overall = useMemo(() => getExamReadiness(allQuestions).readiness, [allQuestions]);
+
   const getScore = (key) => {
-    // Egzamin: średnia ważona kategorii, które do niego wchodzą (bez Serii 81 i Piktogramów)
-    const keys = key === EXAM
-      ? CATEGORY_STATIONS.map((s) => s.key).filter((k) => !SEPARATE_CATEGORIES.includes(k))
-      : [key];
-    const correct = keys.reduce((sum, k) => sum + (catStats[k]?.correct || 0), 0);
-    const wrong = keys.reduce((sum, k) => sum + (catStats[k]?.wrong || 0), 0);
-    return correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : null;
+    if (key === EXAM) return overall;
+    const { correct = 0, wrong = 0 } = catStats[key] || {};
+    return correct + wrong > 0 ? getScorePercentage(correct, correct + wrong) : null;
   };
   const isMastered = (s) => getScore(s.key) >= PASS_THRESHOLD;
 
-  const overall = getScore(EXAM);
   const mastered = CATEGORY_STATIONS.filter(isMastered).length;
   // „Tu jesteś”: pierwsza nieopanowana stacja
   const current = CATEGORY_STATIONS.find((s) => !isMastered(s)) || CATEGORY_STATIONS.at(-1);

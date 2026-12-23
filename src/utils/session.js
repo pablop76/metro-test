@@ -27,7 +27,7 @@ export const createSession = (questions, options = {}) => ({
 
 // ===== PULE PYTAŃ =====
 
-export const separateCategoriesOf = (q) => q.category.filter((c) => SEPARATE_CATEGORIES.includes(c));
+const separateCategoriesOf = (q) => q.category.filter((c) => SEPARATE_CATEGORIES.includes(c));
 const isSeparate = (q) => separateCategoriesOf(q).length > 0;
 
 export const filterPool = (allQuestions, categories, search, starredIds) => {

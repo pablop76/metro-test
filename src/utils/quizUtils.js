@@ -21,10 +21,10 @@ export const draw = (arr, counter) => {
 };
 
 /**
- * Oblicza procent poprawnych odpowiedzi
+ * Oblicza procent poprawnych odpowiedzi. Zaokrągla w dół, żeby 74,5% nie zaliczało progu 75%.
  */
 export const getScorePercentage = (correct, total) =>
-  total > 0 ? Math.round((correct / total) * 100) : 0;
+  total > 0 ? Math.floor((correct * 100) / total) : 0;
 
 // ===== IDENTYFIKACJA PYTAŃ =====
 

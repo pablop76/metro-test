@@ -119,8 +119,14 @@ function App() {
 
   // ===== SESJA =====
 
+  // Odpowiedzi z egzaminu trafiają do statystyk dopiero na końcu, więc porzucenie go to ich utrata
+  const canDropExam = () => {
+    const answered = paused?.hideAnswers ? Object.keys(paused.answers).length : 0;
+    return !answered || window.confirm(`Masz przerwany egzamin (odpowiedzi: ${answered} z ${paused.questions.length}).\nPorzucić go? Te odpowiedzi nie trafią do statystyk.`);
+  };
+
   const start = (questions, options) => {
-    if (!questions?.length) return;
+    if (!questions?.length || !canDropExam()) return;
     clearTimeout(nextTimer.current);
     setWrongClicks([]);
     setSession(createSession(questions, options));
@@ -219,6 +225,7 @@ function App() {
   };
 
   const handleDiscard = () => {
+    if (!canDropExam()) return;
     clearTimeout(nextTimer.current);
     clearPausedSession();
     setPaused(null);
@@ -310,7 +317,7 @@ function App() {
         search={search} onSearch={setSearch}
         paused={paused} onResume={handleResume} onDiscard={handleDiscard}
         readiness={getExamReadiness(allQuestions)}
-        difficultCount={getDifficultPool(allQuestions, starredIds).length}
+        difficultCount={Math.min(getDifficultPool(allQuestions, starredIds).length, MAX_DIFFICULT)}
         onStart={handleStart} onExam={startExam} onReadiness={() => go("statystyki")} onDifficult={startDifficult}
       />
     );

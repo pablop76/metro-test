@@ -1,11 +1,12 @@
-import { useEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import Icon from "../icon/Icon";
 
 // Natywny <dialog>: przeglądarka sama pilnuje fokusu, klawisza Esc i tła
 const Dialog = ({ title, onClose, wide = false, children }) => {
   const ref = useRef(null);
 
-  useEffect(() => {
+  // useLayoutEffect: close() musi zadziałać, zanim okno zniknie ze strony, inaczej fokus nie wróci na przycisk
+  useLayoutEffect(() => {
     const dialog = ref.current;
     // jsdom nie ma showModal()
     if (dialog.showModal) dialog.showModal();

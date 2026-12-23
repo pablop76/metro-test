@@ -118,7 +118,7 @@ Sesja trafia do historii tylko gdy:
 
 ## Stack
 
-React 19 + Vite 6, Tailwind 3, testy na Vitest.
+React 19 + Vite 6, zwykły CSS (reset w `src/index.css`), testy na Vitest.
 
 ## Uruchomienie lokalne
 

@@ -1,3 +1,20 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Reset: zdejmuje domyślne marginesy, ramki i wygląd pól przeglądarki */
+*, ::before, ::after { box-sizing: border-box; border: 0 solid; }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body, h1, h2, h3, p, dl, dd, ol, ul, figure, fieldset, button, input, select { margin: 0; }
+ol, ul, fieldset, legend, dialog, button, input, select { padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3 { font-size: inherit; font-weight: inherit; }
+small { font-size: 80%; }
+button, input, select { font: inherit; letter-spacing: inherit; color: inherit; }
+button { background: none; }
+button, [role="button"] { cursor: pointer; }
+:disabled { cursor: default; }
+[type="search"] { -webkit-appearance: textfield; appearance: textfield; }
+::-webkit-search-decoration { -webkit-appearance: none; }
+a { color: inherit; text-decoration: inherit; }
+img, svg { display: block; }
+img { max-width: 100%; height: auto; }
+
+/* Tekst tylko dla czytników ekranu */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }

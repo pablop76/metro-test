@@ -8,7 +8,7 @@ import CategoryBar from "./CategoryBar";
 import Icon from "../icon/Icon";
 import { MIN_QUESTIONS_FOR_STATS, PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
 import { getQuestionId, getScorePercentage } from "../../utils/quizUtils";
-import { scoreSession } from "../../utils/session";
+import { countsToHistory, scoreSession } from "../../utils/session";
 
 const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTest }) => {
   const { questions, answers, mode, kind } = session;
@@ -48,7 +48,7 @@ const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTes
           <h2>{isLearning ? "Koniec nauki" : passed ? "Zaliczone" : "Niezaliczone"}</h2>
           <p>{correct} z {total} poprawnych{!isLearning && ` · próg ${PASS_THRESHOLD}%`}</p>
           {signalError && <p className="text-bad">Błąd z sygnalizacji oznacza niezaliczenie, niezależnie od wyniku.</p>}
-          {!isLearning && (kind !== "normal" || total < MIN_QUESTIONS_FOR_STATS) && (
+          {!isLearning && !countsToHistory(session) && (
             <p className="hint">
               {kind !== "normal" ? "Powtórki nie trafiają do historii." : `Do historii trafiają testy od ${MIN_QUESTIONS_FOR_STATS} pytań.`}
             </p>

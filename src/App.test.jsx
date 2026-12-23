@@ -1,5 +1,5 @@
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
 
 // jsdom nie ma canvas
@@ -23,6 +23,11 @@ beforeEach(() => {
     'fetch',
     vi.fn(() => Promise.resolve({ ok: true, json: () => Promise.resolve(QUESTIONS) }))
   );
+});
+
+afterEach(() => {
+  vi.useRealTimers();
+  vi.restoreAllMocks();
 });
 
 describe('App', () => {
@@ -97,12 +102,54 @@ describe('App', () => {
     expect(screen.getByText('Pytanie 2 z 2')).toBeInTheDocument();
     expect(screen.queryByRole('status')).toBeNull();
   });
+
+  it('nauka: zła odpowiedź blokuje tylko swój przycisk, dobra sama prowadzi dalej, bez wpisu w historii', async () => {
+    // 20 pytań, bo tyle wystarcza, żeby zwykły test trafił do historii
+    const questions = Array.from({ length: 20 }, (_, i) => ({ id: `n${i}`, question: `Nauka ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: ['sop'] }));
+    fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions }) });
+    render(<App />);
+    await screen.findByText('SOP');
+    fireEvent.click(screen.getByRole('radio', { name: 'Nauka' }));
+    fireEvent.click(screen.getByRole('button', { name: /Rozpocznij naukę/ }));
+
+    vi.useFakeTimers();
+    fireEvent.click(screen.getByText('zła'));
+    expect(screen.getByText('zła').closest('button')).toBeDisabled();
+    expect(screen.getByText('inna').closest('button')).toBeEnabled();
+    act(() => vi.advanceTimersByTime(1000));
+    expect(screen.getByText('Pytanie 1 z 20')).toBeInTheDocument();
+
+    for (let i = 0; i < 20; i++) {
+      fireEvent.click(screen.getByText('dobra'));
+      act(() => vi.advanceTimersByTime(1000));
+    }
+    expect(screen.getByRole('heading', { name: 'Koniec nauki' })).toBeInTheDocument();
+    expect(localStorage.getItem('session-history')).toBeNull();
+  });
 });
 
 describe('egzamin', () => {
   const EXAM = Array.from({ length: 40 }, (_, i) => ({
     id: `e${i}`, question: `Egzamin ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: [i < 10 ? 'sygnalizacja' : 'sop'],
   }));
+
+  it('przerwany egzamin znika dopiero po potwierdzeniu', async () => {
+    fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions: EXAM }) });
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValue(false);
+    render(<App />);
+    fireEvent.click(await screen.findByRole('button', { name: /Tryb egzaminu/ }));
+    fireEvent.click(screen.getByText('dobra'));
+    fireEvent.click(screen.getByRole('button', { name: /Przerwij/ }));
+
+    fireEvent.click(screen.getByRole('button', { name: /Rozpocznij test/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Zacznij od nowa/ }));
+    expect(confirm).toHaveBeenCalledTimes(2);
+    expect(screen.getByRole('button', { name: /Wznów egzamin/ })).toBeInTheDocument();
+
+    confirm.mockReturnValue(true);
+    fireEvent.click(screen.getByRole('button', { name: /Zacznij od nowa/ }));
+    expect(screen.queryByRole('button', { name: /Wznów egzamin/ })).toBeNull();
+  });
 
   it('nie zdradza odpowiedzi, pozwala je zmienić i liczy statystyki dopiero na końcu', async () => {
     fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions: EXAM }) });
@@ -114,7 +161,10 @@ describe('egzamin', () => {
     expect(localStorage.getItem('question-stats')).toBe('{}');
     fireEvent.click(screen.getByText('dobra'));
 
-    for (let i = 1; i < 40; i++) {
+    // Enter na klikniętej odpowiedzi też prowadzi dalej
+    fireEvent.keyDown(screen.getByText('dobra'), { key: 'Enter' });
+    fireEvent.click(screen.getByText('dobra'));
+    for (let i = 2; i < 40; i++) {
       fireEvent.click(screen.getByRole('button', { name: 'Następne' }));
       fireEvent.click(screen.getByText('dobra'));
     }

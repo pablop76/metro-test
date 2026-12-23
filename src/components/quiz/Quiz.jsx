@@ -29,7 +29,11 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
     if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open]")) return;
     const picked = order[Number(e.key) - 1];
     if (picked !== undefined && !isRevealed && !wrongClicks.includes(picked)) onAnswer(picked);
-    else if (e.key === "Enter" && isAnswered && mode !== "learning" && !e.target.closest?.("button, a")) goNext();
+    // Po kliknięciu myszą fokus zostaje na wybranej odpowiedzi, więc Enter na niej też prowadzi dalej
+    else if (e.key === "Enter" && isAnswered && mode !== "learning" && !e.target.closest?.("button:not(.is-chosen), a")) {
+      e.preventDefault();
+      goNext();
+    }
   };
   useEffect(() => {
     const handler = (e) => onKey.current(e);

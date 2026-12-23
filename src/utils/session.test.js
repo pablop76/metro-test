@@ -15,6 +15,12 @@ describe("scoreSession", () => {
     expect(result).toMatchObject({ correct: 3, percentage: 75, wrongIndexes: [2], signalError: false, passed: true });
   });
 
+  it("nie zalicza tuż pod progiem: 149 z 200 to 74,5%", () => {
+    const score = (good) => scoreSession(createSession(many(200), { answers: Object.fromEntries(Array.from({ length: good }, (_, i) => [i, 0])), finished: true }));
+    expect(score(149)).toMatchObject({ percentage: 74, passed: false });
+    expect(score(150)).toMatchObject({ percentage: 75, passed: true });
+  });
+
   it("jeden błąd z sygnalizacji oznacza niezaliczenie mimo 75%", () => {
     const result = scoreSession(createSession(four, { answers: { 0: 0, 1: 0, 2: 0, 3: 1 }, finished: true }));
     expect(result).toMatchObject({ percentage: 75, signalError: true, passed: false });

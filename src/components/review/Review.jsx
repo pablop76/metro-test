@@ -18,7 +18,7 @@ const Review = ({ questions, starredIds, onToggleStar, onStart, onStartStarred, 
         <>
           <div className="review-actions">
             <button type="button" className="btn btn--primary" onClick={onStart}><Icon name="play" size={18} filled />Powtórz trudne ({Math.min(questions.length, 30)})</button>
-            {starredCount > 0 && <button type="button" className="btn" onClick={onStartStarred}><Icon name="star" size={18} filled />Tylko z gwiazdką ({starredCount})</button>}
+            {starredCount > 0 && <button type="button" className="btn" onClick={onStartStarred}><Icon name="star" size={18} filled />Tylko z gwiazdką ({Math.min(starredCount, 30)})</button>}
           </div>
           <ul className="review-list">
             {questions.map((q) => {
