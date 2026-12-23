@@ -13,6 +13,8 @@
 
   --bg: #030a1c;
   --glow: #0b2f78;
+  --glow-opacity: 0.55;
+  --photo-opacity: 0.5;
   --surface: #0a1229;
   --surface-2: #131d3b;
   --line: #44557f;
@@ -89,10 +91,11 @@
 .light-mode {
   color-scheme: light;
 
-  --bg: #edf2fb;       --glow: #cfe0ff;
+  --bg: #dce7fa;       --glow: #7fabf5;
+  --glow-opacity: 0.75; --photo-opacity: 0.9;
   --surface: #ffffff;  --surface-2: #f1f5fc;
   --line: #8594b5;     --line-soft: #d5ddec;  --track: #d5ddec;
-  --text: #0f1a33;     --text-soft: #4a5878;
+  --text: #0f1a33;     --text-soft: #3a4765;
   --accent: #0f57d9;   --accent-deep: #0b47b5; --focus: #0f57d9;
   --gold: #855600;     --map-station-core: #ffffff;
   --logo-body: #10275a; --logo-window: #ffffff;
@@ -110,19 +113,19 @@
 }
 
 .light-mode.visual-industrial {
-  --bg: #e8f0f3; --glow: #c5dfe8; --accent: #0e7490; --accent-deep: #0b5d74; --focus: #0e7490;
+  --bg: #d9e8ee; --glow: #6fb3c9; --accent: #0e7490; --accent-deep: #0b5d74; --focus: #0e7490;
   --line: #6f95a5; --line-soft: #cddde4; --track: #cddde4; --logo-body: #0d3442;
 }
 
 .light-mode.visual-retro {
-  --bg: #f8eee0; --glow: #f3d3ae; --surface: #fffaf2; --surface-2: #f9efe1;
-  --accent: #b53a0a; --accent-deep: #932e07; --focus: #b53a0a; --text: #2c170c; --text-soft: #6b4d39;
+  --bg: #f5e4cd; --glow: #e8a765; --surface: #fffaf2; --surface-2: #f9efe1;
+  --accent: #b53a0a; --accent-deep: #932e07; --focus: #b53a0a; --text: #2c170c; --text-soft: #5f4331;
   --line: #a9856a; --line-soft: #e6d2ba; --track: #e6d2ba; --gold: #8a4a0c; --logo-body: #4a2110;
 }
 
 /* ===== TŁO ===== */
 /* Ciemne tło strony ustawia index.html */
-html:has(.light-mode) { background: #edf2fb; }
+html:has(.light-mode) { background: #dce7fa; }
 
 .app::before {
   content: "";
@@ -132,7 +135,7 @@ html:has(.light-mode) { background: #edf2fb; }
   background:
     radial-gradient(60vw 70vh at 0 60%, var(--glow), transparent 75%),
     radial-gradient(60vw 70vh at 100% 80%, var(--glow), transparent 75%);
-  opacity: 0.55;
+  opacity: var(--glow-opacity);
 }
 
 /* ===== PODSTAWY ===== */
@@ -698,17 +701,17 @@ main {
   .app::after {
     content: "";
     position: fixed;
-    inset: 0;
+    inset: 0 auto 0 0;
     z-index: -1;
+    width: calc((100vw - 724px) / 2);
     pointer-events: none;
-    --side: calc((100vw - 724px) / 2);
     background:
-      linear-gradient(90deg, transparent, var(--bg) var(--side)) left / var(--side) 100% no-repeat,
-      linear-gradient(var(--glow), var(--glow)) left / var(--side) 100% no-repeat,
+      linear-gradient(var(--glow), var(--glow)),
       url(./images/tlo-pociag.webp) left center / auto 100% no-repeat;
-    background-blend-mode: normal, color, normal;
-    clip-path: inset(0 calc(100% - var(--side)) 0 0);
-    opacity: 0.5;
+    background-blend-mode: color, normal;
+    -webkit-mask-image: linear-gradient(90deg, #000 20%, transparent);
+    mask-image: linear-gradient(90deg, #000 20%, transparent);
+    opacity: var(--photo-opacity);
   }
   .app {
     background: var(--bg) url(./images/tlo-linie.svg) right center / auto 100vh no-repeat fixed;
