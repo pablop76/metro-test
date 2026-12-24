@@ -44,9 +44,9 @@ const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTes
       <div className="card results-summary">
         <ScoreRing percentage={percentage} size={132} color={isLearning ? "var(--score-info)" : passed ? "var(--score-ok)" : "var(--score-bad)"} />
         <div>
-          <p className="field-label">{mode === "exam" ? "Egzamin próbny" : isLearning ? "Nauka" : "Test"}</p>
+          <p className="field-label">{mode === "exam" ? "Egzamin próbny" : kind === "daily" ? "Dzisiejsza nauka" : isLearning ? "Nauka" : "Test"}</p>
           <h2>{isLearning ? "Koniec nauki" : passed ? "Zaliczone" : "Niezaliczone"}</h2>
-          <p>{correct} z {total} poprawnych{!isLearning && ` · próg ${PASS_THRESHOLD}%`}</p>
+          <p>{isLearning ? `Za pierwszym razem: ${correct} z ${total}` : `${correct} z ${total} poprawnych · próg ${PASS_THRESHOLD}%`}</p>
           {signalError && <p className="text-bad">Błąd z sygnalizacji oznacza niezaliczenie, niezależnie od wyniku.</p>}
           {!isLearning && !countsToHistory(session) && (
             <p className="hint">
@@ -58,7 +58,7 @@ const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTes
           {!isLearning && wrongIndexes.length > 0 && (
             <button type="button" className="btn btn--primary" onClick={onReviewMistakes}><Icon name="repeat" size={20} />Powtórz błędy ({wrongIndexes.length})</button>
           )}
-          <button type="button" className="btn" onClick={onNewTest}><Icon name="play" size={18} filled />{mode === "exam" ? "Nowy egzamin" : "Nowy test"}</button>
+          <button type="button" className="btn" onClick={onNewTest}><Icon name="play" size={18} filled />{mode === "exam" ? "Nowy egzamin" : kind === "daily" ? "Kolejna porcja" : isLearning ? "Wróć na start" : "Nowy test"}</button>
           {!isLearning && <button type="button" className="btn" onClick={handleCopy}><Icon name={copied ? "check" : "clipboard"} size={18} />{copied ? "Skopiowano" : "Kopiuj wynik"}</button>}
         </div>
       </div>
@@ -71,9 +71,10 @@ const Results = ({ session, starredIds, onToggleStar, onReviewMistakes, onNewTes
         </div>
       )}
 
-      {!isLearning && wrongIndexes.length > 0 && (
+      {wrongIndexes.length > 0 && (
         <div className="card">
           <h3>Do poprawy ({wrongIndexes.length})</h3>
+          {isLearning && <p className="hint">Od jutra będą pierwsze w kolejce do nauki.</p>}
           <ol className="mistakes">
             {wrongIndexes.map((i) => {
               const q = questions[i];

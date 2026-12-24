@@ -7,6 +7,7 @@ import {
   getWeakestQuestions,
   getCategoryStats,
   getExamReadiness,
+  getSignalChance,
   migrateStorageToIds,
   remapPausedSession,
 } from "./quizUtils";
@@ -88,21 +89,38 @@ describe("statystyki pytań", () => {
     updateQuestionStat(SYMBOL_A, true);
     const stats = getCategoryStats(BASE);
     expect(stats.sygnalizacja.total).toBe(3);
-    expect(stats.sygnalizacja.correct).toBe(1);
+    expect(stats.sygnalizacja).toMatchObject({ seen: 1, known: 1, score: 33 });
   });
 
-  it("wynik pokazuje się dopiero od 10 odpowiedzi w kategorii i 40 do egzaminu", () => {
-    const base = [{ ...UNIQUE, category: ["linia2", "sop"] }];
-    const after = (correct) => {
-      localStorage.setItem(STORAGE_KEYS.questionStats, JSON.stringify({ q001: { correct, wrong: 0 } }));
-      return getExamReadiness(base);
-    };
-    const sop = (r) => r.categories.find((c) => c.key === "sop").score;
-    expect(sop(after(9))).toBeNull();
-    expect(sop(after(10))).toBe(100);
-    // Pytanie z dwóch kategorii liczy się raz
-    expect(after(39)).toMatchObject({ attempts: 39, readiness: null });
-    expect(after(40)).toMatchObject({ attempts: 40, readiness: 100 });
+  it("gotowość to część umianych pytań, a nie średnia z powtarzania tych samych", () => {
+    const base = Array.from({ length: 10 }, (_, i) => ({ ...UNIQUE, id: `q${i}`, category: ["linia2", "sop"] }));
+    base.push({ ...UNIQUE, id: "pik", category: ["piktogramy", "sop"] });
+    const sop = () => getExamReadiness(base).categories.find((c) => c.key === "sop");
+    expect(getExamReadiness(base)).toMatchObject({ readiness: null, seen: 0, total: 10 });
+
+    for (let i = 0; i < 40; i++) updateQuestionStat(base[0], true);
+    // Pytanie z dwóch kategorii liczy się raz, a oddzielne (piktogramy) wcale
+    expect(getExamReadiness(base)).toMatchObject({ readiness: 10, known: 1, seen: 1, total: 10 });
+    expect(sop()).toMatchObject({ score: 10, total: 10 });
+
+    updateQuestionStat(base[0], false);
+    expect(getExamReadiness(base)).toMatchObject({ readiness: 0, known: 0, seen: 1 });
+  });
+
+  it("odpowiedzi sprzed zapisywania dat liczą się według ostatniej", () => {
+    localStorage.setItem(STORAGE_KEYS.questionStats, JSON.stringify({
+      q010: { correct: 1, wrong: 5, wrongStreak: 0, correctStreak: 1, difficult: false },
+      q011: { correct: 5, wrong: 1, wrongStreak: 1, correctStreak: 0, difficult: false },
+    }));
+    expect(getExamReadiness(BASE)).toMatchObject({ known: 1, seen: 2, total: 4 });
+  });
+
+  it("szansa na bezbłędną sygnalizację spada z każdym nieumianym pytaniem", () => {
+    expect(getSignalChance({ known: 57, total: 57 })).toBe(100);
+    expect(getSignalChance({ known: 56, total: 57 })).toBe(82); // 47/57
+    expect(getSignalChance({ known: 46, total: 57 })).toBe(9);
+    expect(getSignalChance({ known: 9, total: 57 })).toBe(0);
+    expect(getSignalChance({ known: 3, total: 3 })).toBeNull();
   });
 });
 

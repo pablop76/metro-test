@@ -5,13 +5,13 @@ import QuestionText from "./QuestionText";
 import ScoreRing from "./ScoreRing";
 import StarButton from "./StarButton";
 import Icon from "../icon/Icon";
-import { getAnswerOrder, scoreSession } from "../../utils/session";
+import { UNKNOWN_CHOICE, getAnswerOrder, isRepeat, scoreSession } from "../../utils/session";
 
 const TITLES = { test: "Test", learning: "Nauka", exam: "Egzamin" };
-const KIND_TITLES = { weak: "Trudne pytania", mistakes: "Powtórka błędów" };
+const KIND_TITLES = { weak: "Trudne pytania", mistakes: "Powtórka błędów", daily: "Dzisiejsza nauka" };
 
-// Ekran pytania. `wrongClicks` = złe odpowiedzi kliknięte w trybie nauki (blokujemy tylko je).
-const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFinish, onFlag, onToggleStar, onExit }) => {
+// Ekran pytania
+const Quiz = ({ session, isStarred, onAnswer, onGoTo, onNext, onFinish, onFlag, onToggleStar, onExit }) => {
   const { questions, index, answers, flagged, mode, kind, hideAnswers } = session;
   const [showOverview, setShowOverview] = useState(false);
   const question = questions[index];
@@ -20,7 +20,10 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
   const isAnswered = index in answers;
   const isRevealed = isAnswered && !hideAnswers;
   const isLast = index + 1 === questions.length;
-  const { total, answered, correct, wrongIndexes, percentage } = scoreSession(session);
+  const isCorrect = chosen === question.correct;
+  const isLearning = mode === "learning";
+  const title = isLearning && isRepeat(session) ? "Powtórka po błędzie" : KIND_TITLES[kind] || TITLES[mode];
+  const { answered, correct, wrongIndexes, percentage } = scoreSession(session);
   const goNext = hideAnswers && isLast ? () => setShowOverview(true) : onNext;
 
   // 1/2/3 → odpowiedź, Enter → dalej. Ref trzyma funkcje z bieżącego renderu.
@@ -28,9 +31,9 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
   onKey.current = (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open]")) return;
     const picked = order[Number(e.key) - 1];
-    if (picked !== undefined && !isRevealed && !wrongClicks.includes(picked)) onAnswer(picked);
+    if (picked !== undefined && !isRevealed) onAnswer(picked);
     // Po kliknięciu myszą fokus zostaje na wybranej odpowiedzi, więc Enter na niej też prowadzi dalej
-    else if (e.key === "Enter" && isAnswered && mode !== "learning" && !e.target.closest?.("button:not(.is-chosen), a")) {
+    else if (e.key === "Enter" && isAnswered && !e.target.closest?.("button:not(.is-chosen), a")) {
       e.preventDefault();
       goNext();
     }
@@ -45,8 +48,8 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
 
   const answerState = (i) => {
     if (hideAnswers) return i === chosen ? "is-chosen" : "";
-    if (i === question.correct && (isAnswered || mode === "learning")) return "is-correct";
-    if (i === chosen || wrongClicks.includes(i)) return "is-wrong";
+    if (isAnswered && i === question.correct) return "is-correct";
+    if (i === chosen) return "is-wrong";
     return "";
   };
 
@@ -57,9 +60,9 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
           <Icon name="close" />
         </button>
         <div className="quiz-progress">
-          <p><strong>Pytanie {index + 1} z {total}</strong><span>{KIND_TITLES[kind] || TITLES[mode]}</span></p>
-          <div className="bar" role="progressbar" aria-label="Postęp" aria-valuemin={0} aria-valuemax={total} aria-valuenow={answered}>
-            <div style={{ width: `${(answered / total) * 100}%` }} />
+          <p><strong>Pytanie {index + 1} z {questions.length}</strong><span>{title}</span></p>
+          <div className="bar" role="progressbar" aria-label="Postęp" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={answered}>
+            <div style={{ width: `${(answered / questions.length) * 100}%` }} />
           </div>
         </div>
         {hideAnswers && (
@@ -96,7 +99,7 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
                 key={originalIndex}
                 className={`answer ${state}`}
                 onClick={() => onAnswer(originalIndex)}
-                disabled={isRevealed || wrongClicks.includes(originalIndex)}
+                disabled={isRevealed}
                 aria-pressed={hideAnswers ? originalIndex === chosen : undefined}
               >
                 <span className="answer-number">
@@ -106,6 +109,9 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
               </button>
             );
           })}
+          {isLearning && !isAnswered && (
+            <button type="button" className="btn" onClick={() => onAnswer(UNKNOWN_CHOICE)}>Nie wiem, pokaż odpowiedź</button>
+          )}
           <p className="kbd-hint">Klawisze: 1, 2, 3 wybór · Enter dalej</p>
           {mode === "test" && (
             <div className="score">
@@ -125,12 +131,17 @@ const Quiz = ({ session, wrongClicks, isStarred, onAnswer, onGoTo, onNext, onFin
           </button>
         </div>
       ) : (
-        isRevealed && mode !== "learning" && (
-          <div className={`action-bar ${chosen === question.correct ? "is-correct" : "is-wrong"}`}>
+        isRevealed && (
+          <div className={`action-bar ${isCorrect ? "is-correct" : "is-wrong"}`}>
             <p role="status">
-              {chosen === question.correct
+              {isCorrect
                 ? "Prawidłowa odpowiedź"
-                : <>Błędna odpowiedź<small>Prawidłowa: nr {order.indexOf(question.correct) + 1}</small></>}
+                : (
+                  <>
+                    {chosen === UNKNOWN_CHOICE ? "Zapamiętaj" : "Błędna odpowiedź"}
+                    <small>Prawidłowa: nr {order.indexOf(question.correct) + 1}{isLearning && ". Pytanie zaraz wróci."}</small>
+                  </>
+                )}
             </p>
             <button type="button" className="btn btn--primary" onClick={goNext} autoFocus>
               {isLast ? "Zobacz wynik" : "Następne"}<Icon name="right" size={20} />

@@ -1,4 +1,4 @@
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
 
@@ -26,7 +26,6 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  vi.useRealTimers();
   vi.restoreAllMocks();
 });
 
@@ -120,29 +119,62 @@ describe('App', () => {
     expect(screen.getByRole('button', { name: /Wznów test/ })).toBeInTheDocument();
   });
 
-  it('nauka: zła odpowiedź blokuje tylko swój przycisk, dobra sama prowadzi dalej, bez wpisu w historii', async () => {
+  describe('nauka', () => {
     // 20 pytań, bo tyle wystarcza, żeby zwykły test trafił do historii
-    const questions = Array.from({ length: 20 }, (_, i) => ({ id: `n${i}`, question: `Nauka ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: ['sop'] }));
-    fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions }) });
-    render(<App />);
-    await screen.findByText('SOP');
-    fireEvent.click(screen.getByRole('radio', { name: 'Nauka' }));
-    fireEvent.click(screen.getByRole('button', { name: /Rozpocznij naukę/ }));
+    const LEARNING = Array.from({ length: 20 }, (_, i) => ({ id: `n${i}`, question: `Nauka ${i}`, content: ['dobra', 'zła', 'inna'], correct: 0, category: ['sop'] }));
+    const current = () => screen.getByRole('heading', { name: /^Nauka \d+$/ }).textContent;
+    const next = () => fireEvent.click(screen.getByRole('button', { name: /Następne|Zobacz wynik/ }));
 
-    vi.useFakeTimers();
-    fireEvent.click(screen.getByText('zła'));
-    expect(screen.getByText('zła').closest('button')).toBeDisabled();
-    expect(screen.getByText('inna').closest('button')).toBeEnabled();
-    act(() => vi.advanceTimersByTime(1000));
-    expect(screen.getByText('Pytanie 1 z 20')).toBeInTheDocument();
+    beforeEach(() => fetch.mockResolvedValue({ ok: true, json: () => Promise.resolve({ questions: LEARNING }) }));
 
-    for (let i = 0; i < 20; i++) {
-      fireEvent.click(screen.getByText('dobra'));
-      act(() => vi.advanceTimersByTime(1000));
-    }
-    expect(screen.getByRole('heading', { name: 'Koniec nauki' })).toBeInTheDocument();
-    expect(localStorage.getItem('session-history')).toBeNull();
-    expect(localStorage.getItem('question-stats')).toBe('{}');
+    it('„Dzisiejsza nauka”: najpierw odpowiedź, a pytanie z błędem wraca i nie poprawia statystyk', async () => {
+      render(<App />);
+      fireEvent.click(await screen.findByRole('button', { name: /Dzisiejsza nauka: 20 pyt\.\s*nowe: 20/ }));
+      expect(document.querySelector('.is-correct')).toBeNull();
+
+      const missed = current();
+      fireEvent.click(screen.getByText('zła'));
+      expect(screen.getByRole('status')).toHaveTextContent(/Błędna odpowiedź.*Pytanie zaraz wróci/);
+      expect(screen.getByText('dobra').closest('button')).toHaveClass('is-correct');
+      next();
+      const unknown = current();
+      fireEvent.click(screen.getByRole('button', { name: /Nie wiem/ }));
+      expect(screen.getByRole('status')).toHaveTextContent('Zapamiętaj');
+      next();
+
+      const seen = [];
+      for (let i = 0; i < 20; i++) {
+        seen.push(current());
+        fireEvent.click(screen.getByText('dobra'));
+        next();
+      }
+      expect(seen.slice(3, 5)).toEqual([missed, unknown]);
+      expect(screen.getByRole('heading', { name: 'Koniec nauki' })).toBeInTheDocument();
+      expect(screen.getByText('Za pierwszym razem: 18 z 20')).toBeInTheDocument();
+      expect(localStorage.getItem('session-history')).toBeNull();
+
+      const stats = JSON.parse(localStorage.getItem('question-stats'));
+      expect(Object.values(stats).filter((s) => s.correct === 1 && s.wrong === 0 && s.level === 1)).toHaveLength(18);
+      expect(stats[missed.replace('Nauka ', 'n')]).toMatchObject({ correct: 0, wrong: 1, level: 0 });
+
+      // Wszystko odpowiedziane, więc na dziś nic nie zostało
+      fireEvent.click(screen.getByRole('button', { name: 'Kolejna porcja' }));
+      expect(screen.getByText('Na dziś wszystko powtórzone.')).toBeInTheDocument();
+    });
+
+    it('tryb Nauka działa tak samo na wybranym zakresie i daje się wznowić po błędzie', async () => {
+      render(<App />);
+      await screen.findByText('SOP');
+      fireEvent.click(screen.getByRole('radio', { name: 'Nauka' }));
+      fireEvent.click(screen.getByRole('button', { name: /Rozpocznij naukę/ }));
+      const missed = current();
+      fireEvent.click(screen.getByText('zła'));
+      fireEvent.click(screen.getByRole('button', { name: /Przerwij/ }));
+      fireEvent.click(screen.getByRole('button', { name: /Wznów naukę: pytanie 2\/21/ }));
+      for (let i = 0; i < 4; i++) { fireEvent.click(screen.getByText('dobra')); next(); }
+      expect(current()).toBe(missed);
+      expect(screen.getByText('Powtórka po błędzie')).toBeInTheDocument();
+    });
   });
 });
 

@@ -369,6 +369,9 @@ main {
 .btn--resume span { flex: 1; }
 .btn--resume time { font-size: 0.8125rem; font-weight: 500; white-space: nowrap; }
 
+.start-daily { padding-bottom: 16px; border-bottom: 1px solid var(--line-soft); }
+.start-daily .btn { min-height: 64px; font-size: 1.0625rem; }
+
 .limit label { line-height: 1.3; }
 .limit { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
 .limit select {

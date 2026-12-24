@@ -21,8 +21,8 @@ import {
   migrateStorageToIds, savePausedSession, saveSession, toggleStarred, updateQuestionStat,
 } from "./utils/quizUtils";
 import {
-  countByCategory, countsToHistory, createSession, drawExam, filterPool, getDifficultPool,
-  restoreSession, resumeIndex, scoreSession, toHistoryEntry,
+  UNKNOWN_CHOICE, countByCategory, countsToHistory, createSession, drawDaily, drawExam, drawLearning, filterPool,
+  getDifficultPool, isRepeat, repeatLater, restoreSession, resumeIndex, scoreSession, toHistoryEntry,
 } from "./utils/session";
 import oklaski from "./sound/oklaski.mp3";
 import smiech from "./sound/smiech.mp3";
@@ -30,7 +30,6 @@ import smiech from "./sound/smiech.mp3";
 const VIEWS = ["start", "powtorki", "statystyki", "historia", "mapa", "test", "lektor"];
 const DEFAULT_LIMIT = 30;
 const MAX_DIFFICULT = 30;
-const LEARNING_NEXT_DELAY_MS = 700;
 
 // Ekran jest w adresie (#mapa), więc „Wstecz” w telefonie wraca na poprzedni ekran zamiast zamykać aplikację
 const readView = () => {
@@ -64,11 +63,9 @@ function App() {
 
   const [session, setSession] = useState(null);
   const [paused, setPaused] = useState(null);
-  const [wrongClicks, setWrongClicks] = useState([]); // tryb nauki: złe odpowiedzi w bieżącym pytaniu
   const [lektorQuestions, setLektorQuestions] = useState(null);
 
   const sound = useRef(typeof Audio !== "undefined" ? { good: new Audio(oklaski), bad: new Audio(smiech) } : null);
-  const nextTimer = useRef(null);
 
   const pool = useMemo(() => filterPool(allQuestions, test, search, starredIds), [allQuestions, test, search, starredIds]);
   const categoryLimits = useMemo(() => countByCategory(allQuestions, starredIds), [allQuestions, starredIds]);
@@ -128,14 +125,11 @@ function App() {
 
   const start = (questions, options) => {
     if (!questions?.length || !canDropExam()) return;
-    clearTimeout(nextTimer.current);
-    setWrongClicks([]);
     setSession(createSession(questions, options));
     go("test");
   };
 
-  const startFromPool = (questions, amount, categories, sessionMode = "test") =>
-    start(draw(questions, amount), { mode: sessionMode, categories });
+  const startFromPool = (questions, amount, categories) => start(draw(questions, amount), { categories });
 
   const handleStart = () => {
     if (mode === "lektor") {
@@ -143,7 +137,14 @@ function App() {
       go("lektor");
       return;
     }
-    startFromPool(pool, count, test, mode);
+    if (mode === "learning") start(drawLearning(pool, count), { mode, categories: test });
+    else startFromPool(pool, count, test);
+  };
+
+  const startDaily = () => {
+    const { questions } = drawDaily(allQuestions);
+    if (questions.length) start(questions, { mode: "learning", kind: "daily" });
+    else go("start");
   };
 
   const startExam = () => start(drawExam(allQuestions), { mode: "exam", hideAnswers: true });
@@ -186,8 +187,6 @@ function App() {
   };
 
   const goTo = (current, index) => {
-    clearTimeout(nextTimer.current);
-    setWrongClicks([]);
     if (index < current.questions.length) commit({ ...current, index });
     else finish(current);
   };
@@ -210,17 +209,11 @@ function App() {
     if (hideAnswers) return commit(next);
     if (index in answers) return;
 
-    const question = questions[index];
-    const isCorrect = choice === question.correct;
-    // Nauka podświetla dobrą odpowiedź, więc jej kliknięcie nie świadczy o wiedzy i nie wchodzi do statystyk
-    if (session.mode !== "learning") updateQuestionStat(question, isCorrect);
-
-    // Nauka: blokujemy tylko kliknięty zły przycisk, użytkownik szuka poprawnej
-    if (session.mode === "learning" && !isCorrect) return setWrongClicks((prev) => [...prev, choice]);
-
-    playResult(isCorrect);
-    commit(next);
-    if (session.mode === "learning") nextTimer.current = setTimeout(() => goTo(next, index + 1), LEARNING_NEXT_DELAY_MS);
+    const isCorrect = choice === questions[index].correct;
+    // Powtórka w tej samej sesji jest tuż po obejrzeniu odpowiedzi, więc nie świadczy o wiedzy
+    if (!isRepeat(session)) updateQuestionStat(questions[index], isCorrect);
+    if (choice !== UNKNOWN_CHOICE) playResult(isCorrect);
+    commit(session.mode === "learning" && !isCorrect ? repeatLater(next) : next);
   };
 
   const handleFlag = () => {
@@ -236,7 +229,6 @@ function App() {
 
   const handleDiscard = () => {
     if (!canDropExam()) return;
-    clearTimeout(nextTimer.current);
     clearPausedSession();
     setPaused(null);
     setSession(null);
@@ -282,7 +274,7 @@ function App() {
           starredIds={starredIds}
           onToggleStar={handleToggleStar}
           onReviewMistakes={startMistakes}
-          onNewTest={session.mode === "exam" ? startExam : () => go("start")}
+          onNewTest={session.mode === "exam" ? startExam : session.kind === "daily" ? startDaily : () => go("start")}
         />
       );
     }
@@ -290,7 +282,6 @@ function App() {
       return (
         <Quiz
           session={session}
-          wrongClicks={wrongClicks}
           isStarred={starredIds.has(getQuestionId(session.questions[session.index]))}
           onAnswer={handleAnswer}
           onGoTo={(index) => goTo(session, index)}
@@ -328,6 +319,7 @@ function App() {
         paused={paused} onResume={handleResume} onDiscard={handleDiscard}
         readiness={getExamReadiness(allQuestions)}
         difficultCount={Math.min(getDifficultPool(allQuestions, starredIds).length, MAX_DIFFICULT)}
+        daily={drawDaily(allQuestions)} onDaily={startDaily}
         onStart={handleStart} onExam={startExam} onReadiness={() => go("statystyki")} onDifficult={startDifficult}
       >
         {search.trim() && <FoundQuestions key={search} questions={pool} starredIds={starredIds} onToggleStar={handleToggleStar} onAnswer={handleFoundAnswer} />}

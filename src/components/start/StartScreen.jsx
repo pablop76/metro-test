@@ -8,10 +8,11 @@ import { resumeIndex } from "../../utils/session";
 const MODES = { test: "Test", learning: "Nauka", lektor: "Lektor" };
 const MODE_HINTS = {
   test: "Wynik po każdej odpowiedzi.",
-  learning: "Prawidłowa odpowiedź jest zaznaczona.",
+  learning: "Najpierw odpowiadasz, potem widzisz rozwiązanie. Pytanie z błędem wraca, aż odpowiesz dobrze.",
   lektor: "Słuchasz pytań i prawidłowych odpowiedzi.",
 };
 const START_LABELS = { test: "Rozpocznij test", learning: "Rozpocznij naukę", lektor: "Włącz lektora" };
+const RESUME_LABELS = { test: "test", learning: "naukę", exam: "egzamin" };
 const LIMITS = [5, 10, 20, 30, 40, 60, 100, 200];
 
 const formatDate = (iso) =>
@@ -21,7 +22,7 @@ const StartScreen = ({
   mode, onMode, limit, onLimit, poolSize, count,
   test, onTest, categoryLimits, search, onSearch,
   paused, onResume, onDiscard,
-  readiness, difficultCount, onStart, onExam, onReadiness, onDifficult, children,
+  readiness, difficultCount, daily, onDaily, onStart, onExam, onReadiness, onDifficult, children,
 }) => {
   const position = paused && Math.min(resumeIndex(paused) + 1, paused.questions.length);
 
@@ -31,12 +32,26 @@ const StartScreen = ({
         <div className="resume">
           <button type="button" className="btn btn--resume" onClick={onResume}>
             <Icon name="play" size={20} filled />
-            <span>Wznów {paused.mode === "exam" ? "egzamin" : "test"}: pytanie {position}/{paused.questions.length}</span>
+            <span>Wznów {RESUME_LABELS[paused.mode]}: pytanie {position}/{paused.questions.length}</span>
             {paused.savedAt && <time dateTime={paused.savedAt}>{formatDate(paused.savedAt)}</time>}
           </button>
           <button type="button" className="btn" onClick={onDiscard}><Icon name="refresh" size={18} />Zacznij od nowa</button>
         </div>
       )}
+
+      <div className="start-daily">
+        {daily.questions.length > 0 ? (
+          <button type="button" className="btn btn--primary btn--block" onClick={onDaily}>
+            <Icon name="repeat" size={20} />
+            <span>
+              Dzisiejsza nauka: {daily.questions.length} pyt.
+              <small>{[daily.reviews > 0 && `Powtórki: ${daily.reviews}`, daily.fresh > 0 && `nowe: ${daily.fresh}`].filter(Boolean).join(" · ")}</small>
+            </span>
+          </button>
+        ) : (
+          <p>Na dziś wszystko powtórzone.</p>
+        )}
+      </div>
 
       <Segmented label="Tryb" name="mode" options={MODES} value={mode} onChange={onMode} />
       <p className="hint">{MODE_HINTS[mode]}</p>

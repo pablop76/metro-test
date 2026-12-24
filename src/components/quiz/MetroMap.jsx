@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import Icon from "../icon/Icon";
-import { EXAM_TOTAL_COUNT, MIN_ANSWERS_FOR_SCORE, PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
+import { PASS_THRESHOLD, SHORT_LABELS } from "../../constants";
 import { getCategoryStats, getExamReadiness, scoreColor } from "../../utils/quizUtils";
 
 // Układ pionowy: mieści się na telefonie bez przewijania w bok i bez zmniejszania liter
@@ -100,10 +100,10 @@ const MetroMap = ({ allQuestions, onPractice }) => {
             <h3>{labelOf(shown)}</h3>
             <p style={{ color: scoreColor(shownScore) }}><strong>{shownScore === null ? "Brak wyniku" : `${shownScore}%`}</strong></p>
             {shown === EXAM ? (
-              <p className="hint">{shownScore === null ? `Wynik pokaże się po ${EXAM_TOTAL_COUNT} odpowiedziach w testach lub egzaminach.` : shownScore >= PASS_THRESHOLD ? "Średnia powyżej progu." : "Średnia poniżej progu. Ćwicz dalej."}</p>
+              <p className="hint">{shownScore === null ? "Wynik pokaże się po pierwszych odpowiedziach." : "Tyle pytań egzaminacyjnych umiesz."}</p>
             ) : (
               <>
-                {shownStats && <p className="hint">Poprawne: {shownStats.correct} · błędne: {shownStats.wrong} · pytania w kategorii: {shownStats.total}</p>}
+                {shownStats && <p className="hint">Umiesz {shownStats.known} z {shownStats.total} pytań</p>}
                 {shownStats && <button type="button" className="btn btn--primary btn--block" onClick={() => onPractice(shown)}><Icon name="play" size={18} filled />Ćwicz tę kategorię</button>}
               </>
             )}
@@ -112,7 +112,7 @@ const MetroMap = ({ allQuestions, onPractice }) => {
             <li><i style={{ background: "var(--score-ok)" }} />Opanowane, od 75%</li>
             <li><i style={{ background: "var(--score-warn)" }} />W trakcie, 50–74%</li>
             <li><i style={{ background: "var(--score-bad)" }} />Wymaga pracy, poniżej 50%</li>
-            <li><i style={{ background: "var(--score-none)" }} />Brak wyniku, poniżej {MIN_ANSWERS_FOR_SCORE} odpowiedzi</li>
+            <li><i style={{ background: "var(--score-none)" }} />Jeszcze bez odpowiedzi</li>
           </ul>
         </div>
       </div>

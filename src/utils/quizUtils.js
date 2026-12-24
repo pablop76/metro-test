@@ -1,4 +1,5 @@
-import { EXAM_CATEGORIES, EXAM_TOTAL_COUNT, MIN_ANSWERS_FOR_SCORE, PASS_THRESHOLD, SCHEMA_VERSION, SEPARATE_CATEGORIES, STORAGE_KEYS } from "../constants";
+import { EXAM_CATEGORIES, EXAM_SYGNALIZACJA_COUNT, PASS_THRESHOLD, SCHEMA_VERSION, SEPARATE_CATEGORIES, STORAGE_KEYS } from "../constants";
+import { isKnown, schedule } from "./schedule";
 
 /**
  * Losuje `counter` pytań z tablicy bez powtórzeń (Fisher-Yates shuffle variant)
@@ -155,29 +156,33 @@ export const updateQuestionStat = (question, isCorrect) => {
     s.correctStreak = 0;
     if (s.wrongStreak >= 2) s.difficult = true;
   }
+  Object.assign(s, schedule(s, isCorrect));
   localStorage.setItem(STORAGE_KEYS.questionStats, JSON.stringify(stats));
 };
 
-// Null przy zbyt małej liczbie odpowiedzi: 3 dobre z 3 to jeszcze nie „100%, gotowy na egzamin”
-const scoreFrom = (correct, wrong, minAnswers) =>
-  correct + wrong >= minAnswers ? getScorePercentage(correct, correct + wrong) : null;
+// Wynik = jaka część pytań jest umiana, a nie średnia z kliknięć: 8 pytań powtórzonych
+// po 5 razy to nadal 8 pytań. Null, dopóki nie ma żadnej odpowiedzi.
+const summarize = (questions, stats) => {
+  const answered = questions.map((q) => stats[getQuestionId(q)]).filter(Boolean);
+  const known = answered.filter(isKnown).length;
+  return {
+    total: questions.length,
+    seen: answered.length,
+    known,
+    score: answered.length ? getScorePercentage(known, questions.length) : null,
+  };
+};
+
+export const separateCategoriesOf = (q) => q.category.filter((c) => SEPARATE_CATEGORIES.includes(c));
 
 export const getCategoryStats = (allQuestions) => {
   const stats = getQuestionStats();
-  const result = {};
+  const groups = {};
   allQuestions.forEach((q) => {
-    const s = stats[getQuestionId(q)];
-    q.category.forEach((cat) => {
-      if (!result[cat]) result[cat] = { total: 0, correct: 0, wrong: 0 };
-      result[cat].total++;
-      if (s) {
-        result[cat].correct += s.correct || 0;
-        result[cat].wrong += s.wrong || 0;
-      }
-    });
+    const separate = separateCategoriesOf(q);
+    (separate.length ? separate : q.category).forEach((c) => { (groups[c] ??= []).push(q); });
   });
-  Object.values(result).forEach((c) => { c.score = scoreFrom(c.correct, c.wrong, MIN_ANSWERS_FOR_SCORE); });
-  return result;
+  return Object.fromEntries(Object.entries(groups).map(([key, list]) => [key, summarize(list, stats)]));
 };
 
 export const getWeakestQuestions = (allQuestions) => {
@@ -194,21 +199,31 @@ export const getWeakestQuestions = (allQuestions) => {
 };
 
 /**
- * Gotowość do egzaminu: skuteczność we wszystkich pytaniach egzaminacyjnych, każde liczone raz,
- * nawet gdy należy do kilku kategorii. `score` i `readiness` są null, gdy odpowiedzi jest za mało.
+ * Szansa (%), że egzamin wylosuje z sygnalizacji same umiane pytania. Jeden błąd z tej kategorii
+ * oznacza niezaliczenie, więc 80% umianych to tylko ok. 9% szansy.
+ */
+export const getSignalChance = ({ known, total }) => {
+  if (total < EXAM_SYGNALIZACJA_COUNT) return null;
+  let chance = 1;
+  for (let i = 0; i < EXAM_SYGNALIZACJA_COUNT; i++) chance *= Math.max(0, known - i) / (total - i);
+  return Math.floor(chance * 100);
+};
+
+/**
+ * Gotowość do egzaminu: część umianych pytań egzaminacyjnych, każde liczone raz,
+ * nawet gdy należy do kilku kategorii. `score` i `readiness` są null, gdy nie ma odpowiedzi.
  */
 export const getExamReadiness = (allQuestions) => {
   const byCategory = getCategoryStats(allQuestions);
-  const categories = EXAM_CATEGORIES.map((key) => ({ key, total: 0, score: null, ...byCategory[key] }));
-  const stats = getQuestionStats();
-  const examQuestions = allQuestions.filter((q) => !q.category.some((c) => SEPARATE_CATEGORIES.includes(c)));
-  const sum = (field) => examQuestions.reduce((s, q) => s + (stats[getQuestionId(q)]?.[field] || 0), 0);
-  const correct = sum("correct");
-  const wrong = sum("wrong");
+  const categories = EXAM_CATEGORIES.map((key) => ({ key, total: 0, seen: 0, known: 0, score: null, ...byCategory[key] }));
+  const { total, seen, known, score } = summarize(allQuestions.filter((q) => !separateCategoriesOf(q).length), getQuestionStats());
   return {
     categories,
-    attempts: correct + wrong,
-    readiness: scoreFrom(correct, wrong, EXAM_TOTAL_COUNT),
+    total,
+    seen,
+    known,
+    readiness: score,
+    signalChance: getSignalChance(categories.find((c) => c.key === "sygnalizacja")),
     weakest: categories.filter((c) => c.score !== null && c.score < PASS_THRESHOLD).sort((a, b) => a.score - b.score)[0] || null,
   };
 };

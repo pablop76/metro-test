@@ -1,5 +1,8 @@
-import { beforeEach, describe, expect, it } from "vitest";
-import { countByCategory, countsToHistory, createSession, drawExam, filterPool, getAnswerOrder, getDifficultPool, restoreSession, resumeIndex, scoreSession } from "./session";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  countByCategory, countsToHistory, createSession, drawDaily, drawExam, drawLearning, filterPool, getAnswerOrder,
+  getDifficultPool, isRepeat, repeatLater, restoreSession, resumeIndex, scoreSession,
+} from "./session";
 import { updateQuestionStat } from "./quizUtils";
 
 const Q = (id, category = ["sop"], correct = 0) => ({ id, question: `Pytanie ${id}`, content: ["a", "b", "c"], correct, category });
@@ -69,6 +72,71 @@ describe("pule pytań", () => {
     expect(exam.filter((q) => q.category.includes("sygnalizacja"))).toHaveLength(10);
     expect(exam.some((q) => q.category.includes("81"))).toBe(false);
     expect(drawExam(many(50, ["sop"]))).toBeNull();
+  });
+});
+
+describe("nauka", () => {
+  const ids = (list) => list.map((q) => q.id);
+  const setDay = (day) => vi.setSystemTime(new Date(2027, 0, day, 12));
+  beforeEach(() => { vi.useFakeTimers(); setDay(1); });
+  afterEach(() => vi.useRealTimers());
+
+  it("porcja na dziś: same nowe, potem powtórki, a jutrzejsze jeszcze nie", () => {
+    const base = [...many(3), Q("pik", ["piktogramy"])];
+    expect(drawDaily(base)).toMatchObject({ fresh: 3, reviews: 0 });
+
+    updateQuestionStat(base[0], false);
+    updateQuestionStat(base[1], true);
+    expect(ids(drawDaily(base).questions)).toEqual(["q2"]);
+
+    setDay(2);
+    const daily = drawDaily(base);
+    expect(daily).toMatchObject({ fresh: 1, reviews: 2 });
+    expect(ids(daily.questions).sort()).toEqual(["q0", "q1", "q2"]);
+  });
+
+  it("zaległe powtórki nie wypierają nowych: 5 z 20 miejsc, a błędy mają pierwszeństwo", () => {
+    const base = many(60);
+    base.slice(0, 40).forEach((q, i) => updateQuestionStat(q, i >= 10));
+    setDay(9);
+    const { questions, fresh, reviews } = drawDaily(base);
+    expect({ fresh, reviews }).toEqual({ fresh: 5, reviews: 15 });
+    expect(ids(questions)).toEqual(expect.arrayContaining(ids(base.slice(0, 10))));
+    expect(new Set(ids(questions)).size).toBe(20);
+  });
+
+  it("pytania sprzed zapisywania dat: błędne od razu, umiane po nowych", () => {
+    const base = many(30);
+    localStorage.setItem("question-stats", JSON.stringify({ q0: { correct: 0, wrong: 1, correctStreak: 0 }, q1: { correct: 3, wrong: 0, correctStreak: 3 } }));
+    const picked = ids(drawDaily(base).questions);
+    expect(picked).toContain("q0");
+    expect(picked).not.toContain("q1");
+    expect(ids(drawDaily(base.slice(0, 2)).questions).sort()).toEqual(["q0", "q1"]);
+  });
+
+  it("nauka z wybranego zakresu daje pełny zestaw, nawet gdy na dziś nic nie zostało", () => {
+    const base = many(5);
+    base.forEach((q) => updateQuestionStat(q, true));
+    expect(drawDaily(base).questions).toEqual([]);
+    expect(drawLearning(base, 5)).toHaveLength(5);
+  });
+
+  it("pytanie z błędem wraca po 4 innych, a odpowiedzi na ekranie się nie przestawiają", () => {
+    const session = createSession(many(10), { mode: "learning", index: 2 });
+    const order = getAnswerOrder(session);
+    const next = repeatLater(session);
+    expect(ids(next.questions)).toEqual(["q0", "q1", "q2", "q3", "q4", "q5", "q6", "q2", "q7", "q8", "q9"]);
+    expect(getAnswerOrder(next)).toEqual(order);
+    expect(isRepeat(next)).toBe(false);
+    expect(isRepeat({ ...next, index: 7 })).toBe(true);
+    // Pod koniec zestawu trafia na sam koniec
+    expect(ids(repeatLater({ ...session, index: 8 }).questions).slice(-2)).toEqual(["q9", "q8"]);
+  });
+
+  it("wynik nauki liczy pierwszą odpowiedź, powtórka go nie poprawia", () => {
+    const [a, b] = many(2);
+    const session = createSession([a, b, a], { mode: "learning", answers: { 0: 1, 1: 0, 2: 0 }, finished: true });
+    expect(scoreSession(session)).toMatchObject({ total: 2, correct: 1, wrongIndexes: [0], percentage: 50 });
   });
 });
 

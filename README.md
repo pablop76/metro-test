@@ -13,10 +13,11 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 ### Tryby nauki
 | Tryb | Opis |
 |------|------|
+| **Dzisiejsza nauka** | Do 20 pytań egzaminacyjnych dobranych przez quiz: powtórki na dziś (najpierw po błędzie) i co najmniej 5 nowych, dopóki są. Po dobrej odpowiedzi pytanie wraca za 1, 3, 7, 16 i 35 dni, po błędzie następnego dnia (`src/utils/schedule.js`) |
 | **Standardowy** | Losowy zestaw pytań z wybranej kategorii (domyślnie 30) |
 | **Tryb Egzaminu** | 40 pytań (10 z Sygnalizacji + 30 pozostałe, bez Serii 81 i Piktogramów), próg zaliczenia 75% + brak błędów z Sygnalizacji. Wynik dopiero na końcu; do tego czasu można wracać do pytań, zmieniać odpowiedzi i oznaczać je „do sprawdzenia” |
 | **Trudne pytania** | Automatycznie zbiera pytania na których popełniłeś 2 błędy z rzędu; znikają po 2 poprawnych odpowiedziach z rzędu |
-| **Tryb nauki** | Poprawna odpowiedź oznaczona na bieżąco; błędna odpowiedź blokuje tylko ten przycisk — musisz znaleźć poprawną. Odpowiedzi nie wchodzą do historii ani statystyk |
+| **Tryb nauki** | Jak „Dzisiejsza nauka”, ale z wybranego zakresu. Najpierw odpowiedź (albo „Nie wiem”), potem rozwiązanie; pytanie z błędem wraca po 4 innych, aż odpowiedź będzie dobra. Do statystyk liczy się pierwsza odpowiedź, do historii nic |
 | **Lektor** | Czyta pytania i prawidłowe odpowiedzi z wybranego zakresu |
 
 ### Statystyki i postęp
@@ -24,7 +25,7 @@ Aplikacja do nauki i sprawdzania wiedzy przed egzaminem na stanowisko maszynisty
 |---------|------|
 | **Historia sesji** | Ostatnie 15 zakończonych testów z wykresem trendu (zakładka Historia) |
 | **Mapa metra** | Wizualizacja opanowania kategorii jako stacje na mapie metra M1/M2 (zakładka Mapa) |
-| **Statystyki** | Gotowość do egzaminu, alert Sygnalizacji, trend i wynik każdej kategorii z przyciskiem „Ćwicz”. Gotowość pokazuje się od 40 odpowiedzi, wynik kategorii od 10 |
+| **Statystyki** | Gotowość = część umianych pytań egzaminacyjnych (ostatnia odpowiedź dobra, a po błędzie dobra odpowiedź innego dnia), szansa na wylosowanie samych umianych pytań z Sygnalizacji, trend i wynik każdej kategorii z przyciskiem „Ćwicz” |
 | **Powtórki** | Lista trudnych pytań (serie błędów + gwiazdki) i start powtórki |
 | **Reset statystyk** | Przycisk w historii sesji — kasuje historię i statystyki pytań (gwiazdki zostają) |
 

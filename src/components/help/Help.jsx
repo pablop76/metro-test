@@ -1,14 +1,18 @@
 import Dialog from "../dialog/Dialog";
 import Icon from "../icon/Icon";
-import { EXAM_SYGNALIZACJA_COUNT, EXAM_TOTAL_COUNT, MIN_QUESTIONS_FOR_STATS, PASS_THRESHOLD } from "../../constants";
+import { DAILY_COUNT, EXAM_SYGNALIZACJA_COUNT, EXAM_TOTAL_COUNT, MIN_QUESTIONS_FOR_STATS, PASS_THRESHOLD } from "../../constants";
 
 const Help = ({ onClose }) => (
   <Dialog title="Pomoc" onClose={onClose}>
     <dl className="help-list">
+      <dt>Dzisiejsza nauka</dt>
+      <dd>Do {DAILY_COUNT} pytań dobranych przez quiz: powtórki na dziś i nowe. Po dobrej odpowiedzi pytanie wraca za 1, 3, 7, 16 i 35 dni, a po błędzie następnego dnia.</dd>
       <dt>Test</dt>
       <dd>Po każdej odpowiedzi od razu widzisz, czy była dobra. Wynik trafia do historii, gdy test ma co najmniej {MIN_QUESTIONS_FOR_STATS} pytań.</dd>
       <dt>Nauka</dt>
-      <dd>Prawidłowa odpowiedź jest zaznaczona. Odpowiedzi nie trafiają do historii ani statystyk.</dd>
+      <dd>Jak „Dzisiejsza nauka”, ale z wybranego zakresu. Najpierw odpowiadasz, potem widzisz rozwiązanie. Pytanie z błędem wraca w tej samej sesji, aż odpowiesz dobrze, a do statystyk liczy się pierwsza odpowiedź.</dd>
+      <dt>Gotowość</dt>
+      <dd>Część pytań egzaminacyjnych, które umiesz. Umiesz pytanie, gdy ostatnia odpowiedź była dobra, a po błędzie dopiero po dobrej odpowiedzi innego dnia.</dd>
       <dt>Lektor</dt>
       <dd>Czyta pytanie, czeka chwilę i czyta prawidłową odpowiedź.</dd>
       <dt>Tryb egzaminu</dt>

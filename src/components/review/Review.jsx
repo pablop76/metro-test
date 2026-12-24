@@ -10,7 +10,7 @@ const Review = ({ questions, starredIds, onToggleStar, onStart, onStartStarred, 
   return (
     <div className="card">
       <h2>Trudne pytania ({questions.length})</h2>
-      <p className="hint">Pytanie trafia tu po 2 błędach z rzędu albo po oznaczeniu gwiazdką. Znika po 2 poprawnych odpowiedziach z rzędu i zdjęciu gwiazdki.</p>
+      <p className="hint">Pytanie trafia tu po 2 błędach z rzędu albo po oznaczeniu gwiazdką. Znika po 2 poprawnych odpowiedziach z rzędu i zdjęciu gwiazdki. Pojedyncze błędy wracają w „Dzisiejszej nauce”.</p>
 
       {questions.length === 0 ? (
         <p className="empty">Nie masz teraz pytań do powtórki.</p>
