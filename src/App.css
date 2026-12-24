@@ -303,6 +303,12 @@ main {
 .help-list { display: grid; gap: 4px; }
 .help-list dt { font-weight: 700; color: var(--gold); }
 .help-list dd { margin-bottom: 10px; }
+.help-table { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.3; }
+.help-table th, .help-table td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line-soft); text-align: left; vertical-align: bottom; }
+.help-table thead th { font-size: 0.8125rem; font-weight: 600; color: var(--text-soft); }
+.help-table tbody th { font-weight: 400; }
+.help-table td { font-variant-numeric: tabular-nums; }
+.help-table td:last-child { font-weight: 700; white-space: nowrap; }
 .app kbd { padding: 1px 8px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: 0.875rem; }
 
 /* ===== NAGŁÓWEK ===== */
